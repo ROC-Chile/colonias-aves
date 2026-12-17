@@ -33,7 +33,7 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid 
 .grp:first-child{margin-top:2px}
 .grp .cnt{font-weight:400;letter-spacing:0;text-transform:none;color:#8a959c}
 .sp.hid{display:none}
-.sp{display:grid;grid-template-columns:20px 14px 1fr auto auto;gap:8px;align-items:center;padding:5px 0;border-bottom:1px dashed #eef1f3}
+.sp{display:grid;grid-template-columns:20px 14px 1fr auto auto auto;gap:8px;align-items:center;padding:5px 0;border-bottom:1px dashed #eef1f3}
 .sp:last-child{border:0}
 .sp.hidden{display:none}
 .sw{width:14px;height:14px;border-radius:3px;border:1px solid rgba(0,0,0,.25)}
@@ -41,6 +41,7 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid 
 .nm b{display:block;font-weight:600;font-size:13px}.nm i{font-size:12px;color:var(--mut)}
 .n{font-size:11px;color:var(--mut)}
 .rce{font-size:11px;font-weight:700;border-radius:3px;padding:1px 5px;color:#fff;white-space:nowrap}
+.dl{display:grid;grid-template-columns:auto 1fr;gap:6px 8px;align-items:center;font-size:13px}.dl select{min-height:30px;padding:4px 6px}
 .zm{border:0;background:none;padding:2px 4px;min-height:0;color:var(--mut)}
 .r-CR{background:#b71c1c}.r-EN{background:#e65100}.r-VU{background:#c79100}.r-NT{background:#689f38}.r-LC{background:#2e7d32}.r-DD{background:#78909c}.r-NC{background:#eceff1;color:#455a64;border:1px solid #b0bec5}.r-NA{background:#fff;color:#78909c;border:1px solid #b0bec5}
 .drop{border:2px dashed var(--line);border-radius:8px;padding:12px;text-align:center;color:var(--mut);font-size:13px}
@@ -82,6 +83,21 @@ footer{padding:12px 16px;font-size:11px;color:var(--mut);margin-top:auto}
    <div class="row"><button id="all" class="chip">Todas</button><button id="none" class="chip">Ninguna</button></div>
   </div>
   <div id="list"><p class="note">Cargando capas…</p></div>
+ </section>
+
+ <section>
+  <h2>Descargar datos</h2>
+  <div class="dl">
+   <label for="dlScope">Qué</label>
+   <select id="dlScope"><option value="todas">Todas las especies</option><option value="marcadas">Especies marcadas en la lista</option><option value="una">Una especie…</option></select>
+   <label for="dlSp" id="dlSpL" hidden>Especie</label><select id="dlSp" hidden></select>
+   <label for="dlFmt">Formato</label>
+   <select id="dlFmt"><option value="geojson">GeoJSON</option><option value="kml">KML (Google Earth)</option><option value="csv">CSV (tabla, con geometría WKT)</option></select>
+   <label for="dlPack">Archivos</label>
+   <select id="dlPack"><option value="uno">Un archivo con todas</option><option value="zip">Un archivo por especie (ZIP)</option></select>
+  </div>
+  <div class="row" style="margin-top:8px"><button id="dlGo" class="pri">Descargar</button></div>
+  <p class="note" style="margin:6px 0 0">Incluye todas las colonias de cada especie (sin aplicar el filtro RCE), con año, fuente y categoría RCE. Coordenadas WGS84 (EPSG:4326). El botón ⤓ de la lista descarga una especie en el formato elegido.</p>
  </section>
 
  <section>
@@ -172,7 +188,7 @@ async function load() {
     s.layer = makeLayer(s); SP.push(s);
   }));
   SP.sort((a, b) => (a.meta.orden ?? 1e9) - (b.meta.orden ?? 1e9));   // orden taxonómico AviList
-  renderChips(); renderList(); sync();
+  renderChips(); renderList(); fillDlSpecies(); sync();
 }
 
 function renderChips() {
@@ -198,6 +214,7 @@ function renderList() {
     <label class="nm" for="sp${i}"><b>${esc(m.comun)}</b><i>${esc(m.cientifico)}</i> <span class="n">· ${m.n} ${m.geom === 'punto' ? 'sitios' : 'colonias'}</span></label>
     <span class="rce r-${c}" title="${esc(c === 'NA' ? 'Categoría RCE por verificar' : codes(m).map(x => RCE[x]).join(' / ') + (m.rce_src ? ' — ' + m.rce_src : ''))}">${codes(m).map(badge).join('/')}</span>
     <button class="zm" data-z="${i}" title="Acercar a la especie" aria-label="Acercar a ${esc(m.comun)}">⤢</button>
+    <button class="zm" data-d="${i}" title="Descargar datos de la especie (formato elegido en «Descargar datos»)" aria-label="Descargar datos de ${esc(m.comun)}">⤓</button>
    </div>`; }).join('');
 }
 $('list').addEventListener('change', e => {
@@ -210,9 +227,86 @@ function syncGroups() {   // casilla del grupo: marcada si todas, indeterminada 
     const closed = !on.some(Boolean);
     document.querySelectorAll(`#list .sp[data-grp="${CSS.escape(g)}"]`).forEach(r => r.classList.toggle('hid', closed));
     b.parentElement.querySelector('.cnt').textContent = closed ? ` · ${on.length} oculta${on.length > 1 ? 's' : ''}` : ''; }); }
-$('list').addEventListener('click', e => { const z = e.target.closest('[data-z]'); if (z) map.fitBounds(SP[z.dataset.z].layer.getBounds(), {maxZoom: 12, padding: [30, 30]}); });
+$('list').addEventListener('click', e => { const d = e.target.closest('[data-d]'); if (d) { exportData([SP[d.dataset.d]], 'uno'); return; } const z = e.target.closest('[data-z]'); if (z) map.fitBounds(SP[z.dataset.z].layer.getBounds(), {maxZoom: 12, padding: [30, 30]}); });
 $('all').onclick = () => { SP.forEach(s => s.on = true); document.querySelectorAll('#list input').forEach(i => i.checked = true); syncGroups(); sync(); };
 $('none').onclick = () => { SP.forEach(s => s.on = false); document.querySelectorAll('#list input').forEach(i => i.checked = false); syncGroups(); sync(); };
+
+// ---- Descarga de datos ----
+const sidOf = m => m.id;
+function exportFeats(s) {   // propiedades planas y en el mismo orden para todos los formatos
+  const m = s.meta;
+  return s.fc.features.map(f => ({type: 'Feature', geometry: f.geometry, properties: {
+    especie: m.comun, nombre_cientifico: m.cientifico, grupo: m.grupo || '', colonia: f.properties.nombre || '',
+    rce: fcode(m, f), rce_proceso: m.rce_src || '', anio: f.properties.anio ?? '', superficie_ha: f.properties.area_ha ?? '',
+    fuente: f.properties.fuente || '', url: f.properties.url || ''}}));
+}
+const xml = v => String(v ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ring = r => r.map(c => c.join(',')).join(' ');
+function kmlGeom(g) {
+  const poly = p => `<Polygon><outerBoundaryIs><LinearRing><coordinates>${ring(p[0])}</coordinates></LinearRing></outerBoundaryIs>${p.slice(1).map(h => `<innerBoundaryIs><LinearRing><coordinates>${ring(h)}</coordinates></LinearRing></innerBoundaryIs>`).join('')}</Polygon>`;
+  switch (g.type) {
+    case 'Point': return `<Point><coordinates>${g.coordinates.join(',')}</coordinates></Point>`;
+    case 'MultiPoint': return `<MultiGeometry>${g.coordinates.map(c => `<Point><coordinates>${c.join(',')}</coordinates></Point>`).join('')}</MultiGeometry>`;
+    case 'Polygon': return poly(g.coordinates);
+    case 'MultiPolygon': return `<MultiGeometry>${g.coordinates.map(poly).join('')}</MultiGeometry>`;
+    default: return `<MultiGeometry>${g.geometries.map(kmlGeom).join('')}</MultiGeometry>`;
+  }
+}
+const kmlColor = (hex, a) => a + hex.slice(5, 7) + hex.slice(3, 5) + hex.slice(1, 3);   // #rrggbb -> aabbggrr
+function toKml(list, title) {
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>${xml(title)}</name>
+${list.map(s => `<Style id="${sidOf(s.meta)}"><LineStyle><color>${kmlColor(s.meta.color, 'ff')}</color><width>2</width></LineStyle><PolyStyle><color>${kmlColor(s.meta.color, '66')}</color></PolyStyle><IconStyle><color>${kmlColor(s.meta.color, 'ff')}</color></IconStyle></Style>`).join('\n')}
+${list.map(s => `<Folder><name>${xml(s.meta.comun)} (${xml(s.meta.cientifico)})</name>
+${exportFeats(s).map(f => `<Placemark><name>${xml(f.properties.colonia)}</name><styleUrl>#${sidOf(s.meta)}</styleUrl><ExtendedData>${Object.entries(f.properties).map(([k, v]) => `<Data name="${k}"><value>${xml(v)}</value></Data>`).join('')}</ExtendedData>${kmlGeom(f.geometry)}</Placemark>`).join('\n')}
+</Folder>`).join('\n')}
+</Document></kml>`;
+}
+function wkt(g) {
+  const pt = c => `${c[0]} ${c[1]}`, pg = p => `(${p.map(r => `(${r.map(pt).join(', ')})`).join(', ')})`;
+  switch (g.type) {
+    case 'Point': return `POINT (${pt(g.coordinates)})`;
+    case 'MultiPoint': return `MULTIPOINT (${g.coordinates.map(c => `(${pt(c)})`).join(', ')})`;
+    case 'Polygon': return `POLYGON ${pg(g.coordinates)}`;
+    case 'MultiPolygon': return `MULTIPOLYGON (${g.coordinates.map(pg).join(', ')})`;
+    default: return `GEOMETRYCOLLECTION (${g.geometries.map(wkt).join(', ')})`;
+  }
+}
+function toCsvData(list) {
+  const q = v => `"${String(v ?? '').replace(/"/g, '""')}"`, rows = list.flatMap(exportFeats);
+  const head = [...Object.keys(rows[0]?.properties || {}), 'lat', 'lon', 'geometria', 'wkt'];
+  return '\ufeff' + [head.join(','), ...rows.map(f => { const c = turf.centroid(f).geometry.coordinates;
+    return [...Object.values(f.properties), c[1].toFixed(6), c[0].toFixed(6), f.geometry.type, wkt(f.geometry)].map(q).join(','); })].join('\n');
+}
+const stamp = () => new Date().toISOString().slice(0, 10);
+function fileFor(list, fmt, base) {
+  if (fmt === 'kml') return {name: base + '.kml', blob: new Blob([toKml(list, base)], {type: 'application/vnd.google-earth.kml+xml'})};
+  if (fmt === 'csv') return {name: base + '.csv', blob: new Blob([toCsvData(list)], {type: 'text/csv'})};
+  return {name: base + '.geojson', blob: new Blob([JSON.stringify({type: 'FeatureCollection', features: list.flatMap(exportFeats)})], {type: 'application/geo+json'})};
+}
+function save({name, blob}) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); }
+const LEEME = list => `Colonias de Aves de Chile (ROC), versión piloto. Descargado el ${stamp()} desde ${location.href.split('#')[0]}
+Especies (${list.length}): ${list.map(s => `${s.meta.comun} (${s.meta.cientifico})`).join('; ')}
+Coordenadas WGS84 (EPSG:4326). Campos: especie, nombre_cientifico, grupo, colonia, rce (categoría RCE de la colonia; NC = no clasificada), rce_proceso, anio (año del registro según la fuente), superficie_ha, fuente, url.
+Categorías RCE según "Aves de Chile 2.0" (ROC). Datos de uso preliminar: no reemplazan la línea de base del SEIA; la ausencia de colonias no implica ausencia de la especie.
+Citar: Red de Observadores de Aves y Vida Silvestre de Chile (ROC). Colonias de Aves de Chile, visor piloto. ${location.href.split('#')[0]}
+`;
+async function exportData(list, pack, fmt = $('dlFmt').value) {
+  if (!list.length) { alert('No hay especies seleccionadas para descargar.'); return; }
+  const one = list.length === 1, tag = one ? sidOf(list[0].meta) : (list.length === SP.length ? 'todas' : 'seleccion');
+  const base = `colonias-aves_${tag}_${stamp()}`;
+  if (pack !== 'zip') return save(fileFor(list, fmt, base));
+  const zip = new JSZip();
+  list.forEach(s => { const f = fileFor([s], fmt, `colonias-aves_${sidOf(s.meta)}`); zip.file(f.name, f.blob); });
+  zip.file('LEEME.txt', LEEME(list));
+  save({name: base + '_' + fmt + '.zip', blob: await zip.generateAsync({type: 'blob'})});
+}
+$('dlScope').onchange = () => { const una = $('dlScope').value === 'una'; $('dlSp').hidden = $('dlSpL').hidden = !una; $('dlPack').disabled = una; };
+$('dlGo').onclick = () => {
+  const sc = $('dlScope').value;
+  const list = sc === 'una' ? [SP[$('dlSp').value]] : sc === 'marcadas' ? SP.filter(s => s.on) : SP;
+  exportData(list, sc === 'una' ? 'uno' : $('dlPack').value);
+};
+function fillDlSpecies() { $('dlSp').innerHTML = SP.map((s, i) => `<option value="${i}">${esc(s.meta.comun)} (${esc(s.meta.cientifico)})</option>`).join(''); }
 
 function sync() {
   SP.forEach((s, i) => {
