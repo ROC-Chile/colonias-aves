@@ -1,6 +1,6 @@
 # Contexto para Claude Code
 
-Proyecto: visor web piloto de colonias de aves marinas de la ROC (Red de Observadores de Aves y Vida Silvestre de Chile) para GitHub Pages. Dueño: Erik Sandvig (investigador principal ROC). Usuarios objetivo: empresas/consultoras que evalúan sitios antes del SEIA. UI en español; conversación con Erik en inglés, respuestas concisas y técnicas.
+Proyecto: visor web piloto "Colonias de Aves de Chile" de la ROC (aves marinas y otras, p. ej. loro tricahue) (Red de Observadores de Aves y Vida Silvestre de Chile) para GitHub Pages. Dueño: Erik Sandvig (investigador principal ROC). Usuarios objetivo: empresas/consultoras que evalúan sitios antes del SEIA. UI en español; conversación con Erik en inglés, respuestas concisas y técnicas.
 
 ## Estado (17 dic 2026)
 - Publicado en GitHub Pages: repo `ROC-Chile/colonias-aves-marinas` (público), sitio https://roc-chile.github.io/colonias-aves-marinas/ . Erik decidió publicar las ubicaciones exactas (datos ya públicos, sin generalizar).
