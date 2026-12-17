@@ -29,6 +29,8 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid 
 .seg input{display:none}.seg input:checked+span{font-weight:700;color:var(--acc)}
 .chip{border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600;min-height:28px}
 .chip[aria-pressed=false]{opacity:.4;text-decoration:line-through}
+.grp{display:flex;gap:8px;align-items:center;margin:10px 0 2px;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#5b6770;cursor:pointer}
+.grp:first-child{margin-top:2px}
 .sp{display:grid;grid-template-columns:20px 14px 1fr auto auto;gap:8px;align-items:center;padding:5px 0;border-bottom:1px dashed #eef1f3}
 .sp:last-child{border:0}
 .sp.hidden{display:none}
@@ -183,8 +185,12 @@ $('chips').addEventListener('click', e => {
 });
 
 function renderList() {
-  $('list').innerHTML = SP.map((s, i) => { const m = s.meta, c = code(m); return `
-   <div class="sp" data-i="${i}">
+  // SP viene en orden AviList, así que cada grupo (familia) queda contiguo: se inserta un encabezado al cambiar de grupo.
+  $('list').innerHTML = SP.map((s, i) => { const m = s.meta, c = code(m), g = m.grupo || 'Otras';
+   const head = i === 0 || (SP[i - 1].meta.grupo || 'Otras') !== g ? `
+   <label class="grp"><input type="checkbox" data-g="${esc(g)}" checked aria-label="Mostrar u ocultar ${esc(g)}">${esc(g)}</label>` : '';
+   return head + `
+   <div class="sp" data-i="${i}" data-grp="${esc(g)}">
     <input type="checkbox" id="sp${i}" checked aria-label="${esc(m.comun)}">
     <span class="sw ${m.geom === 'punto' ? 'pt' : ''}" style="background:${m.color}"></span>
     <label class="nm" for="sp${i}"><b>${esc(m.comun)}</b><i>${esc(m.cientifico)}</i> <span class="n">· ${m.n} ${m.geom === 'punto' ? 'sitios' : 'colonias'}</span></label>
@@ -192,10 +198,16 @@ function renderList() {
     <button class="zm" data-z="${i}" title="Acercar a la especie" aria-label="Acercar a ${esc(m.comun)}">⤢</button>
    </div>`; }).join('');
 }
-$('list').addEventListener('change', e => { const i = e.target.closest('.sp')?.dataset.i; if (i == null) return; SP[i].on = e.target.checked; sync(); });
+$('list').addEventListener('change', e => {
+  const g = e.target.dataset.g;
+  if (g != null) { SP.forEach((s, i) => { if ((s.meta.grupo || 'Otras') === g) { s.on = e.target.checked; $('sp' + i).checked = e.target.checked; } }); sync(); return; }
+  const i = e.target.closest('.sp')?.dataset.i; if (i == null) return; SP[i].on = e.target.checked; syncGroups(); sync(); });
+function syncGroups() {   // casilla del grupo: marcada si todas, indeterminada si algunas
+  document.querySelectorAll('#list [data-g]').forEach(b => { const on = SP.filter(s => (s.meta.grupo || 'Otras') === b.dataset.g).map(s => s.on);
+    b.checked = on.every(Boolean); b.indeterminate = !b.checked && on.some(Boolean); }); }
 $('list').addEventListener('click', e => { const z = e.target.closest('[data-z]'); if (z) map.fitBounds(SP[z.dataset.z].layer.getBounds(), {maxZoom: 12, padding: [30, 30]}); });
-$('all').onclick = () => { SP.forEach(s => s.on = true); document.querySelectorAll('#list input').forEach(i => i.checked = true); sync(); };
-$('none').onclick = () => { SP.forEach(s => s.on = false); document.querySelectorAll('#list input').forEach(i => i.checked = false); sync(); };
+$('all').onclick = () => { SP.forEach(s => s.on = true); document.querySelectorAll('#list input').forEach(i => i.checked = true); syncGroups(); sync(); };
+$('none').onclick = () => { SP.forEach(s => s.on = false); document.querySelectorAll('#list input').forEach(i => i.checked = false); syncGroups(); sync(); };
 
 function sync() {
   SP.forEach((s, i) => {

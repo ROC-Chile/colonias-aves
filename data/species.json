@@ -2,6 +2,7 @@
  "especies": [
   {
    "id": "sternula_lorata",
+   "grupo": "Gaviotines",
    "orden": 4454,
    "comun": "Gaviotín chico",
    "cientifico": "Sternula lorata",
@@ -17,6 +18,7 @@
   },
   {
    "id": "sterna_hirundinacea",
+   "grupo": "Gaviotines",
    "orden": 4507,
    "comun": "Gaviotín sudamericano",
    "cientifico": "Sterna hirundinacea",
@@ -32,6 +34,7 @@
   },
   {
    "id": "aptenodytes_patagonicus",
+   "grupo": "Pingüinos",
    "orden": 4681,
    "comun": "Pingüino rey",
    "cientifico": "Aptenodytes patagonicus",
@@ -47,6 +50,7 @@
   },
   {
    "id": "spheniscus_humboldti",
+   "grupo": "Pingüinos",
    "orden": 4701,
    "comun": "Pingüino de Humboldt",
    "cientifico": "Spheniscus humboldti",
@@ -62,6 +66,7 @@
   },
   {
    "id": "eudyptes_chrysolophus",
+   "grupo": "Pingüinos",
    "orden": 4709,
    "comun": "Pingüino macaroni",
    "cientifico": "Eudyptes chrysolophus",
@@ -77,6 +82,7 @@
   },
   {
    "id": "eudyptes_chrysocome",
+   "grupo": "Pingüinos",
    "orden": 4711,
    "comun": "Pingüino de penacho amarillo",
    "cientifico": "Eudyptes chrysocome",
@@ -92,6 +98,7 @@
   },
   {
    "id": "thalassarche_chrysostoma",
+   "grupo": "Albatros",
    "orden": 4737,
    "comun": "Albatros de cabeza gris",
    "cientifico": "Thalassarche chrysostoma",
@@ -107,6 +114,7 @@
   },
   {
    "id": "oceanites_gracilis",
+   "grupo": "Golondrinas de mar",
    "orden": 4756,
    "comun": "Golondrina de mar chica",
    "cientifico": "Oceanites gracilis",
@@ -122,6 +130,7 @@
   },
   {
    "id": "hydrobates_markhami",
+   "grupo": "Golondrinas de mar",
    "orden": 4794,
    "comun": "Golondrina de mar negra",
    "cientifico": "Hydrobates markhami",
@@ -137,6 +146,7 @@
   },
   {
    "id": "hydrobates_tethys",
+   "grupo": "Golondrinas de mar",
    "orden": 4796,
    "comun": "Golondrina de mar peruana",
    "cientifico": "Hydrobates tethys",
@@ -152,6 +162,7 @@
   },
   {
    "id": "hydrobates_hornbyi",
+   "grupo": "Golondrinas de mar",
    "orden": 4799,
    "comun": "Golondrina de mar de collar",
    "cientifico": "Hydrobates hornbyi",
@@ -167,6 +178,7 @@
   },
   {
    "id": "macronectes_giganteus",
+   "grupo": "Petreles",
    "orden": 4822,
    "comun": "Petrel gigante antártico",
    "cientifico": "Macronectes giganteus",
@@ -182,6 +194,7 @@
   },
   {
    "id": "cyanoliseus_patagonus",
+   "grupo": "Loros",
    "orden": 11670,
    "comun": "Loro tricahue (loreras)",
    "cientifico": "Cyanoliseus patagonus",

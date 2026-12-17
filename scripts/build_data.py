@@ -8,23 +8,24 @@ RAW, OUT = os.path.join(ROOT, 'raw'), os.path.join(ROOT, 'data')
 # Fuente: "Aves de Chile 2.0" (ROC), columnas "clasificación RCE" y "proceso RCE".
 # rce_src: proceso RCE y, cuando se conoce, el decreto que lo oficializa.
 # orden: "Sequence" de AviList v2025b (10 jun 2026, archivo extended); la app ordena la lista por este campo.
+# grupo: encabezado de la lista (familia o grupo de familias); la app agrupa según el orden AviList.
 # rce_lat: categoría por colonia según latitud del centroide, para especies con categoría regional.
 #   lista de (latitud_mínima, categoría): se usa la primera cuya latitud_mínima <= latitud de la colonia.
 SPECIES = [
- dict(kml='S. lorata.kml',       comun='Gaviotín chico',              cientifico='Sternula lorata', orden=4454,          rce='EN', rce_src='1er proceso RCE', color='#e4572e'),
- dict(kml='H. markhami.kml',     comun='Golondrina de mar negra',     cientifico='Hydrobates markhami', orden=4794,      rce='EN', rce_src='14º proceso RCE (DS 79/2018 MMA)', color='#1b1b1b'),
- dict(kml='H. hornbyi.kml',      comun='Golondrina de mar de collar', cientifico='Hydrobates hornbyi', orden=4799,       rce='VU', rce_src='16º proceso RCE (DS 16/2020 MMA)', color='#d81b60'),
- dict(kml='H. tethys.kml',       comun='Golondrina de mar peruana',   cientifico='Hydrobates tethys', orden=4796,        rce='VU', rce_src='16º proceso RCE (DS 16/2020 MMA)', color='#f2a900'),
- dict(kml='O. gracilis.kml',     comun='Golondrina de mar chica',     cientifico='Oceanites gracilis', orden=4756,       rce='DD', rce_src='14º proceso RCE (DS 79/2018 MMA)', color='#2e9e44'),
- dict(kml='S. humboldti.kml',    comun='Pingüino de Humboldt',        cientifico='Spheniscus humboldti', orden=4701,     rce='VU', rce_src='2º proceso RCE', color='#1f6fd1'),
- dict(kml='E. chrysocome.kml',   comun='Pingüino de penacho amarillo',cientifico='Eudyptes chrysocome', orden=4711,      rce='LC', rce_src='18º proceso RCE', color='#c9a400'),
- dict(kml='E. chrysolophus.kml', comun='Pingüino macaroni',           cientifico='Eudyptes chrysolophus', orden=4709,    rce='VU', rce_src='18º proceso RCE', color='#ff7f0e'),
- dict(kml='A. patagonicus.kml',  comun='Pingüino rey',                cientifico='Aptenodytes patagonicus', orden=4681,  rce='EN', rce_src='18º proceso RCE', color='#7b3fbf'),
- dict(kml='M. giganteus.kml',    comun='Petrel gigante antártico',    cientifico='Macronectes giganteus', orden=4822,    rce='VU', rce_src='15º proceso RCE', color='#6d4c41'),
- dict(kml='T. chrysostoma.kml',  comun='Albatros de cabeza gris',     cientifico='Thalassarche chrysostoma', orden=4737, rce='VU', rce_src='15º proceso RCE', color='#455a64'),
- dict(kml='S. hirundinacea.kml', comun='Gaviotín sudamericano',       cientifico='Sterna hirundinacea', orden=4507,      rce='NC', rce_src='No clasificada en el RCE', color='#00acc1'),
+ dict(kml='S. lorata.kml', grupo='Gaviotines',       comun='Gaviotín chico',              cientifico='Sternula lorata', orden=4454,          rce='EN', rce_src='1er proceso RCE', color='#e4572e'),
+ dict(kml='H. markhami.kml', grupo='Golondrinas de mar',     comun='Golondrina de mar negra',     cientifico='Hydrobates markhami', orden=4794,      rce='EN', rce_src='14º proceso RCE (DS 79/2018 MMA)', color='#1b1b1b'),
+ dict(kml='H. hornbyi.kml', grupo='Golondrinas de mar',      comun='Golondrina de mar de collar', cientifico='Hydrobates hornbyi', orden=4799,       rce='VU', rce_src='16º proceso RCE (DS 16/2020 MMA)', color='#d81b60'),
+ dict(kml='H. tethys.kml', grupo='Golondrinas de mar',       comun='Golondrina de mar peruana',   cientifico='Hydrobates tethys', orden=4796,        rce='VU', rce_src='16º proceso RCE (DS 16/2020 MMA)', color='#f2a900'),
+ dict(kml='O. gracilis.kml', grupo='Golondrinas de mar',     comun='Golondrina de mar chica',     cientifico='Oceanites gracilis', orden=4756,       rce='DD', rce_src='14º proceso RCE (DS 79/2018 MMA)', color='#2e9e44'),
+ dict(kml='S. humboldti.kml', grupo='Pingüinos',    comun='Pingüino de Humboldt',        cientifico='Spheniscus humboldti', orden=4701,     rce='VU', rce_src='2º proceso RCE', color='#1f6fd1'),
+ dict(kml='E. chrysocome.kml', grupo='Pingüinos',   comun='Pingüino de penacho amarillo',cientifico='Eudyptes chrysocome', orden=4711,      rce='LC', rce_src='18º proceso RCE', color='#c9a400'),
+ dict(kml='E. chrysolophus.kml', grupo='Pingüinos', comun='Pingüino macaroni',           cientifico='Eudyptes chrysolophus', orden=4709,    rce='VU', rce_src='18º proceso RCE', color='#ff7f0e'),
+ dict(kml='A. patagonicus.kml', grupo='Pingüinos',  comun='Pingüino rey',                cientifico='Aptenodytes patagonicus', orden=4681,  rce='EN', rce_src='18º proceso RCE', color='#7b3fbf'),
+ dict(kml='M. giganteus.kml', grupo='Petreles',    comun='Petrel gigante antártico',    cientifico='Macronectes giganteus', orden=4822,    rce='VU', rce_src='15º proceso RCE', color='#6d4c41'),
+ dict(kml='T. chrysostoma.kml', grupo='Albatros',  comun='Albatros de cabeza gris',     cientifico='Thalassarche chrysostoma', orden=4737, rce='VU', rce_src='15º proceso RCE', color='#455a64'),
+ dict(kml='S. hirundinacea.kml', grupo='Gaviotines', comun='Gaviotín sudamericano',       cientifico='Sterna hirundinacea', orden=4507,      rce='NC', rce_src='No clasificada en el RCE', color='#00acc1'),
  # EN en Atacama y Coquimbo (III-IV); VU en el resto. Límite sur de Coquimbo ~32,3°S.
- dict(kml='C. patagonus.kml',    comun='Loro tricahue (loreras)',     cientifico='Cyanoliseus patagonus', orden=11670,    rce='EN', rce_src='1er proceso RCE: EN en regiones III-IV; VU en XV-II y V-XII',
+ dict(kml='C. patagonus.kml', grupo='Loros',    comun='Loro tricahue (loreras)',     cientifico='Cyanoliseus patagonus', orden=11670,    rce='EN', rce_src='1er proceso RCE: EN en regiones III-IV; VU en XV-II y V-XII',
       rce_lat=[(-32.3, 'EN'), (-90, 'VU')], color='#7cb342'),
 ]
 NS = '{http://www.opengis.net/kml/2.2}'
@@ -109,7 +110,7 @@ for s in SPECIES:
     cats = sorted({f['properties'].get('_rce', s['rce']) for f in feats}, key=lambda c: 'CR EN VU NT LC DD NC'.split().index(c) if c else 99)
     json.dump({'type': 'FeatureCollection', 'features': feats}, open(os.path.join(OUT, sid + '.geojson'), 'w'), ensure_ascii=False, separators=(',', ':'))
     types = {f['geometry']['type'] for f in feats}
-    meta.append(dict(id=sid, orden=s['orden'], comun=s['comun'], cientifico=s['cientifico'], rce=s['rce'], rce_all=cats, rce_src=s['rce_src'], color=s['color'],
+    meta.append(dict(id=sid, grupo=s['grupo'], orden=s['orden'], comun=s['comun'], cientifico=s['cientifico'], rce=s['rce'], rce_all=cats, rce_src=s['rce_src'], color=s['color'],
                      file=f'data/{sid}.geojson', n=len(feats), geom='punto' if types <= {'Point', 'MultiPoint'} else 'poligono'))
     print(f"{sid:28s} {len(feats):4d} {sorted(types)}")
 meta.sort(key=lambda m: m['orden'])
