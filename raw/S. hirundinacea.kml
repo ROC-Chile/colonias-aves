@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="s.hirundinacea_reproduccion" id="s.hirundinacea_reproduccion">
+	<SimpleField name="Name" type="string"></SimpleField>
+	<SimpleField name="Description" type="string"></SimpleField>
+	<SimpleField name="Latitud" type="float"></SimpleField>
+	<SimpleField name="Longitud" type="float"></SimpleField>
+	<SimpleField name="Fuente" type="string"></SimpleField>
+	<SimpleField name="URL" type="string"></SimpleField>
+	<SimpleField name="Año" type="float"></SimpleField>
+</Schema>
+<Folder><name>s.hirundinacea_reproduccion</name>
+  <Placemark id="s.hirundinacea_reproduccion.1">
+	<name>Isla Chata</name>
+	<ExtendedData><SchemaData schemaUrl="#s.hirundinacea_reproduccion">
+		<SimpleData name="Latitud">-27.27091</SimpleData>
+		<SimpleData name="Longitud">-70.95709</SimpleData>
+		<SimpleData name="Fuente">Housse, R. (1945). Las aves de Chile en su clasificación moderna: su vida y costumbres. Ediciones de la Universidad de Chile, Santiago, Chile.</SimpleData>
+		<SimpleData name="Año">1938</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-70.9570900790325,-27.270913868017</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="s.hirundinacea_reproduccion.2">
+	<name>Punta Delgada</name>
+	<ExtendedData><SchemaData schemaUrl="#s.hirundinacea_reproduccion">
+		<SimpleData name="Latitud">-52.42867</SimpleData>
+		<SimpleData name="Longitud">-69.57704</SimpleData>
+		<SimpleData name="Fuente">Schmitt, F. (2018). Gaviotín sudamericano (Sterna hirundinacea). In Atlas de las Aves Nidificantes de Chile (F. Medrano, R. Barros, H. V. Norambuena, R. Matus, and F. Schmitt, Editors). Red de Observadores de Aves y Vida Silvestre de Chile, Santiago, Chile. pp. 244–245.</SimpleData>
+		<SimpleData name="URL">https://ebird.org/checklist/S21017918</SimpleData>
+		<SimpleData name="Año">2014</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-69.5770453008116,-52.4286688802381</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="s.hirundinacea_reproduccion.3">
+	<name>Roca Elefante</name>
+	<ExtendedData><SchemaData schemaUrl="#s.hirundinacea_reproduccion">
+		<SimpleData name="Latitud">-46.4013</SimpleData>
+		<SimpleData name="Longitud">-73.75588</SimpleData>
+		<SimpleData name="Fuente">Schmitt, F. (2018). Gaviotín sudamericano (Sterna hirundinacea). In Atlas de las Aves Nidificantes de Chile (F. Medrano, R. Barros, H. V. Norambuena, R. Matus, and F. Schmitt, Editors). Red de Observadores de Aves y Vida Silvestre de Chile, Santiago, Chile. pp. 244–245.</SimpleData>
+		<SimpleData name="URL">https://ebird.org/view/checklist/S13653759</SimpleData>
+		<SimpleData name="Año">2013</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-73.7558835441877,-46.4013040648458</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="s.hirundinacea_reproduccion.4">
+	<name>Roca Huenteyao</name>
+	<ExtendedData><SchemaData schemaUrl="#s.hirundinacea_reproduccion">
+		<SimpleData name="Latitud">-40.54414</SimpleData>
+		<SimpleData name="Longitud">-73.7238</SimpleData>
+		<SimpleData name="Fuente">Cursach, J., J. Vilugrón, C. Tobar, J. Ojeda, J. Rau, C. Oyarzún, and O. Soto (2009). Nuevos sitios de nidificación para cuatro especies de aves marinas en la provincia de Osorno, centro-sur de Chile: New nesting sites for four species of seabirds in the provincia de Osorno, south-central Chile. Boletín Chileno de Ornitología 15(1):17–22.</SimpleData>
+		<SimpleData name="URL">https://www.academia.edu/download/38161464/Cursachetal.BCO.2009.pdf</SimpleData>
+		<SimpleData name="Año">2008</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-73.7238040821246,-40.5441392268524</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="s.hirundinacea_reproduccion.5">
+	<name>Islote Pingüinos</name>
+	<ExtendedData><SchemaData schemaUrl="#s.hirundinacea_reproduccion">
+		<SimpleData name="Latitud">-40.9323</SimpleData>
+		<SimpleData name="Longitud">-73.8963</SimpleData>
+		<SimpleData name="Fuente">Cursach, J., J. Vilugrón, C. Tobar, J. Ojeda, J. Rau, C. Oyarzún, and O. Soto (2009). Nuevos sitios de nidificación para cuatro especies de aves marinas en la provincia de Osorno, centro-sur de Chile: New nesting sites for four species of seabirds in the provincia de Osorno, south-central Chile. Boletín Chileno de Ornitología 15(1):17–22.</SimpleData>
+		<SimpleData name="URL">https://www.academia.edu/download/38161464/Cursachetal.BCO.2009.pdf</SimpleData>
+		<SimpleData name="Año">2008</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-73.8962974021934,-40.9322995788812</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="s.hirundinacea_reproduccion.6">
+	<name>Isla Guafo</name>
+	<ExtendedData><SchemaData schemaUrl="#s.hirundinacea_reproduccion">
+		<SimpleData name="Latitud">-43.5652</SimpleData>
+		<SimpleData name="Longitud">-74.75058</SimpleData>
+		<SimpleData name="Fuente">Reyes-Arriagada, R., P. Campos-Ellwanger, and R. P. Schlatter (2009). Avifauna de Isla Guafo. Boletín Chileno de Ornitología 15:35–43</SimpleData>
+		<SimpleData name="URL">https://www.researchgate.net/profile/Ronnie-Reyes-Arriagada/publication/301289593_Avifauna_of_Guafo_Island/links/570fa29e08aec95f0615860a/Avifauna-of-Guafo-Island.pdf</SimpleData>
+		<SimpleData name="Año">2005</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-74.7505855053504,-43.5651974543517</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="s.hirundinacea_reproduccion.7">
+	<name>Islotes Talcahue</name>
+	<ExtendedData><SchemaData schemaUrl="#s.hirundinacea_reproduccion">
+		<SimpleData name="Latitud">-41.86811</SimpleData>
+		<SimpleData name="Longitud">-74.03201</SimpleData>
+		<SimpleData name="Fuente">Marín, M., L. F. Kiff, and L. Peña (1989). Notes on Chilean birds with descriptions of two new subspecies. Bulletin of the British Ornithologists' Club 109(2):66–82.</SimpleData>
+		<SimpleData name="URL">http://www.biodiversitylibrary.org/item/123708#page/78/mode/1up</SimpleData>
+		<SimpleData name="Año">1989</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-74.0320143833361,-41.8681133771477</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="s.hirundinacea_reproduccion.8">
+	<name>Islote Blaxland</name>
+	<ExtendedData><SchemaData schemaUrl="#s.hirundinacea_reproduccion">
+		<SimpleData name="Latitud">-53.15026</SimpleData>
+		<SimpleData name="Longitud">-73.32455</SimpleData>
+		<SimpleData name="Fuente">Matus, R. (2010). eBird Checklist: https://ebird.org/checklist/S56034228. eBird: An online database of bird distribution and abundance [web application]. eBird, Ithaca, New York.</SimpleData>
+		<SimpleData name="URL">https://ebird.org/checklist/S56034228</SimpleData>
+		<SimpleData name="Año">2010</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-73.3245502370929,-53.1502640543095</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="s.hirundinacea_reproduccion.9">
+	<name>Islotes Caicura</name>
+	<ExtendedData><SchemaData schemaUrl="#s.hirundinacea_reproduccion">
+		<SimpleData name="Latitud">-41.72762</SimpleData>
+		<SimpleData name="Longitud">-72.6853</SimpleData>
+		<SimpleData name="Fuente">Cursach, J. A., J. Vilugrón, and J. R. Rau (2021). Nidificación del gaviotín sudamericano (Sterna hirundinacea) en islas Caicura (41° S), seno de Reloncaví, sur de Chile. Anales Instituto Patagonia (Chile) 49:6</SimpleData>
+		<SimpleData name="URL">https://doi.org/10.22352/AIP202149006</SimpleData>
+		<SimpleData name="Año">2016</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-72.6853004681261,-41.7276205415415</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="s.hirundinacea_reproduccion.10">
+	<name>Bahía Inglesa</name>
+	<ExtendedData><SchemaData schemaUrl="#s.hirundinacea_reproduccion">
+		<SimpleData name="Latitud">-27.10429</SimpleData>
+		<SimpleData name="Longitud">-70.85858</SimpleData>
+		<SimpleData name="Fuente">Guggiana, B.  and Opazo, E. (2021). eBird Checklist: https://ebird.org/checklist/S90676053. eBird: An online database of bird distribution and abundance [web application]. eBird, Ithaca, New York.</SimpleData>
+		<SimpleData name="URL">https://ebird.org/checklist/S90676053</SimpleData>
+		<SimpleData name="Año">2021</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-70.8585836697991,-27.1042939124559</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="s.hirundinacea_reproduccion.11">
+	<name>Islote Glaciar el Brujo</name>
+	<ExtendedData><SchemaData schemaUrl="#s.hirundinacea_reproduccion">
+		<SimpleData name="Latitud">-50.82516</SimpleData>
+		<SimpleData name="Longitud">-73.73067</SimpleData>
+		<SimpleData name="Fuente">Schmitt, F. (2019). eBird Checklist: https://ebird.org/checklist/S61471153. eBird: An online database of bird distribution and abundance [web application]. eBird, Ithaca, New York.</SimpleData>
+		<SimpleData name="URL">https://ebird.org/checklist/S61471153</SimpleData>
+		<SimpleData name="Año">2019</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-73.7306721437695,-50.8251614230654</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="s.hirundinacea_reproduccion.12">
+	<name>Isla Vauverlandt</name>
+	<ExtendedData><SchemaData schemaUrl="#s.hirundinacea_reproduccion">
+		<SimpleData name="Latitud">-55.32723</SimpleData>
+		<SimpleData name="Longitud">-67.9858</SimpleData>
+		<SimpleData name="Fuente">Gutiérrez, P. (2021). eBird Checklist: https://ebird.org/checklist/S99239098. eBird: An online database of bird distribution and abundance [web application]. eBird, Ithaca, New York.</SimpleData>
+		<SimpleData name="URL">https://ebird.org/checklist/S99239098</SimpleData>
+		<SimpleData name="Año">2021</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-67.9857999752885,-55.327230255796</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="s.hirundinacea_reproduccion.13">
+	<name>Islote Desnudo</name>
+	<ExtendedData><SchemaData schemaUrl="#s.hirundinacea_reproduccion">
+		<SimpleData name="Latitud">-54.3025</SimpleData>
+		<SimpleData name="Longitud">-69.6532</SimpleData>
+		<SimpleData name="Fuente">Matus, R. (2021). eBird Checklist: https://ebird.org/checklist/S97759941. eBird: An online database of bird distribution and abundance [web application]. eBird, Ithaca, New York.</SimpleData>
+		<SimpleData name="URL">https://ebird.org/checklist/S97759941</SimpleData>
+		<SimpleData name="Año">2021</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-69.6532036762855,-54.3024967995859</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="s.hirundinacea_reproduccion.14">
+	<name>La Herradura</name>
+	<ExtendedData><SchemaData schemaUrl="#s.hirundinacea_reproduccion">
+		<SimpleData name="Latitud">-29.96803</SimpleData>
+		<SimpleData name="Longitud">-71.35186</SimpleData>
+		<SimpleData name="Fuente">Portflitt-Toro, M., D. Miranda-Urbina, C. Fernández, N. Luna, J. Serratosa, M. Thiel, and G. Luna-Jorquera (2018). Breeding of the South American Tern (Sterna hirundinacea) on anchored boats in Coquimbo, northern Chile. Ornitología Neotropical 29:187–191</SimpleData>
+		<SimpleData name="URL">https://ornneo.journals.publicknowledgeproject.org/index.php/ornneo/article/download/312/ON%2029%20%282018%29%20187-191.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-71.351863334063,-29.9680383787666</coordinates></Point></MultiGeometry>
+  </Placemark>
+</Folder>
+</Document></kml>

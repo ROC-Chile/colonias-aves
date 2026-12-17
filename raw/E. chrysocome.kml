@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="eudyptes_chrysocome" id="eudyptes_chrysocome">
+	<SimpleField name="Description" type="string"></SimpleField>
+	<SimpleField name="Latitud" type="float"></SimpleField>
+	<SimpleField name="Longitud" type="float"></SimpleField>
+	<SimpleField name="Fuente" type="string"></SimpleField>
+	<SimpleField name="URL" type="string"></SimpleField>
+	<SimpleField name="Año" type="int"></SimpleField>
+</Schema>
+<Folder><name>eudyptes_chrysocome</name>
+  <Placemark id="eudyptes_chrysocome.1">
+	<name>Isla Rugged</name>
+	<ExtendedData><SchemaData schemaUrl="#eudyptes_chrysocome">
+		<SimpleData name="Latitud">-47.647595</SimpleData>
+		<SimpleData name="Longitud">-75.139704</SimpleData>
+		<SimpleData name="Fuente">Matus, Ricardo. 2008. eBird Checklist: https://ebird.org/checklist/S114187328. eBird: An online database of bird distribution and abundance [web application]. eBird, Ithaca, New York.</SimpleData>
+		<SimpleData name="URL">https://ebird.org/checklist/S114187328           https://www.scielo.cl/pdf/ainpat/v41n1/art12.pdf</SimpleData>
+		<SimpleData name="Año">2008</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-75.13970357956,-47.6475946440041,0</coordinates></Point>
+  </Placemark>
+  <Placemark id="eudyptes_chrysocome.2">
+	<name>Islote solitario</name>
+	<ExtendedData><SchemaData schemaUrl="#eudyptes_chrysocome">
+		<SimpleData name="Latitud">-47.700312</SimpleData>
+		<SimpleData name="Longitud">-75.335795</SimpleData>
+		<SimpleData name="Fuente">Woehler E. J. (1993). The distribution and abundance of Antarctic and Subantarctic penguins. Scientific Committee on Antarctic Research, Cambridge, UK.</SimpleData>
+		<SimpleData name="URL">https://scar.org/library-data/scar-publications/occasional-publications/the-distribution-and-abundance-of-antarctic-and-subantarctic-penguins?layout=default</SimpleData>
+		<SimpleData name="Año">1984</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-75.3357946948642,-47.700311537856,0</coordinates></Point>
+  </Placemark>
+  <Placemark id="eudyptes_chrysocome.3">
+	<name>Grupo Notables</name>
+	<ExtendedData><SchemaData schemaUrl="#eudyptes_chrysocome">
+		<SimpleData name="Latitud">-48.908544</SimpleData>
+		<SimpleData name="Longitud">-75.65306</SimpleData>
+		<SimpleData name="Fuente">Marín M., Oehler D. &amp; Kusch A. (2013). Distribution, status and natural history notes on Rockhopper Penguins (Eudyptes chrysocome) in Chile. In Anales del Instituto de la Patagonia (Vol. 41, No. 1, pp. 123-130).</SimpleData>
+		<SimpleData name="URL">https://www.scielo.cl/pdf/ainpat/v41n1/art12.pdf</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-75.653059653922,-48.9085444407789,0</coordinates></Point>
+  </Placemark>
+  <Placemark id="eudyptes_chrysocome.4">
+	<name>Grupo Vorsposten</name>
+	<ExtendedData><SchemaData schemaUrl="#eudyptes_chrysocome">
+		<SimpleData name="Latitud">-49.346313</SimpleData>
+		<SimpleData name="Longitud">-75.672551</SimpleData>
+		<SimpleData name="Fuente">Marín M., Oehler D. &amp; Kusch A. (2013). Distribution, status and natural history notes on Rockhopper Penguins (Eudyptes chrysocome) in Chile. In Anales del Instituto de la Patagonia (Vol. 41, No. 1, pp. 123-130).</SimpleData>
+		<SimpleData name="URL">https://www.scielo.cl/pdf/ainpat/v41n1/art12.pdf</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-75.6725512685483,-49.346312861916,0</coordinates></Point>
+  </Placemark>
+  <Placemark id="eudyptes_chrysocome.5">
+	<name>Isla Buenaventura</name>
+	<ExtendedData><SchemaData schemaUrl="#eudyptes_chrysocome">
+		<SimpleData name="Latitud">-50.755935</SimpleData>
+		<SimpleData name="Longitud">-75.13255</SimpleData>
+		<SimpleData name="Fuente">Woehler E. J. (1993). The distribution and abundance of Antarctic and Subantarctic penguins. Scientific Committee on Antarctic Research, Cambridge, UK.</SimpleData>
+		<SimpleData name="URL">https://scar.org/library-data/scar-publications/occasional-publications/the-distribution-and-abundance-of-antarctic-and-subantarctic-penguins?layout=default</SimpleData>
+		<SimpleData name="Año">1992</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-75.1325503612197,-50.7559345829833,0</coordinates></Point>
+  </Placemark>
+  <Placemark id="eudyptes_chrysocome.6">
+	<name>Reina Adelaida</name>
+	<ExtendedData><SchemaData schemaUrl="#eudyptes_chrysocome">
+		<SimpleData name="Latitud">-52.351518</SimpleData>
+		<SimpleData name="Longitud">-74.534071</SimpleData>
+		<SimpleData name="Fuente">Bingham, M., &amp; Mejias, E. (1999). Penguins of the Magellan region. Scientia Marina, 63(S1), 485-493.</SimpleData>
+		<SimpleData name="URL">https://scientiamarina.revistas.csic.es/index.php/scientiamarina/article/download/936/978</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-74.5340706952328,-52.3515175050941,0</coordinates></Point>
+  </Placemark>
+  <Placemark id="eudyptes_chrysocome.7">
+	<name>Isla Desolación</name>
+	<ExtendedData><SchemaData schemaUrl="#eudyptes_chrysocome">
+		<SimpleData name="Latitud">-52.760283</SimpleData>
+		<SimpleData name="Longitud">-74.719586</SimpleData>
+		<SimpleData name="Fuente">Venegas C. (1978). Pingüinos de Barbijo (Pygoscelis antarctica) y macaroni (Eudyptes chrysolophus) en Magallanes. Anales Instituto Patagonia 9:179–183.</SimpleData>
+		<SimpleData name="URL">https://bibliotecadigital.ciren.cl/server/api/core/bitstreams/c8a9e934-ec89-4294-be31-47c3aee53ee5/content</SimpleData>
+		<SimpleData name="Año">1978</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-74.7195861209683,-52.7602834588644,0</coordinates></Point>
+  </Placemark>
+  <Placemark id="eudyptes_chrysocome.8">
+	<name>Isla Recalada</name>
+	<ExtendedData><SchemaData schemaUrl="#eudyptes_chrysocome">
+		<SimpleData name="Latitud">-53.300929</SimpleData>
+		<SimpleData name="Longitud">-74.184543</SimpleData>
+		<SimpleData name="Fuente">Oehler D. A., W. R. Fry, L. Weakley Jr &amp; M. Marin (2007). Rockhopper and Macaroni Penguin colonies absent from Isla Recalada, Chile. Wilson Journal of Ornithology 119(3):502–506. </SimpleData>
+		<SimpleData name="URL">https://www.academia.edu/download/42919100/Rockhopper_and_Macaroni_Penguin_Colonies20160221-25897-d3tir8.pdf</SimpleData>
+		<SimpleData name="Año">2005</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-74.1845431724839,-53.3009287161647,0</coordinates></Point>
+  </Placemark>
+  <Placemark id="eudyptes_chrysocome.9">
+	<name>Isla Noir</name>
+	<ExtendedData><SchemaData schemaUrl="#eudyptes_chrysocome">
+		<SimpleData name="Latitud">-54.470369</SimpleData>
+		<SimpleData name="Longitud">-73.01888</SimpleData>
+		<SimpleData name="Fuente">Oehler D. A., S. Pelikan, W. R. Fry, L. Weakley Jr, A. Kusch &amp; M. Marín (2008). Status of crested penguins (Eudyptes spp.) population on three islands in southern Chile. The Wilson Journal of Ornithology 120: 575-581.</SimpleData>
+		<SimpleData name="URL">https://www.academia.edu/download/103123367/2008_rockhopper_Oeheler_et_al.pdf</SimpleData>
+		<SimpleData name="Año">2005</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-73.0188795678319,-54.4703685940199,0</coordinates></Point>
+  </Placemark>
+  <Placemark id="eudyptes_chrysocome.10">
+	<name>Isla Terhalten</name>
+	<ExtendedData><SchemaData schemaUrl="#eudyptes_chrysocome">
+		<SimpleData name="Latitud">-55.447177</SimpleData>
+		<SimpleData name="Longitud">-67.057238</SimpleData>
+		<SimpleData name="Fuente">Marín M., Oehler D. &amp; Kusch A. (2013). Distribution, status and natural history notes on Rockhopper Penguins (Eudyptes chrysocome) in Chile. In Anales del Instituto de la Patagonia (Vol. 41, No. 1, pp. 123-130).</SimpleData>
+		<SimpleData name="URL">https://www.scielo.cl/pdf/ainpat/v41n1/art12.pdf</SimpleData>
+		<SimpleData name="Año">2010</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-67.0572376836118,-55.4471770607839,0</coordinates></Point>
+  </Placemark>
+  <Placemark id="eudyptes_chrysocome.11">
+	<name>Isla Carolina</name>
+	<ExtendedData><SchemaData schemaUrl="#eudyptes_chrysocome">
+		<SimpleData name="Latitud">-55.503684</SimpleData>
+		<SimpleData name="Longitud">-69.539416</SimpleData>
+		<SimpleData name="Fuente">Marín M., Oehler D. &amp; Kusch A. (2013). Distribution, status and natural history notes on Rockhopper Penguins (Eudyptes chrysocome) in Chile. In Anales del Instituto de la Patagonia (Vol. 41, No. 1, pp. 123-130).</SimpleData>
+		<SimpleData name="URL">https://www.scielo.cl/pdf/ainpat/v41n1/art12.pdf</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-69.5394163036967,-55.5036838889165,0</coordinates></Point>
+  </Placemark>
+  <Placemark id="eudyptes_chrysocome.12">
+	<name>Isla Sesambre</name>
+	<ExtendedData><SchemaData schemaUrl="#eudyptes_chrysocome">
+		<SimpleData name="Latitud">-55.461124</SimpleData>
+		<SimpleData name="Longitud">-67.031281</SimpleData>
+		<SimpleData name="Fuente">Marín M., Oehler D. &amp; Kusch A. (2013). Distribution, status and natural history notes on Rockhopper Penguins (Eudyptes chrysocome) in Chile. In Anales del Instituto de la Patagonia (Vol. 41, No. 1, pp. 123-130).</SimpleData>
+		<SimpleData name="URL">https://www.scielo.cl/pdf/ainpat/v41n1/art12.pdf</SimpleData>
+		<SimpleData name="Año">2010</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-67.0312805770997,-55.4611241504406,0</coordinates></Point>
+  </Placemark>
+  <Placemark id="eudyptes_chrysocome.13">
+	<name>Isla Ildefonso</name>
+	<ExtendedData><SchemaData schemaUrl="#eudyptes_chrysocome">
+		<SimpleData name="Latitud">-55.736895</SimpleData>
+		<SimpleData name="Longitud">-69.438696</SimpleData>
+		<SimpleData name="Fuente">Kirkwood, R., K. Lawton, C. Moreno, J. Valencia, R. Schlatter &amp; G. Robertson (2007). Estimates of southern rockhopper and macaroni penguin numbers at the Ildefonso and Diego Ramirez Archipelagos, Chile, using quadrat and distance-sampling techniques. Waterbirds 30:259–267.</SimpleData>
+		<SimpleData name="URL">https://www.academia.edu/download/31812182/Kirkwood_et_at_2007_Waterbirds.pdf</SimpleData>
+		<SimpleData name="Año">2002</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-69.4386963394156,-55.7368946400583,0</coordinates></Point>
+  </Placemark>
+  <Placemark id="eudyptes_chrysocome.14">
+	<name>Isla Barnevelt</name>
+	<ExtendedData><SchemaData schemaUrl="#eudyptes_chrysocome">
+		<SimpleData name="Latitud">-55.824595</SimpleData>
+		<SimpleData name="Longitud">-66.800088</SimpleData>
+		<SimpleData name="Fuente">Woehler E. J. (1993). The distribution and abundance of Antarctic and Subantarctic penguins. Scientific Committee on Antarctic Research, Cambridge, UK.</SimpleData>
+		<SimpleData name="URL">https://scar.org/library-data/scar-publications/occasional-publications/the-distribution-and-abundance-of-antarctic-and-subantarctic-penguins?layout=default</SimpleData>
+		<SimpleData name="Año">1992</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-66.8000884111892,-55.8245949416656,0</coordinates></Point>
+  </Placemark>
+  <Placemark id="eudyptes_chrysocome.15">
+	<name>Isla Hornos</name>
+	<ExtendedData><SchemaData schemaUrl="#eudyptes_chrysocome">
+		<SimpleData name="Latitud">-55.942236</SimpleData>
+		<SimpleData name="Longitud">-67.282974</SimpleData>
+		<SimpleData name="Fuente">Clark, G. S., A. Cowan, P. Harrison &amp; W. R. P. Bourne (1992). Notes on the seabirds of the Cape Horn islands. Notornis 39(2):33–144.</SimpleData>
+		<SimpleData name="URL">https://www.birdsnz.org.nz/wp-content/uploads/2021/12/Notornis_39_2_133.pdf</SimpleData>
+		<SimpleData name="Año">1992</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-67.28297384094,-55.9422362166116,0</coordinates></Point>
+  </Placemark>
+  <Placemark id="eudyptes_chrysocome.16">
+	<name>Isla Hall</name>
+	<ExtendedData><SchemaData schemaUrl="#eudyptes_chrysocome">
+		<SimpleData name="Latitud">-55.825657</SimpleData>
+		<SimpleData name="Longitud">-67.482936</SimpleData>
+		<SimpleData name="Fuente">Woehler E. J. (1993). The distribution and abundance of Antarctic and Subantarctic penguins. Scientific Committee on Antarctic Research, Cambridge, UK.</SimpleData>
+		<SimpleData name="URL">https://scar.org/library-data/scar-publications/occasional-publications/the-distribution-and-abundance-of-antarctic-and-subantarctic-penguins?layout=default</SimpleData>
+		<SimpleData name="Año">1984</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-67.4829357463688,-55.8256569204731,0</coordinates></Point>
+  </Placemark>
+  <Placemark id="eudyptes_chrysocome.17">
+	<name>Isla Diego Ramirez</name>
+	<ExtendedData><SchemaData schemaUrl="#eudyptes_chrysocome">
+		<SimpleData name="Latitud">-56.511892</SimpleData>
+		<SimpleData name="Longitud">-68.725977</SimpleData>
+		<SimpleData name="Fuente">Kirkwood, R., K. Lawton, C. Moreno, J. Valencia, R. Schlatter &amp; G. Robertson (2007). Estimates of southern rockhopper and macaroni penguin numbers at the Ildefonso and Diego Ramirez Archipelagos, Chile, using quadrat and distance-sampling techniques. Waterbirds 30:259–267.</SimpleData>
+		<SimpleData name="URL">https://www.academia.edu/download/31812182/Kirkwood_et_at_2007_Waterbirds.pdf</SimpleData>
+		<SimpleData name="Año">2002</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-68.7259773140432,-56.5118917106011,0</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

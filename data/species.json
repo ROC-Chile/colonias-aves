@@ -1,0 +1,200 @@
+{
+ "especies": [
+  {
+   "id": "sternula_lorata",
+   "orden": 4454,
+   "comun": "Gaviotín chico",
+   "cientifico": "Sternula lorata",
+   "rce": "EN",
+   "rce_all": [
+    "EN"
+   ],
+   "rce_src": "1er proceso RCE",
+   "color": "#e4572e",
+   "file": "data/sternula_lorata.geojson",
+   "n": 21,
+   "geom": "poligono"
+  },
+  {
+   "id": "sterna_hirundinacea",
+   "orden": 4507,
+   "comun": "Gaviotín sudamericano",
+   "cientifico": "Sterna hirundinacea",
+   "rce": "NC",
+   "rce_all": [
+    "NC"
+   ],
+   "rce_src": "No clasificada en el RCE",
+   "color": "#00acc1",
+   "file": "data/sterna_hirundinacea.geojson",
+   "n": 14,
+   "geom": "punto"
+  },
+  {
+   "id": "aptenodytes_patagonicus",
+   "orden": 4681,
+   "comun": "Pingüino rey",
+   "cientifico": "Aptenodytes patagonicus",
+   "rce": "EN",
+   "rce_all": [
+    "EN"
+   ],
+   "rce_src": "18º proceso RCE",
+   "color": "#7b3fbf",
+   "file": "data/aptenodytes_patagonicus.geojson",
+   "n": 1,
+   "geom": "punto"
+  },
+  {
+   "id": "spheniscus_humboldti",
+   "orden": 4701,
+   "comun": "Pingüino de Humboldt",
+   "cientifico": "Spheniscus humboldti",
+   "rce": "VU",
+   "rce_all": [
+    "VU"
+   ],
+   "rce_src": "2º proceso RCE",
+   "color": "#1f6fd1",
+   "file": "data/spheniscus_humboldti.geojson",
+   "n": 48,
+   "geom": "punto"
+  },
+  {
+   "id": "eudyptes_chrysolophus",
+   "orden": 4709,
+   "comun": "Pingüino macaroni",
+   "cientifico": "Eudyptes chrysolophus",
+   "rce": "VU",
+   "rce_all": [
+    "VU"
+   ],
+   "rce_src": "18º proceso RCE",
+   "color": "#ff7f0e",
+   "file": "data/eudyptes_chrysolophus.geojson",
+   "n": 10,
+   "geom": "punto"
+  },
+  {
+   "id": "eudyptes_chrysocome",
+   "orden": 4711,
+   "comun": "Pingüino de penacho amarillo",
+   "cientifico": "Eudyptes chrysocome",
+   "rce": "LC",
+   "rce_all": [
+    "LC"
+   ],
+   "rce_src": "18º proceso RCE",
+   "color": "#c9a400",
+   "file": "data/eudyptes_chrysocome.geojson",
+   "n": 17,
+   "geom": "punto"
+  },
+  {
+   "id": "thalassarche_chrysostoma",
+   "orden": 4737,
+   "comun": "Albatros de cabeza gris",
+   "cientifico": "Thalassarche chrysostoma",
+   "rce": "VU",
+   "rce_all": [
+    "VU"
+   ],
+   "rce_src": "15º proceso RCE",
+   "color": "#455a64",
+   "file": "data/thalassarche_chrysostoma.geojson",
+   "n": 2,
+   "geom": "punto"
+  },
+  {
+   "id": "oceanites_gracilis",
+   "orden": 4756,
+   "comun": "Golondrina de mar chica",
+   "cientifico": "Oceanites gracilis",
+   "rce": "DD",
+   "rce_all": [
+    "DD"
+   ],
+   "rce_src": "14º proceso RCE (DS 79/2018 MMA)",
+   "color": "#2e9e44",
+   "file": "data/oceanites_gracilis.geojson",
+   "n": 8,
+   "geom": "poligono"
+  },
+  {
+   "id": "hydrobates_markhami",
+   "orden": 4794,
+   "comun": "Golondrina de mar negra",
+   "cientifico": "Hydrobates markhami",
+   "rce": "EN",
+   "rce_all": [
+    "EN"
+   ],
+   "rce_src": "14º proceso RCE (DS 79/2018 MMA)",
+   "color": "#1b1b1b",
+   "file": "data/hydrobates_markhami.geojson",
+   "n": 16,
+   "geom": "poligono"
+  },
+  {
+   "id": "hydrobates_tethys",
+   "orden": 4796,
+   "comun": "Golondrina de mar peruana",
+   "cientifico": "Hydrobates tethys",
+   "rce": "VU",
+   "rce_all": [
+    "VU"
+   ],
+   "rce_src": "16º proceso RCE (DS 16/2020 MMA)",
+   "color": "#f2a900",
+   "file": "data/hydrobates_tethys.geojson",
+   "n": 4,
+   "geom": "poligono"
+  },
+  {
+   "id": "hydrobates_hornbyi",
+   "orden": 4799,
+   "comun": "Golondrina de mar de collar",
+   "cientifico": "Hydrobates hornbyi",
+   "rce": "VU",
+   "rce_all": [
+    "VU"
+   ],
+   "rce_src": "16º proceso RCE (DS 16/2020 MMA)",
+   "color": "#d81b60",
+   "file": "data/hydrobates_hornbyi.geojson",
+   "n": 12,
+   "geom": "poligono"
+  },
+  {
+   "id": "macronectes_giganteus",
+   "orden": 4822,
+   "comun": "Petrel gigante antártico",
+   "cientifico": "Macronectes giganteus",
+   "rce": "VU",
+   "rce_all": [
+    "VU"
+   ],
+   "rce_src": "15º proceso RCE",
+   "color": "#6d4c41",
+   "file": "data/macronectes_giganteus.geojson",
+   "n": 2,
+   "geom": "punto"
+  },
+  {
+   "id": "cyanoliseus_patagonus",
+   "orden": 11670,
+   "comun": "Loro tricahue (loreras)",
+   "cientifico": "Cyanoliseus patagonus",
+   "rce": "EN",
+   "rce_all": [
+    "EN",
+    "VU"
+   ],
+   "rce_src": "1er proceso RCE: EN en regiones III-IV; VU en XV-II y V-XII",
+   "color": "#7cb342",
+   "file": "data/cyanoliseus_patagonus.geojson",
+   "n": 20,
+   "geom": "punto"
+  }
+ ]
+}

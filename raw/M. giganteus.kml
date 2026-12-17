@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="macronectes_giganteus" id="macronectes_giganteus">
+	<SimpleField name="Description" type="string"></SimpleField>
+	<SimpleField name="Latitud" type="float"></SimpleField>
+	<SimpleField name="Longitud" type="float"></SimpleField>
+	<SimpleField name="Fuente" type="string"></SimpleField>
+	<SimpleField name="URL" type="string"></SimpleField>
+	<SimpleField name="Año" type="int"></SimpleField>
+</Schema>
+<Folder><name>macronectes_giganteus</name>
+  <Placemark id="macronectes_giganteus.1">
+	<name>Isla Noir</name>
+	<ExtendedData><SchemaData schemaUrl="#macronectes_giganteus">
+		<SimpleData name="Latitud">-54.470369</SimpleData>
+		<SimpleData name="Longitud">-73.01888</SimpleData>
+		<SimpleData name="Fuente">Kusch A., M. Marín, D. Ohler &amp; S. Drieschman (2007). Notas sobre la avifauna de isla Noir (54º28’S-73º00`W). Anales del Instituto de la Patagonia 35: 61-66.</SimpleData>
+		<SimpleData name="URL">http://analesdelinstitutodelapatagonia.cl/index.php/analespatagonia/article/download/380/409</SimpleData>
+		<SimpleData name="Año">2004</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-73.0188795678319,-54.4703685940199,0</coordinates></Point>
+  </Placemark>
+  <Placemark id="macronectes_giganteus.2">
+	<name>Isla Diego Ramirez</name>
+	<ExtendedData><SchemaData schemaUrl="#macronectes_giganteus">
+		<SimpleData name="Latitud">-56.511892</SimpleData>
+		<SimpleData name="Longitud">-68.725977</SimpleData>
+		<SimpleData name="Fuente">Marin, M. (2018). Breeding of southern giant petrel Macronectes giganteus in Southern Chile. Marine Ornithology, 46, 57-60.</SimpleData>
+		<SimpleData name="URL">https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=1976&amp;context=marine_ornithology&amp;utm_source=consensus</SimpleData>
+		<SimpleData name="Año">2013</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-68.7259773140432,-56.5118917106011,0</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

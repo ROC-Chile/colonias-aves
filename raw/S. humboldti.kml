@@ -1,0 +1,543 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="spheniscus_humboldti" id="spheniscus_humboldti">
+	<SimpleField name="Name" type="string"></SimpleField>
+	<SimpleField name="Description" type="string"></SimpleField>
+	<SimpleField name="Latitud" type="float"></SimpleField>
+	<SimpleField name="Longitud" type="float"></SimpleField>
+	<SimpleField name="Fuente" type="string"></SimpleField>
+	<SimpleField name="URL" type="string"></SimpleField>
+	<SimpleField name="Año" type="int"></SimpleField>
+</Schema>
+<Folder><name>spheniscus_humboldti</name>
+  <Placemark id="spheniscus_humboldti.1">
+	<name>Islote Punta Patillos</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-20.752444</SimpleData>
+		<SimpleData name="Longitud">-70.200145</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.200145,-20.752444</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.2">
+	<name>Islotes Punta Patache</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-20.811297</SimpleData>
+		<SimpleData name="Longitud">-70.209968</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.209968,-20.811297</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.3">
+	<name>Islote Boliche</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-20.97015</SimpleData>
+		<SimpleData name="Longitud">-70.149817</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.149817,-20.97015</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.4">
+	<name>Islote Guanillos</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-21.972146</SimpleData>
+		<SimpleData name="Longitud">-70.186031</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.186031,-21.972146</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.5">
+	<name>Islote Blanco-Algodonales</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-22.094752</SimpleData>
+		<SimpleData name="Longitud">-70.219061</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.219061,-22.094752</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.6">
+	<name>Islote Duendes-Algodonales</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-22.096062</SimpleData>
+		<SimpleData name="Longitud">-70.220612</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.220612,-22.096062</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.7">
+	<name>Islote Punta Atala</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-22.292701</SimpleData>
+		<SimpleData name="Longitud">-70.245396</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.245396,-22.292701</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.8">
+	<name>Islotes Punta Guasilla</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-22.572361</SimpleData>
+		<SimpleData name="Longitud">-70.290698</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.290698,-22.572361</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.9">
+	<name>Islotes Punta Tames</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-22.660429</SimpleData>
+		<SimpleData name="Longitud">-70.288876</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.288876,-22.660429</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.10">
+	<name>Islotes Punta ltata</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-22.933247</SimpleData>
+		<SimpleData name="Longitud">-70.30895</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.30895,-22.933247</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.11">
+	<name>Islote Abtao-Angamos</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-23.021391</SimpleData>
+		<SimpleData name="Longitud">-70.522352</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.522352,-23.021391</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.12">
+	<name>Islote El Chango</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-23.092244</SimpleData>
+		<SimpleData name="Longitud">-70.576263</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.576263,-23.092244</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.13">
+	<name>Islote Lagarto</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-23.367403</SimpleData>
+		<SimpleData name="Longitud">-70.611523</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.611523,-23.367403</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.14">
+	<name>Isla Santa Maria</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-23.440176</SimpleData>
+		<SimpleData name="Longitud">-70.609243</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.609243,-23.440176</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.15">
+	<name>Islote Blanco-Taltal norte</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-25.354713</SimpleData>
+		<SimpleData name="Longitud">-70.446893</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.446893,-25.354713</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.16">
+	<name>Islote de Afuera</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-25.394179</SimpleData>
+		<SimpleData name="Longitud">-70.516289</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.516289,-25.394179</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.17">
+	<name>Islote Piqueros</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-25.3958</SimpleData>
+		<SimpleData name="Longitud">-70.513633</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.513633,-25.3958</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.18">
+	<name>Islotes Punta Negra</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-25.418491</SimpleData>
+		<SimpleData name="Longitud">-70.525313</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.525313,-25.418491</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.19">
+	<name>Islote Las Tórtolas</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-25.530742</SimpleData>
+		<SimpleData name="Longitud">-70.645275</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.645275,-25.530742</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.20">
+	<name>Islotes Fernández Vial (Huanillos)</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-25.892662</SimpleData>
+		<SimpleData name="Longitud">-70.702745</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.702745,-25.892662</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.21">
+	<name>Isla Pan de Azúcar</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-26.155859</SimpleData>
+		<SimpleData name="Longitud">-70.685836</SimpleData>
+		<SimpleData name="Fuente">Simeone A., P. Arce, M. Daigre, U. Ellenberg  &amp; T. Mattern (2023). Estimate of the Humboldt Penguin breeding population size in Chile. En: Simeone, A., Luna-Jorquera, G., Ellenberg, U. &amp; Mattern, T. (eds). Unravelling the population size and the foraging behaviour of Humboldt penguins in Chile, final report. Pags. 8-20. Sphenisco project, Santiago.</SimpleData>
+		<SimpleData name="URL">https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2025/03/Spheniscus_humboldti_20RCE_PAC.pdf</SimpleData>
+		<SimpleData name="Año">2021</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.6858358147897,-26.1558588711516</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.22">
+	<name>Islote Ramadas</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-27.007805</SimpleData>
+		<SimpleData name="Longitud">-70.809619</SimpleData>
+		<SimpleData name="Fuente">Simeone A., P. Arce, M. Daigre, U. Ellenberg  &amp; T. Mattern (2023). Estimate of the Humboldt Penguin breeding population size in Chile. En: Simeone, A., Luna-Jorquera, G., Ellenberg, U. &amp; Mattern, T. (eds). Unravelling the population size and the foraging behaviour of Humboldt penguins in Chile, final report. Pags. 8-20. Sphenisco project, Santiago.</SimpleData>
+		<SimpleData name="URL">https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2025/03/Spheniscus_humboldti_20RCE_PAC.pdf</SimpleData>
+		<SimpleData name="Año">2021</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.809619,-27.007805</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.23">
+	<name>Islotes Punta Padrones</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-27.050122</SimpleData>
+		<SimpleData name="Longitud">-70.854338</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.854338,-27.050122</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.24">
+	<name>Isla Grande de Atacama</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-27.245246</SimpleData>
+		<SimpleData name="Longitud">-70.973829</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-70.973829,-27.245246</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.25">
+	<name>Islote Punta Cachos</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-27.660215</SimpleData>
+		<SimpleData name="Longitud">-71.039627</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-71.039627,-27.660215</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.26">
+	<name>Islote Cima Cuadrada</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-27.688443</SimpleData>
+		<SimpleData name="Longitud">-71.048398</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-71.048398,-27.688443</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.27">
+	<name>Islote Blanco y Erisal</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-28.460056</SimpleData>
+		<SimpleData name="Longitud">-71.269637</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-71.269637,-28.460056</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.28">
+	<name>Isla Chañaral</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-29.033507</SimpleData>
+		<SimpleData name="Longitud">-71.5774</SimpleData>
+		<SimpleData name="Fuente">Simeone A., P. Arce, M. Daigre, U. Ellenberg  &amp; T. Mattern (2023). Estimate of the Humboldt Penguin breeding population size in Chile. En: Simeone, A., Luna-Jorquera, G., Ellenberg, U. &amp; Mattern, T. (eds). Unravelling the population size and the foraging behaviour of Humboldt penguins in Chile, final report. Pags. 8-20. Sphenisco project, Santiago.</SimpleData>
+		<SimpleData name="URL">https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2025/03/Spheniscus_humboldti_20RCE_PAC.pdf</SimpleData>
+		<SimpleData name="Año">2021</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-71.5774,-29.033507</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.29">
+	<name>Isla Damas</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-29.23484</SimpleData>
+		<SimpleData name="Longitud">-71.526581</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-71.526581,-29.23484</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.30">
+	<name>Isla Choros</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-29.256529</SimpleData>
+		<SimpleData name="Longitud">-71.540026</SimpleData>
+		<SimpleData name="Fuente">Simeone A., P. Arce, M. Daigre, U. Ellenberg  &amp; T. Mattern (2023). Estimate of the Humboldt Penguin breeding population size in Chile. En: Simeone, A., Luna-Jorquera, G., Ellenberg, U. &amp; Mattern, T. (eds). Unravelling the population size and the foraging behaviour of Humboldt penguins in Chile, final report. Pags. 8-20. Sphenisco project, Santiago.</SimpleData>
+		<SimpleData name="URL">https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2025/03/Spheniscus_humboldti_20RCE_PAC.pdf</SimpleData>
+		<SimpleData name="Año">2021</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-71.540026,-29.256529</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.31">
+	<name>Isla Chungungo</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-29.412697</SimpleData>
+		<SimpleData name="Longitud">-71.357039</SimpleData>
+		<SimpleData name="Fuente">Simeone A., P. Arce, M. Daigre, U. Ellenberg  &amp; T. Mattern (2023). Estimate of the Humboldt Penguin breeding population size in Chile. En: Simeone, A., Luna-Jorquera, G., Ellenberg, U. &amp; Mattern, T. (eds). Unravelling the population size and the foraging behaviour of Humboldt penguins in Chile, final report. Pags. 8-20. Sphenisco project, Santiago.</SimpleData>
+		<SimpleData name="URL">https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2025/03/Spheniscus_humboldti_20RCE_PAC.pdf</SimpleData>
+		<SimpleData name="Año">2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-71.357039,-29.412697</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.32">
+	<name>Islote Totoralillo</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-29.486091</SimpleData>
+		<SimpleData name="Longitud">-71.332726</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-71.332726,-29.486091</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.33">
+	<name>Isla Tilgo</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-29.544245</SimpleData>
+		<SimpleData name="Longitud">-71.335881</SimpleData>
+		<SimpleData name="Fuente">Simeone A., P. Arce, M. Daigre, U. Ellenberg  &amp; T. Mattern (2023). Estimate of the Humboldt Penguin breeding population size in Chile. En: Simeone, A., Luna-Jorquera, G., Ellenberg, U. &amp; Mattern, T. (eds). Unravelling the population size and the foraging behaviour of Humboldt penguins in Chile, final report. Pags. 8-20. Sphenisco project, Santiago.</SimpleData>
+		<SimpleData name="URL">https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2025/03/Spheniscus_humboldti_20RCE_PAC.pdf</SimpleData>
+		<SimpleData name="Año">2021</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-71.335881,-29.544245</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.34">
+	<name>Isla Pa¡aros 1</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-29.585546</SimpleData>
+		<SimpleData name="Longitud">-71.53614</SimpleData>
+		<SimpleData name="Fuente">Simeone A., P. Arce, M. Daigre, U. Ellenberg  &amp; T. Mattern (2023). Estimate of the Humboldt Penguin breeding population size in Chile. En: Simeone, A., Luna-Jorquera, G., Ellenberg, U. &amp; Mattern, T. (eds). Unravelling the population size and the foraging behaviour of Humboldt penguins in Chile, final report. Pags. 8-20. Sphenisco project, Santiago.</SimpleData>
+		<SimpleData name="URL">https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2025/03/Spheniscus_humboldti_20RCE_PAC.pdf</SimpleData>
+		<SimpleData name="Año">2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-71.53614,-29.585546</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.35">
+	<name>Isla Verde</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-31.865753</SimpleData>
+		<SimpleData name="Longitud">-71.538848</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-71.538848,-31.865753</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.36">
+	<name>Isla Blanca-Los Vilos</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-31.87732</SimpleData>
+		<SimpleData name="Longitud">-71.528944</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-71.528944,-31.87732</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.37">
+	<name>Isla Huevos</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-31.906403</SimpleData>
+		<SimpleData name="Longitud">-71.526563</SimpleData>
+		<SimpleData name="Fuente">Simeone A., P. Arce, M. Daigre, U. Ellenberg  &amp; T. Mattern (2023). Estimate of the Humboldt Penguin breeding population size in Chile. En: Simeone, A., Luna-Jorquera, G., Ellenberg, U. &amp; Mattern, T. (eds). Unravelling the population size and the foraging behaviour of Humboldt penguins in Chile, final report. Pags. 8-20. Sphenisco project, Santiago.</SimpleData>
+		<SimpleData name="URL">https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2025/03/Spheniscus_humboldti_20RCE_PAC.pdf</SimpleData>
+		<SimpleData name="Año">2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-71.526563,-31.906403</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.38">
+	<name>Islote Locos-Pichidangui</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-32.131437</SimpleData>
+		<SimpleData name="Longitud">-71.530862</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-71.530862,-32.131437</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.39">
+	<name>Islote Los Lobos-Papudo</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-32.47381</SimpleData>
+		<SimpleData name="Longitud">-71.440396</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-71.440396,-32.47381</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.40">
+	<name>Isla Cachagua</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-32.586604</SimpleData>
+		<SimpleData name="Longitud">-71.456992</SimpleData>
+		<SimpleData name="Fuente">Simeone A., P. Arce, M. Daigre, U. Ellenberg  &amp; T. Mattern (2023). Estimate of the Humboldt Penguin breeding population size in Chile. En: Simeone, A., Luna-Jorquera, G., Ellenberg, U. &amp; Mattern, T. (eds). Unravelling the population size and the foraging behaviour of Humboldt penguins in Chile, final report. Pags. 8-20. Sphenisco project, Santiago.</SimpleData>
+		<SimpleData name="URL">https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2025/03/Spheniscus_humboldti_20RCE_PAC.pdf</SimpleData>
+		<SimpleData name="Año">2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-71.456992,-32.586604</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.41">
+	<name>Islote La lsla-Concon</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-32.889726</SimpleData>
+		<SimpleData name="Longitud">-71.521146</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-71.521146,-32.889726</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.42">
+	<name>Islote Pajaro Niño</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-33.359977</SimpleData>
+		<SimpleData name="Longitud">-71.687462</SimpleData>
+		<SimpleData name="Fuente">Simeone A., P. Arce, M. Daigre, U. Ellenberg  &amp; T. Mattern (2023). Estimate of the Humboldt Penguin breeding population size in Chile. En: Simeone, A., Luna-Jorquera, G., Ellenberg, U. &amp; Mattern, T. (eds). Unravelling the population size and the foraging behaviour of Humboldt penguins in Chile, final report. Pags. 8-20. Sphenisco project, Santiago.</SimpleData>
+		<SimpleData name="URL">https://clasificacionespecies.mma.gob.cl/wp-content/uploads/2025/03/Spheniscus_humboldti_20RCE_PAC.pdf</SimpleData>
+		<SimpleData name="Año">2022</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-71.687462,-33.359977</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.43">
+	<name>Isla Pupuya</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-33.972952</SimpleData>
+		<SimpleData name="Longitud">-71.894222</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-71.894222,-33.972952</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.44">
+	<name>Islote Pingüino-Bahia San Pedro</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-40.938961</SimpleData>
+		<SimpleData name="Longitud">-73.90123</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2016</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-73.90123,-40.938961</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.45">
+	<name>Islote Grande-Puñihuil</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-41.921797</SimpleData>
+		<SimpleData name="Longitud">-74.040597</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-74.040597,-41.921797</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.46">
+	<name>Islote Chico-Puñihuil</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-41.923482</SimpleData>
+		<SimpleData name="Longitud">-74.037552</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-74.037552,-41.923482</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.47">
+	<name>Islote Ahuenco</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-42.097822</SimpleData>
+		<SimpleData name="Longitud">-74.056512</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-74.056512,-42.097822</coordinates></Point>
+  </Placemark>
+  <Placemark id="spheniscus_humboldti.48">
+	<name>Isla Metalqui</name>
+	<ExtendedData><SchemaData schemaUrl="#spheniscus_humboldti">
+		<SimpleData name="Latitud">-42.19562</SimpleData>
+		<SimpleData name="Longitud">-74.1486</SimpleData>
+		<SimpleData name="Fuente">Simeone A, G. Luna-Jorquera &amp; R. Aguilar (2018). Censo de pingüinos de Humboldt. Informe final Proyecto FIPA N°2016-33.</SimpleData>
+		<SimpleData name="URL">https://www.esmasqueunpinguino.cl/_astro/INFORME%20FINAL%20Proyecto%20FIPA%20N°2016-33_2018%20%20“Censo%20de%20Pingüinos%20de%20Humboldt”.h2EfrSn2.pdf</SimpleData>
+		<SimpleData name="Año">2017</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-74.1486,-42.19562</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

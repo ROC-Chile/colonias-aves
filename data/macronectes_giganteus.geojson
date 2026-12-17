@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","features":[{"type":"Feature","properties":{"nombre":"Isla Noir"},"geometry":{"type":"Point","coordinates":[-73.01888,-54.470369]}},{"type":"Feature","properties":{"nombre":"Isla Diego Ramirez"},"geometry":{"type":"Point","coordinates":[-68.725977,-56.511892]}}]}

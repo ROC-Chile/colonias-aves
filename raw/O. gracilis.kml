@@ -1,0 +1,1478 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document id="root_doc">
+    <Schema id="o.gracilis_colonias" name="o.gracilis_colonias">
+      <SimpleField name="Name" type="string"/>
+      <SimpleField name="Description" type="string"/>
+      <SimpleField name="Latitud" type="float"/>
+      <SimpleField name="Longitud" type="float"/>
+      <SimpleField name="Fuente" type="string"/>
+      <SimpleField name="URL" type="string"/>
+      <SimpleField name="Año" type="int"/>
+      <SimpleField name="Area" type="float"/>
+    </Schema>
+    <Schema id="O._gracilis.schema">
+      <SimpleField name="Nombre" type="string"/>
+      <SimpleField name="Latitud" type="double"/>
+      <SimpleField name="Longitud" type="double"/>
+      <SimpleField name="Fuente" type="string"/>
+      <SimpleField name="URL" type="string"/>
+      <SimpleField name="Año" type="int"/>
+      <SimpleField name="Area" type="double"/>
+    </Schema>
+    <Schema id="O.gra.schema">
+      <SimpleField name="Nombre" type="string"/>
+      <SimpleField name="Latitud" type="double"/>
+      <SimpleField name="Longitud" type="double"/>
+      <SimpleField name="Fuente" type="string"/>
+      <SimpleField name="URL" type="string"/>
+      <SimpleField name="Año" type="int"/>
+      <SimpleField name="Area" type="double"/>
+    </Schema>
+    <Folder>
+      <name>o.gracilis_colonias</name>
+      <Placemark id="o.gracilis_colonias.1">
+        <name>Quiuña 1</name>
+        <Style>
+          <LineStyle>
+            <color>ff0000ff</color>
+          </LineStyle>
+          <PolyStyle>
+            <fill>0</fill>
+          </PolyStyle>
+        </Style>
+        <ExtendedData>
+          <SchemaData schemaUrl="#o.gracilis_colonias">
+            <SimpleData name="Latitud">-19.56734</SimpleData>
+            <SimpleData name="Longitud">-69.98761</SimpleData>
+            <SimpleData name="Fuente">Medrano et al. 2019,  Malinarich y Vallverdu 2019,  Barros et al. 2020,  Malinarich y Vallverdu 2021</SimpleData>
+            <SimpleData name="URL">https://aveschile.cl/wp-content/uploads/2019/06/Medrano-et-al-21-30.pdf - https://www.sag.gob.cl/sites/default/files/informe_golondrinas_2019.pdf - https://www.redobservadores.cl/wp-content/uploads/2018/02/Breeding-Sites-Distribution-and-Conservation-Status-of-the-White-Vented-Storm-Petrel-Oceanites-gracilis-in-the-Atacama-Desert-2020.pdf - https://www.sag.gob.cl/sites/default/files/informe-golondrinas-2021.pdf</SimpleData>
+            <SimpleData name="Año">2021</SimpleData>
+            <SimpleData name="Area">4886</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <MultiGeometry>
+          <Polygon>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>
+                  -70.0510889175668,-19.5259791295509,0
+                  -70.0465875564463,-19.5277745765626,0
+                  -70.0443368830362,-19.5308751868528,0
+                  -70.0391429798031,-19.5316907039229,0
+                  -70.0306593674572,-19.534301973094,0
+                  -70.0200979027344,-19.5391968454273,0
+                  -70.0086717903825,-19.5416439901081,0
+                  -69.9988185278443,-19.5423578695163,0
+                  -69.9956183644872,-19.5442096507324,0
+                  -69.992614758397,-19.5449965096286,0
+                  -69.9902992009856,-19.5459904722989,0
+                  -69.9876840788887,-19.547041068175,0
+                  -69.9846317934477,-19.5493870657641,0
+                  -69.9824190170224,-19.5513983076615,0
+                  -69.9809309881211,-19.5564869107308,0
+                  -69.980071729421,-19.558376135722,0
+                  -69.978222298111,-19.5597067333465,0
+                  -69.9754348582761,-19.5595017218883,0
+                  -69.9728323245011,-19.557865054701,0
+                  -69.9718365896423,-19.5531383771322,0
+                  -69.9700393182672,-19.5502501224023,0
+                  -69.9655436233757,-19.5490636897934,0
+                  -69.9582009162781,-19.550643465825,0
+                  -69.9545454709005,-19.5541476749815,0
+                  -69.9506095397506,-19.5560392548044,0
+                  -69.9485302768749,-19.5578109585154,0
+                  -69.9479028248268,-19.5610587313127,0
+                  -69.9417855304476,-19.5880232571633,0
+                  -69.9368220685755,-19.6060788651576,0
+                  -69.9380343487466,-19.6230395871206,0
+                  -69.9439208047945,-19.6267902983836,0
+                  -69.9560422708768,-19.6121863975472,0
+                  -69.9683599745221,-19.5969071782784,0
+                  -69.9758524769171,-19.5865561373873,0
+                  -69.9876175759145,-19.5807154204042,0
+                  -70.001651133941,-19.5708951456615,0
+                  -70.0099595234202,-19.5661669271345,0
+                  -70.0186519143658,-19.5655445200043,0
+                  -70.0328221247969,-19.5564526505029,0
+                  -70.0417185812775,-19.5625658672714,0
+                  -70.0467549027539,-19.5608961702194,0
+                  -70.0505696177857,-19.5594273182307,0
+                  -70.0562829295085,-19.5584484761838,0
+                  -70.0593993340555,-19.5553487852326,0
+                  -70.0600918325277,-19.5529016129934,0
+                  -70.0578463825579,-19.5450790340386,0
+                  -70.0564706851483,-19.5389523096577,0
+                  -70.0550717205478,-19.5312013730771,0
+                  -70.0510889175668,-19.5259791295509,0
+                </coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="o.gracilis_colonias.2">
+        <name>Pampa Hermosa</name>
+        <Style>
+          <LineStyle>
+            <color>ff0000ff</color>
+          </LineStyle>
+          <PolyStyle>
+            <fill>0</fill>
+          </PolyStyle>
+        </Style>
+        <ExtendedData>
+          <SchemaData schemaUrl="#o.gracilis_colonias">
+            <SimpleData name="Latitud">-20.67554</SimpleData>
+            <SimpleData name="Longitud">-69.90954</SimpleData>
+            <SimpleData name="Fuente">Malinarich y Vallverdu 2019,  Barros et al. 2020,  Malinarich y Vallverdu 2021,  Carevic et al. 2023</SimpleData>
+            <SimpleData name="URL">https://www.sag.gob.cl/sites/default/files/informe_golondrinas_2019.pdf - https://www.redobservadores.cl/wp-content/uploads/2018/02/Breeding-Sites-Distribution-and-Conservation-Status-of-the-White-Vented-Storm-Petrel-Oceanites-gracilis-in-the-Atacama-Desert-2020.pdf - https://www.sag.gob.cl/sites/default/files/informe-golondrinas-2021.pdf - https://www.tandfonline.com/doi/abs/10.1676/22-00109</SimpleData>
+            <SimpleData name="Año">2022</SimpleData>
+            <SimpleData name="Area">6935</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <MultiGeometry>
+          <Polygon>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>
+                  -69.9820124511708,-20.6647888430368,0
+                  -69.9799050500473,-20.6629659951547,0
+                  -69.9738017537157,-20.66121159285,0
+                  -69.9411709471469,-20.6572313216482,0
+                  -69.9042339881495,-20.6495260302536,0
+                  -69.8920290500192,-20.6458280558235,0
+                  -69.8738460863536,-20.6362879444797,0
+                  -69.8567076235546,-20.6388509171703,0
+                  -69.8492109679019,-20.6402641162407,0
+                  -69.8448021499201,-20.6449188405962,0
+                  -69.8491500610217,-20.686585193785,0
+                  -69.8513607055612,-20.689647707689,0
+                  -69.8548239395414,-20.6900434097203,0
+                  -69.8770005431651,-20.6849878599643,0
+                  -69.8908653776614,-20.6886323505873,0
+                  -69.9008569133645,-20.6883969224139,0
+                  -69.9405430356746,-20.71351860248,0
+                  -69.9427921706356,-20.7143190758052,0
+                  -69.9458096725117,-20.7134768473431,0
+                  -69.9485756737751,-20.7113974387068,0
+                  -69.9581562599734,-20.7034231930415,0
+                  -69.9779081055659,-20.6783899201656,0
+                  -69.9825260617773,-20.6688684178722,0
+                  -69.9826105541633,-20.6668496222832,0
+                  -69.9820124511708,-20.6647888430368,0
+                </coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="o.gracilis_colonias.3">
+        <name>Tocopilla</name>
+        <Style>
+          <LineStyle>
+            <color>ff0000ff</color>
+          </LineStyle>
+          <PolyStyle>
+            <fill>0</fill>
+          </PolyStyle>
+        </Style>
+        <ExtendedData>
+          <SchemaData schemaUrl="#o.gracilis_colonias">
+            <SimpleData name="Latitud">-22.05014</SimpleData>
+            <SimpleData name="Longitud">-70.11599</SimpleData>
+            <SimpleData name="Fuente">Barros et al. 2020</SimpleData>
+            <SimpleData name="URL">https://www.redobservadores.cl/wp-content/uploads/2018/02/Breeding-Sites-Distribution-and-Conservation-Status-of-the-White-Vented-Storm-Petrel-Oceanites-gracilis-in-the-Atacama-Desert-2020.pdf</SimpleData>
+            <SimpleData name="Año">2020</SimpleData>
+            <SimpleData name="Area">73.3</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <MultiGeometry>
+          <Polygon>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>
+                  -70.1132249260746,-22.0461911001594,0
+                  -70.111209543498,-22.0490661744763,0
+                  -70.1118927897602,-22.0527907122493,0
+                  -70.1142435363229,-22.0541819618121,0
+                  -70.1176164382767,-22.0543700499477,0
+                  -70.1206412194559,-22.0518867090305,0
+                  -70.120563192196,-22.0483691587651,0
+                  -70.1179265438296,-22.0458072543222,0
+                  -70.1132249260746,-22.0461911001594,0
+                </coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="o.gracilis_colonias.4">
+        <name>Pampa del Indio Muerto</name>
+        <Style>
+          <LineStyle>
+            <color>ff0000ff</color>
+          </LineStyle>
+          <PolyStyle>
+            <fill>0</fill>
+          </PolyStyle>
+        </Style>
+        <ExtendedData>
+          <SchemaData schemaUrl="#o.gracilis_colonias">
+            <SimpleData name="Latitud">-26.18434</SimpleData>
+            <SimpleData name="Longitud">-69.90009</SimpleData>
+            <SimpleData name="Fuente">Barros et al. 2018,  Medrano et al. 2019,  Barros et al. 2020</SimpleData>
+            <SimpleData name="URL">https://www.redobservadores.cl/wp-content/uploads/2018/09/Atlas_intro.pdf   -   https://aveschile.cl/wp-content/uploads/2019/06/Medrano-et-al-21-30.pdf   -   https://www.redobservadores.cl/wp-content/uploads/2018/02/Breeding-Sites-Distribution-and-Conservation-Status-of-the-White-Vented-Storm-Petrel-Oceanites-gracilis-in-the-Atacama-Desert-2020.pdf</SimpleData>
+            <SimpleData name="Año">2020</SimpleData>
+            <SimpleData name="Area">14326</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <MultiGeometry>
+          <Polygon>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>
+                  -69.915232953426,-26.2376094398246,0
+                  -69.9187601213359,-26.2409415473823,0
+                  -69.9293803513702,-26.251068619607,0
+                  -69.9427108711685,-26.2578224956291,0
+                  -69.9503110938116,-26.2594825889912,0
+                  -69.965045645563,-26.2593185546876,0
+                  -69.9659035833937,-26.2572079525593,0
+                  -69.9668273554237,-26.2542418129778,0
+                  -69.9648323665159,-26.2511637497075,0
+                  -69.9622718545955,-26.2502600590211,0
+                  -69.9564339406,-26.249970166767,0
+                  -69.9515410535773,-26.2492791217947,0
+                  -69.9483001977823,-26.2454197464569,0
+                  -69.9438270986092,-26.2424892620543,0
+                  -69.9375108203355,-26.2370711603039,0
+                  -69.9373565150007,-26.2360197413304,0
+                  -69.9376429656659,-26.2353601064922,0
+                  -69.9414359263581,-26.235401084586,0
+                  -69.9446613846137,-26.2374189896986,0
+                  -69.9487728382524,-26.2407465007676,0
+                  -69.9565318878623,-26.2441154253014,0
+                  -69.9578442048965,-26.2440409058002,0
+                  -69.9603143105537,-26.2428404435446,0
+                  -69.9604174745508,-26.2376434263591,0
+                  -69.9545522605836,-26.2339332530468,0
+                  -69.9436068745321,-26.2332819962602,0
+                  -69.939867875775,-26.2308727631586,0
+                  -69.9397769703943,-26.2286369520789,0
+                  -69.946912105127,-26.2271430373787,0
+                  -69.9480001301665,-26.2264123232599,0
+                  -69.9501181789296,-26.2267929976586,0
+                  -69.9561330518685,-26.2310285819122,0
+                  -69.9657110972486,-26.2339244761631,0
+                  -69.970238754269,-26.2346175179104,0
+                  -69.9744593840116,-26.2334707649039,0
+                  -69.9744242950838,-26.2292613253139,0
+                  -69.9695680323457,-26.2240978388413,0
+                  -69.9509205503294,-26.2178420781244,0
+                  -69.9461408345157,-26.2129403608498,0
+                  -69.9363928181768,-26.2067553719435,0
+                  -69.9360177288336,-26.2054422759699,0
+                  -69.9362312055953,-26.204783117504,0
+                  -69.938936349849,-26.2056863585126,0
+                  -69.9423775537314,-26.207439824805,0
+                  -69.9444840935507,-26.2064393537367,0
+                  -69.9536609632605,-26.2051290361247,0
+                  -69.9581193750171,-26.2064149361707,0
+                  -69.9722704595175,-26.2070435038283,0
+                  -69.9767104649301,-26.2060925480179,0
+                  -69.9777213466023,-26.2049017039156,0
+                  -69.9767235506744,-26.198922827192,0
+                  -69.9719588707801,-26.1958636039561,0
+                  -69.967430539362,-26.1949074792486,0
+                  -69.9653048901307,-26.1935404486034,0
+                  -69.9634654943228,-26.1915137016063,0
+                  -69.9649812929592,-26.1896617955713,0
+                  -69.9687482752688,-26.1867423083443,0
+                  -69.9712768838463,-26.1839626425061,0
+                  -69.9880474110344,-26.1843089056843,0
+                  -69.9922604797508,-26.1825039526195,0
+                  -69.9917245876565,-26.1794819300553,0
+                  -69.9830682854627,-26.1730294366351,0
+                  -69.9818419668286,-26.1658681494562,0
+                  -69.9789028639261,-26.1630597630982,0
+                  -69.9745078650227,-26.1604585036923,0
+                  -69.9696871843304,-26.159241287314,0
+                  -69.9644859583249,-26.1560531467614,0
+                  -69.9579233960324,-26.1557022869165,0
+                  -69.949095687126,-26.1546425240028,0
+                  -69.9358475990667,-26.1567683205352,0
+                  -69.9143687171377,-26.1596689595355,0
+                  -69.9041856271349,-26.16243014517,0
+                  -69.8982878469284,-26.1632563929608,0
+                  -69.8936090197858,-26.1614437303268,0
+                  -69.8982510663188,-26.1584548490837,0
+                  -69.8982012006016,-26.1519431610992,0
+                  -69.920514872902,-26.1533809375263,0
+                  -69.9299997817854,-26.1546355502502,0
+                  -69.9345121313139,-26.1538170120087,0
+                  -69.9360934619499,-26.1510440930419,0
+                  -69.9339527444099,-26.1476375647527,0
+                  -69.9281095815755,-26.1460308949635,0
+                  -69.9145612782685,-26.1469726595179,0
+                  -69.9004914669193,-26.1464693029033,0
+                  -69.8944311519101,-26.1449941689559,0
+                  -69.879198542399,-26.1448906088939,0
+                  -69.8769256145205,-26.1430626763587,0
+                  -69.877635183708,-26.1404930089444,0
+                  -69.8915570044936,-26.1408021970561,0
+                  -69.8968043945482,-26.1408354066492,0
+                  -69.9116736004079,-26.1411367479977,0
+                  -69.9197553099839,-26.1401644924728,0
+                  -69.9213378538383,-26.1375232746467,0
+                  -69.9212469167153,-26.1352216374321,0
+                  -69.9131317967077,-26.1318528478052,0
+                  -69.9035714591999,-26.1300055510417,0
+                  -69.8747993242277,-26.1315644216436,0
+                  -69.8683305961128,-26.1338400069887,0
+                  -69.8582870731312,-26.1356104171204,0
+                  -69.8443511929947,-26.1332589475116,0
+                  -69.8349290010889,-26.130222251741,0
+                  -69.8253814269186,-26.1300141351895,0
+                  -69.8188407244324,-26.1325510425962,0
+                  -69.8160812731902,-26.1339480516901,0
+                  -69.8128790604071,-26.1345581610986,0
+                  -69.8100547862041,-26.1371394417228,0
+                  -69.8068021838901,-26.1410386447232,0
+                  -69.8055980709745,-26.1461103538431,0
+                  -69.80935116605,-26.1513516169768,0
+                  -69.8100107337279,-26.1518741390066,0
+                  -69.8136262014406,-26.158234290717,0
+                  -69.8176124801059,-26.1654473548056,0
+                  -69.8275139359992,-26.1740735335271,0
+                  -69.8301586706826,-26.1769525506118,0
+                  -69.8362527863179,-26.1830346458396,0
+                  -69.8397036400074,-26.1864350142856,0
+                  -69.8380339326419,-26.1874314201695,0
+                  -69.8381985686696,-26.1900615856468,0
+                  -69.8408708567181,-26.1966895752385,0
+                  -69.8434454243626,-26.1998318458063,0
+                  -69.8464160914098,-26.2073130759578,0
+                  -69.8581684624516,-26.2189518551383,0
+                  -69.8697822128525,-26.2312482240014,0
+                  -69.8795924619323,-26.2361875915444,0
+                  -69.881478800927,-26.2348604883123,0
+                  -69.8794129447573,-26.2317158358299,0
+                  -69.8754343181313,-26.2263463824756,0
+                  -69.8771776587899,-26.2254148711315,0
+                  -69.8765567776238,-26.2204195762187,0
+                  -69.8753525941683,-26.2154278265719,0
+                  -69.8766592434362,-26.2146305360556,0
+                  -69.8804916639122,-26.2200008661373,0
+                  -69.8972028430055,-26.2309481081643,0
+                  -69.915232953426,-26.2376094398246,0
+                </coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="o.gracilis_colonias.5">
+        <name>Isla Chungungo</name>
+        <Style>
+          <LineStyle>
+            <color>ff0000ff</color>
+          </LineStyle>
+          <PolyStyle>
+            <fill>0</fill>
+          </PolyStyle>
+        </Style>
+        <ExtendedData>
+          <SchemaData schemaUrl="#o.gracilis_colonias">
+            <SimpleData name="Latitud">-29.412624</SimpleData>
+            <SimpleData name="Longitud">-71.35849</SimpleData>
+            <SimpleData name="Fuente">Schlatter y Marin 1983,  Hertel y Torres-Mura 2003,  Barros et al. 2020</SimpleData>
+            <SimpleData name="URL"><![CDATA[https://www.researchgate.net/publication/350610870_Breeding_of_Elliots_Storm_Petrel_Oceanites_Gracilis_in_Chile   -   https://www.researchgate.net/profile/Juan-Torres-Mura/publication/275343022_DISCOVERY_OF_A_BREEDING_COLONY_OF_ELLIOT'S_STORM-_PETRELS_OCEANITES_GRACILIS_HYDROBATIDAE_IN_CHILE/links/5539092e0cf2239f4e7b90b8/DISCOVERY-OF-A-BREEDING-COLONY-OF-ELLIOTS-STORM-PETRELS-OCEANITES-GRACILIS-HYDROBATIDAE-IN-CHILE.pdf   -   https://www.redobservadores.cl/wp-content/uploads/2018/02/Breeding-Sites-Distribution-and-Conservation-Status-of-the-White-Vented-Storm-Petrel-Oceanites-gracilis-in-the-Atacama-Desert-2020.pdf]]></SimpleData>
+            <SimpleData name="Año">2020</SimpleData>
+            <SimpleData name="Area">32</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <MultiGeometry>
+          <Polygon>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>
+                  -71.3605924148007,-29.4108851595929,0
+                  -71.3591365002134,-29.410471383249,0
+                  -71.3577046236933,-29.4105804679958,0
+                  -71.3571145617132,-29.4103920573956,0
+                  -71.3567388483685,-29.410168453024,0
+                  -71.3561497559655,-29.4100218850847,0
+                  -71.3555071983856,-29.4101483778997,0
+                  -71.3553428168693,-29.4102768779587,0
+                  -71.3550167069572,-29.4106489573765,0
+                  -71.3548289096473,-29.4107988030475,0
+                  -71.3546036923862,-29.4113993511563,0
+                  -71.3546118957186,-29.4117550525519,0
+                  -71.3546949277515,-29.4122454898182,0
+                  -71.35558154102,-29.4133706118092,0
+                  -71.3559956482875,-29.4142215035583,0
+                  -71.3561976960833,-29.4146889016309,0
+                  -71.3570859100054,-29.4153639430457,0
+                  -71.3578355549103,-29.4152146133712,0
+                  -71.358103614463,-29.414916817407,0
+                  -71.3598435620168,-29.4146871407126,0
+                  -71.3604507780677,-29.4145821846475,0
+                  -71.361286230815,-29.4145255092921,0
+                  -71.3621273372233,-29.4141966114368,0
+                  -71.3624878240024,-29.4137611092182,0
+                  -71.3626832049732,-29.4134227297836,0
+                  -71.3626954447026,-29.4124020739181,0
+                  -71.3616503651521,-29.4114054046294,0
+                  -71.3605924148007,-29.4108851595929,0
+                </coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="o.gracilis_colonias.6">
+        <name>Taltal 2</name>
+        <Style>
+          <LineStyle>
+            <color>ff0000ff</color>
+          </LineStyle>
+          <PolyStyle>
+            <fill>0</fill>
+          </PolyStyle>
+        </Style>
+        <ExtendedData>
+          <SchemaData schemaUrl="#o.gracilis_colonias">
+            <SimpleData name="Latitud">-24.93451</SimpleData>
+            <SimpleData name="Longitud">-69.76037</SimpleData>
+            <SimpleData name="Fuente">Proyectos SEA 2024</SimpleData>
+            <SimpleData name="URL">https://infofirma.sea.gob.cl/DocumentosSEA/MostrarDocumento?docId=4b/72/103aee7953b17c853c94cbb467d84b2bba3e</SimpleData>
+            <SimpleData name="Area">2016</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <MultiGeometry>
+          <Polygon>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>
+                  -69.7870149463111,-24.928274182016,0
+                  -69.7844812895865,-24.9251698303252,0
+                  -69.7411209164501,-24.9050347351934,0
+                  -69.7370966204486,-24.9045961837693,0
+                  -69.7346918278194,-24.9059835200143,0
+                  -69.7332010651627,-24.9089251972809,0
+                  -69.7376138298497,-24.9239419168089,0
+                  -69.7617107758608,-24.96701020216,0
+                  -69.7656973777894,-24.9691446349655,0
+                  -69.7684604890892,-24.9686260661419,0
+                  -69.7705557517039,-24.9658643284604,0
+                  -69.7861366869891,-24.9324968869699,0
+                  -69.7870149463111,-24.928274182016,0
+                </coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="o.gracilis_colonias.7">
+        <name>Taltal 1</name>
+        <Style>
+          <LineStyle>
+            <color>ff0000ff</color>
+          </LineStyle>
+          <PolyStyle>
+            <fill>0</fill>
+          </PolyStyle>
+        </Style>
+        <ExtendedData>
+          <SchemaData schemaUrl="#o.gracilis_colonias">
+            <SimpleData name="Latitud">-24.95144</SimpleData>
+            <SimpleData name="Longitud">-70.03553</SimpleData>
+            <SimpleData name="Fuente">Proyectos SEA 2024</SimpleData>
+            <SimpleData name="URL">https://infofirma.sea.gob.cl/DocumentosSEA/MostrarDocumento?docId=2023/09/11/2f56-fa7e-4624-8a5f-3fba9a568e42</SimpleData>
+            <SimpleData name="Area">2205</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <MultiGeometry>
+          <Polygon>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>
+                  -70.0736463722391,-24.9698830082484,0
+                  -70.0743464422661,-24.9657572798165,0
+                  -70.0493165992132,-24.9337189159727,0
+                  -70.0472900198556,-24.9318993142162,0
+                  -70.0417465176312,-24.9303793833947,0
+                  -70.0365185982268,-24.9305075234735,0
+                  -70.0240569610387,-24.9314189014229,0
+                  -70.0216504918237,-24.9322606558191,0
+                  -69.9965404638859,-24.9484770536867,0
+                  -69.9942436031192,-24.9505096597242,0
+                  -69.9939728110922,-24.9543625968585,0
+                  -69.9969123029312,-24.9571854497288,0
+                  -70.0136406968043,-24.9611070358753,0
+                  -70.0699861749969,-24.9721134437966,0
+                  -70.0736463722391,-24.9698830082484,0
+                </coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark id="o.gracilis_colonias.8">
+        <name>Sierra Miranda</name>
+        <Style>
+          <LineStyle>
+            <color>ff0000ff</color>
+          </LineStyle>
+          <PolyStyle>
+            <fill>0</fill>
+          </PolyStyle>
+        </Style>
+        <ExtendedData>
+          <SchemaData schemaUrl="#o.gracilis_colonias">
+            <SimpleData name="Latitud">-22.92119</SimpleData>
+            <SimpleData name="Longitud">-70.07634</SimpleData>
+            <SimpleData name="Fuente">Barros et al. 2020</SimpleData>
+            <SimpleData name="URL">https://www.redobservadores.cl/wp-content/uploads/2018/02/Breeding-Sites-Distribution-and-Conservation-Status-of-the-White-Vented-Storm-Petrel-Oceanites-gracilis-in-the-Atacama-Desert-2020.pdf</SimpleData>
+            <SimpleData name="Año">2020</SimpleData>
+            <SimpleData name="Area">1239</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <MultiGeometry>
+          <Polygon>
+            <outerBoundaryIs>
+              <LinearRing>
+                <coordinates>
+                  -70.0859641871157,-22.9034927594785,0
+                  -70.0793484180248,-22.8948637541854,0
+                  -70.0715040850293,-22.891668864843,0
+                  -70.0642989515289,-22.8959964298563,0
+                  -70.0632807735917,-22.8997640505505,0
+                  -70.0676479199557,-22.9139894077788,0
+                  -70.0687653338862,-22.9297729843476,0
+                  -70.0683373217789,-22.9526647145659,0
+                  -70.0762437034048,-22.9533617216652,0
+                  -70.0842510770375,-22.9412999789923,0
+                  -70.0910365869942,-22.9155288902679,0
+                  -70.089557792542,-22.9107470849957,0
+                  -70.0859641871157,-22.9034927594785,0
+                </coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+    </Folder>
+    <Document id="O._gracilis">
+      <name>O. gracilis</name>
+      <Placemark id="O._gracilis.1">
+        <ExtendedData>
+          <SchemaData schemaUrl="#O._gracilis.schema">
+            <SimpleData name="Nombre">Quiuña 1</SimpleData>
+            <SimpleData name="Latitud">-19.56734</SimpleData>
+            <SimpleData name="Longitud">-69.98761</SimpleData>
+            <SimpleData name="Fuente">Medrano et al. 2019,  Malinarich y Vallverdu 2019,  Barros et al. 2020,  Malinarich y Vallverdu 2021</SimpleData>
+            <SimpleData name="URL">https://aveschile.cl/wp-content/uploads/2019/06/Medrano-et-al-21-30.pdf - https://www.sag.gob.cl/sites/default/files/informe_golondrinas_2019.pdf - https://www.redobservadores.cl/wp-content/uploads/2018/02/Breeding-Sites-Distribution-and-Conservation-Status-of-the-White-Vented-Storm-Petrel-Oceanites-gracilis-in-the-Atacama-Desert-2020.pdf - https://www.sag.gob.cl/sites/default/files/informe-golondrinas-2021.pdf</SimpleData>
+            <SimpleData name="Año">2021</SimpleData>
+            <SimpleData name="Area">4886</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -70.0510889175668,-19.5259791295509,0
+                -70.0465875564463,-19.5277745765626,0
+                -70.0443368830362,-19.5308751868528,0
+                -70.0391429798031,-19.5316907039229,0
+                -70.0306593674572,-19.534301973094,0
+                -70.0200979027344,-19.5391968454273,0
+                -70.0086717903825,-19.5416439901081,0
+                -69.9988185278443,-19.5423578695163,0
+                -69.9956183644872,-19.5442096507324,0
+                -69.992614758397,-19.5449965096286,0
+                -69.9902992009856,-19.5459904722989,0
+                -69.9876840788887,-19.547041068175,0
+                -69.9846317934477,-19.5493870657641,0
+                -69.9824190170224,-19.5513983076615,0
+                -69.9809309881211,-19.5564869107308,0
+                -69.980071729421,-19.558376135722,0
+                -69.978222298111,-19.5597067333465,0
+                -69.9754348582761,-19.5595017218883,0
+                -69.9728323245011,-19.557865054701,0
+                -69.9718365896423,-19.5531383771322,0
+                -69.9700393182672,-19.5502501224023,0
+                -69.9655436233757,-19.5490636897934,0
+                -69.9582009162781,-19.550643465825,0
+                -69.9545454709005,-19.5541476749815,0
+                -69.9506095397506,-19.5560392548044,0
+                -69.9485302768749,-19.5578109585154,0
+                -69.9479028248268,-19.5610587313127,0
+                -69.9417855304476,-19.5880232571633,0
+                -69.9368220685755,-19.6060788651576,0
+                -69.9380343487466,-19.6230395871206,0
+                -69.9439208047945,-19.6267902983836,0
+                -69.9560422708768,-19.6121863975472,0
+                -69.9683599745221,-19.5969071782784,0
+                -69.9758524769171,-19.5865561373873,0
+                -69.9876175759145,-19.5807154204042,0
+                -70.001651133941,-19.5708951456615,0
+                -70.0099595234202,-19.5661669271345,0
+                -70.0186519143658,-19.5655445200043,0
+                -70.0328221247969,-19.5564526505029,0
+                -70.0417185812775,-19.5625658672714,0
+                -70.0467549027539,-19.5608961702194,0
+                -70.0505696177857,-19.5594273182307,0
+                -70.0562829295085,-19.5584484761838,0
+                -70.0593993340555,-19.5553487852326,0
+                -70.0600918325277,-19.5529016129934,0
+                -70.0578463825579,-19.5450790340386,0
+                -70.0564706851483,-19.5389523096577,0
+                -70.0550717205478,-19.5312013730771,0
+                -70.0510889175668,-19.5259791295509,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="O._gracilis.2">
+        <ExtendedData>
+          <SchemaData schemaUrl="#O._gracilis.schema">
+            <SimpleData name="Nombre">Pampa Hermosa</SimpleData>
+            <SimpleData name="Latitud">-20.67554</SimpleData>
+            <SimpleData name="Longitud">-69.90954</SimpleData>
+            <SimpleData name="Fuente">Malinarich y Vallverdu 2019,  Barros et al. 2020,  Malinarich y Vallverdu 2021,  Carevic et al. 2023</SimpleData>
+            <SimpleData name="URL">https://www.sag.gob.cl/sites/default/files/informe_golondrinas_2019.pdf - https://www.redobservadores.cl/wp-content/uploads/2018/02/Breeding-Sites-Distribution-and-Conservation-Status-of-the-White-Vented-Storm-Petrel-Oceanites-gracilis-in-the-Atacama-Desert-2020.pdf - https://www.sag.gob.cl/sites/default/files/informe-golondrinas-2021.pdf - https://www.tandfonline.com/doi/abs/10.1676/22-00109</SimpleData>
+            <SimpleData name="Año">2022</SimpleData>
+            <SimpleData name="Area">6935</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -69.9820124511708,-20.6647888430368,0
+                -69.9799050500473,-20.6629659951547,0
+                -69.9738017537157,-20.66121159285,0
+                -69.9411709471469,-20.6572313216482,0
+                -69.9042339881495,-20.6495260302536,0
+                -69.8920290500192,-20.6458280558235,0
+                -69.8738460863536,-20.6362879444797,0
+                -69.8567076235546,-20.6388509171703,0
+                -69.8492109679019,-20.6402641162407,0
+                -69.8448021499201,-20.6449188405962,0
+                -69.8491500610217,-20.686585193785,0
+                -69.8513607055612,-20.689647707689,0
+                -69.8548239395414,-20.6900434097203,0
+                -69.8770005431651,-20.6849878599643,0
+                -69.8908653776614,-20.6886323505873,0
+                -69.9008569133645,-20.6883969224139,0
+                -69.9405430356746,-20.71351860248,0
+                -69.9427921706356,-20.7143190758052,0
+                -69.9458096725117,-20.7134768473431,0
+                -69.9485756737751,-20.7113974387068,0
+                -69.9581562599734,-20.7034231930415,0
+                -69.9779081055659,-20.6783899201656,0
+                -69.9825260617773,-20.6688684178722,0
+                -69.9826105541633,-20.6668496222832,0
+                -69.9820124511708,-20.6647888430368,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="O._gracilis.3">
+        <ExtendedData>
+          <SchemaData schemaUrl="#O._gracilis.schema">
+            <SimpleData name="Nombre">Tocopilla</SimpleData>
+            <SimpleData name="Latitud">-22.05014</SimpleData>
+            <SimpleData name="Longitud">-70.11599</SimpleData>
+            <SimpleData name="Fuente"><![CDATA[Barros R., Medrano F., Silva R., Schmitt F., Malinarich V., Terán D., Peredo R., Pinto C., Vallverdú A., Fuchs J. & Norambuena H. (2020) Breeding Sites, Distribution and Conservation Status of the White-Vented Storm-Petrel Oceanites gracilis in the Atacama Desert. Ardea (108)]]></SimpleData>
+            <SimpleData name="URL">https://www.redobservadores.cl/wp-content/uploads/2018/02/Breeding-Sites-Distribution-and-Conservation-Status-of-the-White-Vented-Storm-Petrel-Oceanites-gracilis-in-the-Atacama-Desert-2020.pdf</SimpleData>
+            <SimpleData name="Año">2020</SimpleData>
+            <SimpleData name="Area">73.3</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -70.1132249260746,-22.0461911001594,0
+                -70.111209543498,-22.0490661744763,0
+                -70.1118927897602,-22.0527907122493,0
+                -70.1142435363229,-22.0541819618121,0
+                -70.1176164382767,-22.0543700499477,0
+                -70.1206412194559,-22.0518867090305,0
+                -70.120563192196,-22.0483691587651,0
+                -70.1179265438296,-22.0458072543222,0
+                -70.1132249260746,-22.0461911001594,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="O._gracilis.4">
+        <ExtendedData>
+          <SchemaData schemaUrl="#O._gracilis.schema">
+            <SimpleData name="Nombre">Pampa del Indio Muerto</SimpleData>
+            <SimpleData name="Latitud">-26.18434</SimpleData>
+            <SimpleData name="Longitud">-69.90009</SimpleData>
+            <SimpleData name="Fuente">Barros et al. 2018,  Medrano et al. 2019,  Barros et al. 2020</SimpleData>
+            <SimpleData name="URL">https://www.redobservadores.cl/wp-content/uploads/2018/09/Atlas_intro.pdf   -   https://aveschile.cl/wp-content/uploads/2019/06/Medrano-et-al-21-30.pdf   -   https://www.redobservadores.cl/wp-content/uploads/2018/02/Breeding-Sites-Distribution-and-Conservation-Status-of-the-White-Vented-Storm-Petrel-Oceanites-gracilis-in-the-Atacama-Desert-2020.pdf</SimpleData>
+            <SimpleData name="Año">2020</SimpleData>
+            <SimpleData name="Area">14326</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -69.915232953426,-26.2376094398246,0
+                -69.9187601213359,-26.2409415473823,0
+                -69.9293803513702,-26.251068619607,0
+                -69.9427108711685,-26.2578224956291,0
+                -69.9503110938116,-26.2594825889912,0
+                -69.965045645563,-26.2593185546876,0
+                -69.9659035833937,-26.2572079525593,0
+                -69.9668273554237,-26.2542418129778,0
+                -69.9648323665159,-26.2511637497075,0
+                -69.9622718545955,-26.2502600590211,0
+                -69.9564339406,-26.249970166767,0
+                -69.9515410535773,-26.2492791217947,0
+                -69.9483001977823,-26.2454197464569,0
+                -69.9438270986092,-26.2424892620543,0
+                -69.9375108203355,-26.2370711603039,0
+                -69.9373565150007,-26.2360197413304,0
+                -69.9376429656659,-26.2353601064922,0
+                -69.9414359263581,-26.235401084586,0
+                -69.9446613846137,-26.2374189896986,0
+                -69.9487728382524,-26.2407465007676,0
+                -69.9565318878623,-26.2441154253014,0
+                -69.9578442048965,-26.2440409058002,0
+                -69.9603143105537,-26.2428404435446,0
+                -69.9604174745508,-26.2376434263591,0
+                -69.9545522605836,-26.2339332530468,0
+                -69.9436068745321,-26.2332819962602,0
+                -69.939867875775,-26.2308727631586,0
+                -69.9397769703943,-26.2286369520789,0
+                -69.946912105127,-26.2271430373787,0
+                -69.9480001301665,-26.2264123232599,0
+                -69.9501181789296,-26.2267929976586,0
+                -69.9561330518685,-26.2310285819122,0
+                -69.9657110972486,-26.2339244761631,0
+                -69.970238754269,-26.2346175179104,0
+                -69.9744593840116,-26.2334707649039,0
+                -69.9744242950838,-26.2292613253139,0
+                -69.9695680323457,-26.2240978388413,0
+                -69.9509205503294,-26.2178420781244,0
+                -69.9461408345157,-26.2129403608498,0
+                -69.9363928181768,-26.2067553719435,0
+                -69.9360177288336,-26.2054422759699,0
+                -69.9362312055953,-26.204783117504,0
+                -69.938936349849,-26.2056863585126,0
+                -69.9423775537314,-26.207439824805,0
+                -69.9444840935507,-26.2064393537367,0
+                -69.9536609632605,-26.2051290361247,0
+                -69.9581193750171,-26.2064149361707,0
+                -69.9722704595175,-26.2070435038283,0
+                -69.9767104649301,-26.2060925480179,0
+                -69.9777213466023,-26.2049017039156,0
+                -69.9767235506744,-26.198922827192,0
+                -69.9719588707801,-26.1958636039561,0
+                -69.967430539362,-26.1949074792486,0
+                -69.9653048901307,-26.1935404486034,0
+                -69.9634654943228,-26.1915137016063,0
+                -69.9649812929592,-26.1896617955713,0
+                -69.9687482752688,-26.1867423083443,0
+                -69.9712768838463,-26.1839626425061,0
+                -69.9880474110344,-26.1843089056843,0
+                -69.9922604797508,-26.1825039526195,0
+                -69.9917245876565,-26.1794819300553,0
+                -69.9830682854627,-26.1730294366351,0
+                -69.9818419668286,-26.1658681494562,0
+                -69.9789028639261,-26.1630597630982,0
+                -69.9745078650227,-26.1604585036923,0
+                -69.9696871843304,-26.159241287314,0
+                -69.9644859583249,-26.1560531467614,0
+                -69.9579233960324,-26.1557022869165,0
+                -69.949095687126,-26.1546425240028,0
+                -69.9358475990667,-26.1567683205352,0
+                -69.9143687171377,-26.1596689595355,0
+                -69.9041856271349,-26.16243014517,0
+                -69.8982878469284,-26.1632563929608,0
+                -69.8936090197858,-26.1614437303268,0
+                -69.8982510663188,-26.1584548490837,0
+                -69.8982012006016,-26.1519431610992,0
+                -69.920514872902,-26.1533809375263,0
+                -69.9299997817854,-26.1546355502502,0
+                -69.9345121313139,-26.1538170120087,0
+                -69.9360934619499,-26.1510440930419,0
+                -69.9339527444099,-26.1476375647527,0
+                -69.9281095815755,-26.1460308949635,0
+                -69.9145612782685,-26.1469726595179,0
+                -69.9004914669193,-26.1464693029033,0
+                -69.8944311519101,-26.1449941689559,0
+                -69.879198542399,-26.1448906088939,0
+                -69.8769256145205,-26.1430626763587,0
+                -69.877635183708,-26.1404930089444,0
+                -69.8915570044936,-26.1408021970561,0
+                -69.8968043945482,-26.1408354066492,0
+                -69.9116736004079,-26.1411367479977,0
+                -69.9197553099839,-26.1401644924728,0
+                -69.9213378538383,-26.1375232746467,0
+                -69.9212469167153,-26.1352216374321,0
+                -69.9131317967077,-26.1318528478052,0
+                -69.9035714591999,-26.1300055510417,0
+                -69.8747993242277,-26.1315644216436,0
+                -69.8683305961128,-26.1338400069887,0
+                -69.8582870731312,-26.1356104171204,0
+                -69.8443511929947,-26.1332589475116,0
+                -69.8349290010889,-26.130222251741,0
+                -69.8253814269186,-26.1300141351895,0
+                -69.8188407244324,-26.1325510425962,0
+                -69.8160812731902,-26.1339480516901,0
+                -69.8128790604071,-26.1345581610986,0
+                -69.8100547862041,-26.1371394417228,0
+                -69.8068021838901,-26.1410386447232,0
+                -69.8055980709745,-26.1461103538431,0
+                -69.80935116605,-26.1513516169768,0
+                -69.8100107337279,-26.1518741390066,0
+                -69.8136262014406,-26.158234290717,0
+                -69.8176124801059,-26.1654473548056,0
+                -69.8275139359992,-26.1740735335271,0
+                -69.8301586706826,-26.1769525506118,0
+                -69.8362527863179,-26.1830346458396,0
+                -69.8397036400074,-26.1864350142856,0
+                -69.8380339326419,-26.1874314201695,0
+                -69.8381985686696,-26.1900615856468,0
+                -69.8408708567181,-26.1966895752385,0
+                -69.8434454243626,-26.1998318458063,0
+                -69.8464160914098,-26.2073130759578,0
+                -69.8581684624516,-26.2189518551383,0
+                -69.8697822128525,-26.2312482240014,0
+                -69.8795924619323,-26.2361875915444,0
+                -69.881478800927,-26.2348604883123,0
+                -69.8794129447573,-26.2317158358299,0
+                -69.8754343181313,-26.2263463824756,0
+                -69.8771776587899,-26.2254148711315,0
+                -69.8765567776238,-26.2204195762187,0
+                -69.8753525941683,-26.2154278265719,0
+                -69.8766592434362,-26.2146305360556,0
+                -69.8804916639122,-26.2200008661373,0
+                -69.8972028430055,-26.2309481081643,0
+                -69.915232953426,-26.2376094398246,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="O._gracilis.5">
+        <ExtendedData>
+          <SchemaData schemaUrl="#O._gracilis.schema">
+            <SimpleData name="Nombre">Isla Chungungo</SimpleData>
+            <SimpleData name="Latitud">-29.412624</SimpleData>
+            <SimpleData name="Longitud">-71.35849</SimpleData>
+            <SimpleData name="Fuente">Schlatter y Marin 1983,  Hertel y Torres-Mura 2003,  Barros et al. 2020</SimpleData>
+            <SimpleData name="URL"><![CDATA[https://www.researchgate.net/publication/350610870_Breeding_of_Elliots_Storm_Petrel_Oceanites_Gracilis_in_Chile   -   https://www.researchgate.net/profile/Juan-Torres-Mura/publication/275343022_DISCOVERY_OF_A_BREEDING_COLONY_OF_ELLIOT'S_STORM-_PETRELS_OCEANITES_GRACILIS_HYDROBATIDAE_IN_CHILE/links/5539092e0cf2239f4e7b90b8/DISCOVERY-OF-A-BREEDING-COLONY-OF-ELLIOTS-STORM-PETRELS-OCEANITES-GRACILIS-HYDROBATIDAE-IN-CHILE.pdf   -   https://www.redobservadores.cl/wp-content/uploads/2018/02/Breeding-Sites-Distribution-and-Conservation-Status-of-the-White-Vented-Storm-Petrel-Oceanites-gracilis-in-the-Atacama-Desert-2020.pdf]]></SimpleData>
+            <SimpleData name="Año">2020</SimpleData>
+            <SimpleData name="Area">32</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -71.3605924148007,-29.4108851595929,0
+                -71.3591365002134,-29.410471383249,0
+                -71.3577046236933,-29.4105804679958,0
+                -71.3571145617132,-29.4103920573956,0
+                -71.3567388483685,-29.410168453024,0
+                -71.3561497559655,-29.4100218850847,0
+                -71.3555071983856,-29.4101483778997,0
+                -71.3553428168693,-29.4102768779587,0
+                -71.3550167069572,-29.4106489573765,0
+                -71.3548289096473,-29.4107988030475,0
+                -71.3546036923862,-29.4113993511563,0
+                -71.3546118957186,-29.4117550525519,0
+                -71.3546949277515,-29.4122454898182,0
+                -71.35558154102,-29.4133706118092,0
+                -71.3559956482875,-29.4142215035583,0
+                -71.3561976960833,-29.4146889016309,0
+                -71.3570859100054,-29.4153639430457,0
+                -71.3578355549103,-29.4152146133712,0
+                -71.358103614463,-29.414916817407,0
+                -71.3598435620168,-29.4146871407126,0
+                -71.3604507780677,-29.4145821846475,0
+                -71.361286230815,-29.4145255092921,0
+                -71.3621273372233,-29.4141966114368,0
+                -71.3624878240024,-29.4137611092182,0
+                -71.3626832049732,-29.4134227297836,0
+                -71.3626954447026,-29.4124020739181,0
+                -71.3616503651521,-29.4114054046294,0
+                -71.3605924148007,-29.4108851595929,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="O._gracilis.6">
+        <ExtendedData>
+          <SchemaData schemaUrl="#O._gracilis.schema">
+            <SimpleData name="Nombre">Taltal 2</SimpleData>
+            <SimpleData name="Latitud">-24.93451</SimpleData>
+            <SimpleData name="Longitud">-69.76037</SimpleData>
+            <SimpleData name="Fuente">Proyectos SEA 2024</SimpleData>
+            <SimpleData name="URL">https://infofirma.sea.gob.cl/DocumentosSEA/MostrarDocumento?docId=4b/72/103aee7953b17c853c94cbb467d84b2bba3e</SimpleData>
+            <SimpleData name="Area">2016</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -69.7870149463111,-24.928274182016,0
+                -69.7844812895865,-24.9251698303252,0
+                -69.7411209164501,-24.9050347351934,0
+                -69.7370966204486,-24.9045961837693,0
+                -69.7346918278194,-24.9059835200143,0
+                -69.7332010651627,-24.9089251972809,0
+                -69.7376138298497,-24.9239419168089,0
+                -69.7617107758608,-24.96701020216,0
+                -69.7656973777894,-24.9691446349655,0
+                -69.7684604890892,-24.9686260661419,0
+                -69.7705557517039,-24.9658643284604,0
+                -69.7861366869891,-24.9324968869699,0
+                -69.7870149463111,-24.928274182016,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="O._gracilis.7">
+        <ExtendedData>
+          <SchemaData schemaUrl="#O._gracilis.schema">
+            <SimpleData name="Nombre">Taltal 1</SimpleData>
+            <SimpleData name="Latitud">-24.95144</SimpleData>
+            <SimpleData name="Longitud">-70.03553</SimpleData>
+            <SimpleData name="Fuente">Proyectos SEA 2024</SimpleData>
+            <SimpleData name="URL">https://infofirma.sea.gob.cl/DocumentosSEA/MostrarDocumento?docId=2023/09/11/2f56-fa7e-4624-8a5f-3fba9a568e42</SimpleData>
+            <SimpleData name="Area">2205</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -70.0736463722391,-24.9698830082484,0
+                -70.0743464422661,-24.9657572798165,0
+                -70.0493165992132,-24.9337189159727,0
+                -70.0472900198556,-24.9318993142162,0
+                -70.0417465176312,-24.9303793833947,0
+                -70.0365185982268,-24.9305075234735,0
+                -70.0240569610387,-24.9314189014229,0
+                -70.0216504918237,-24.9322606558191,0
+                -69.9965404638859,-24.9484770536867,0
+                -69.9942436031192,-24.9505096597242,0
+                -69.9939728110922,-24.9543625968585,0
+                -69.9969123029312,-24.9571854497288,0
+                -70.0136406968043,-24.9611070358753,0
+                -70.0699861749969,-24.9721134437966,0
+                -70.0736463722391,-24.9698830082484,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="O._gracilis.8">
+        <ExtendedData>
+          <SchemaData schemaUrl="#O._gracilis.schema">
+            <SimpleData name="Nombre">Sierra Miranda</SimpleData>
+            <SimpleData name="Latitud">-22.92119</SimpleData>
+            <SimpleData name="Longitud">-70.07634</SimpleData>
+            <SimpleData name="Fuente"><![CDATA[Barros R., Medrano F., Silva R., Schmitt F., Malinarich V., Terán D., Peredo R., Pinto C., Vallverdú A., Fuchs J. & Norambuena H. (2020) Breeding Sites, Distribution and Conservation Status of the White-Vented Storm-Petrel Oceanites gracilis in the Atacama Desert. Ardea (108)]]></SimpleData>
+            <SimpleData name="URL">https://www.redobservadores.cl/wp-content/uploads/2018/02/Breeding-Sites-Distribution-and-Conservation-Status-of-the-White-Vented-Storm-Petrel-Oceanites-gracilis-in-the-Atacama-Desert-2020.pdf</SimpleData>
+            <SimpleData name="Año">2020</SimpleData>
+            <SimpleData name="Area">1239</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -70.0859641871157,-22.9034927594785,0
+                -70.0793484180248,-22.8948637541854,0
+                -70.0715040850293,-22.891668864843,0
+                -70.0642989515289,-22.8959964298563,0
+                -70.0632807735917,-22.8997640505505,0
+                -70.0676479199557,-22.9139894077788,0
+                -70.0687653338862,-22.9297729843476,0
+                -70.0683373217789,-22.9526647145659,0
+                -70.0762437034048,-22.9533617216652,0
+                -70.0842510770375,-22.9412999789923,0
+                -70.0910365869942,-22.9155288902679,0
+                -70.089557792542,-22.9107470849957,0
+                -70.0859641871157,-22.9034927594785,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Document>
+    <Document id="O.gra">
+      <name>O.gra</name>
+      <Placemark id="O.gra.1">
+        <ExtendedData>
+          <SchemaData schemaUrl="#O.gra.schema">
+            <SimpleData name="Nombre">Quiuña 1</SimpleData>
+            <SimpleData name="Latitud">-19.56734</SimpleData>
+            <SimpleData name="Longitud">-69.98761</SimpleData>
+            <SimpleData name="Fuente">Medrano et al. 2019,  Malinarich y Vallverdu 2019,  Barros et al. 2020,  Malinarich y Vallverdu 2021</SimpleData>
+            <SimpleData name="URL">https://aveschile.cl/wp-content/uploads/2019/06/Medrano-et-al-21-30.pdf - https://www.sag.gob.cl/sites/default/files/informe_golondrinas_2019.pdf - https://www.redobservadores.cl/wp-content/uploads/2018/02/Breeding-Sites-Distribution-and-Conservation-Status-of-the-White-Vented-Storm-Petrel-Oceanites-gracilis-in-the-Atacama-Desert-2020.pdf - https://www.sag.gob.cl/sites/default/files/informe-golondrinas-2021.pdf</SimpleData>
+            <SimpleData name="Año">2021</SimpleData>
+            <SimpleData name="Area">4886</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -70.0510889175668,-19.5259791295509,0
+                -70.0465875564463,-19.5277745765626,0
+                -70.0443368830362,-19.5308751868528,0
+                -70.0391429798031,-19.5316907039229,0
+                -70.0306593674572,-19.534301973094,0
+                -70.0200979027344,-19.5391968454273,0
+                -70.0086717903825,-19.5416439901081,0
+                -69.9988185278443,-19.5423578695163,0
+                -69.9956183644872,-19.5442096507324,0
+                -69.992614758397,-19.5449965096286,0
+                -69.9902992009856,-19.5459904722989,0
+                -69.9876840788887,-19.547041068175,0
+                -69.9846317934477,-19.5493870657641,0
+                -69.9824190170224,-19.5513983076615,0
+                -69.9809309881211,-19.5564869107308,0
+                -69.980071729421,-19.558376135722,0
+                -69.978222298111,-19.5597067333465,0
+                -69.9754348582761,-19.5595017218883,0
+                -69.9728323245011,-19.557865054701,0
+                -69.9718365896423,-19.5531383771322,0
+                -69.9700393182672,-19.5502501224023,0
+                -69.9655436233757,-19.5490636897934,0
+                -69.9582009162781,-19.550643465825,0
+                -69.9545454709005,-19.5541476749815,0
+                -69.9506095397506,-19.5560392548044,0
+                -69.9485302768749,-19.5578109585154,0
+                -69.9479028248268,-19.5610587313127,0
+                -69.9417855304476,-19.5880232571633,0
+                -69.9368220685755,-19.6060788651576,0
+                -69.9380343487466,-19.6230395871206,0
+                -69.9439208047945,-19.6267902983836,0
+                -69.9560422708768,-19.6121863975472,0
+                -69.9683599745221,-19.5969071782784,0
+                -69.9758524769171,-19.5865561373873,0
+                -69.9876175759145,-19.5807154204042,0
+                -70.001651133941,-19.5708951456615,0
+                -70.0099595234202,-19.5661669271345,0
+                -70.0186519143658,-19.5655445200043,0
+                -70.0328221247969,-19.5564526505029,0
+                -70.0417185812775,-19.5625658672714,0
+                -70.0467549027539,-19.5608961702194,0
+                -70.0505696177857,-19.5594273182307,0
+                -70.0562829295085,-19.5584484761838,0
+                -70.0593993340555,-19.5553487852326,0
+                -70.0600918325277,-19.5529016129934,0
+                -70.0578463825579,-19.5450790340386,0
+                -70.0564706851483,-19.5389523096577,0
+                -70.0550717205478,-19.5312013730771,0
+                -70.0510889175668,-19.5259791295509,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="O.gra.2">
+        <ExtendedData>
+          <SchemaData schemaUrl="#O.gra.schema">
+            <SimpleData name="Nombre">Pampa Hermosa</SimpleData>
+            <SimpleData name="Latitud">-20.67554</SimpleData>
+            <SimpleData name="Longitud">-69.90954</SimpleData>
+            <SimpleData name="Fuente">Malinarich y Vallverdu 2019,  Barros et al. 2020,  Malinarich y Vallverdu 2021,  Carevic et al. 2023</SimpleData>
+            <SimpleData name="URL">https://www.sag.gob.cl/sites/default/files/informe_golondrinas_2019.pdf - https://www.redobservadores.cl/wp-content/uploads/2018/02/Breeding-Sites-Distribution-and-Conservation-Status-of-the-White-Vented-Storm-Petrel-Oceanites-gracilis-in-the-Atacama-Desert-2020.pdf - https://www.sag.gob.cl/sites/default/files/informe-golondrinas-2021.pdf - https://www.tandfonline.com/doi/abs/10.1676/22-00109</SimpleData>
+            <SimpleData name="Año">2022</SimpleData>
+            <SimpleData name="Area">6935</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -69.9820124511708,-20.6647888430368,0
+                -69.9799050500473,-20.6629659951547,0
+                -69.9738017537157,-20.66121159285,0
+                -69.9411709471469,-20.6572313216482,0
+                -69.9042339881495,-20.6495260302536,0
+                -69.8920290500192,-20.6458280558235,0
+                -69.8738460863536,-20.6362879444797,0
+                -69.8567076235546,-20.6388509171703,0
+                -69.8492109679019,-20.6402641162407,0
+                -69.8448021499201,-20.6449188405962,0
+                -69.8491500610217,-20.686585193785,0
+                -69.8513607055612,-20.689647707689,0
+                -69.8548239395414,-20.6900434097203,0
+                -69.8770005431651,-20.6849878599643,0
+                -69.8908653776614,-20.6886323505873,0
+                -69.9008569133645,-20.6883969224139,0
+                -69.9405430356746,-20.71351860248,0
+                -69.9427921706356,-20.7143190758052,0
+                -69.9458096725117,-20.7134768473431,0
+                -69.9485756737751,-20.7113974387068,0
+                -69.9581562599734,-20.7034231930415,0
+                -69.9779081055659,-20.6783899201656,0
+                -69.9825260617773,-20.6688684178722,0
+                -69.9826105541633,-20.6668496222832,0
+                -69.9820124511708,-20.6647888430368,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="O.gra.3">
+        <ExtendedData>
+          <SchemaData schemaUrl="#O.gra.schema">
+            <SimpleData name="Nombre">Tocopilla</SimpleData>
+            <SimpleData name="Latitud">-22.05014</SimpleData>
+            <SimpleData name="Longitud">-70.11599</SimpleData>
+            <SimpleData name="Fuente">Barros R., Medrano F., Silva R., Schmitt F., Malinarich V., Terán D., Peredo R., Pinto C., Vallverdú A., Fuchs J. and Norambuena H. (2020) Breeding Sites, Distribution and Conservation Status of the White-Vented Storm-Petrel Oceanites gracilis in the Atacama Desert. Ardea (108)</SimpleData>
+            <SimpleData name="URL">https://www.redobservadores.cl/wp-content/uploads/2018/02/Breeding-Sites-Distribution-and-Conservation-Status-of-the-White-Vented-Storm-Petrel-Oceanites-gracilis-in-the-Atacama-Desert-2020.pdf</SimpleData>
+            <SimpleData name="Año">2020</SimpleData>
+            <SimpleData name="Area">73.3</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -70.1132249260746,-22.0461911001594,0
+                -70.111209543498,-22.0490661744763,0
+                -70.1118927897602,-22.0527907122493,0
+                -70.1142435363229,-22.0541819618121,0
+                -70.1176164382767,-22.0543700499477,0
+                -70.1206412194559,-22.0518867090305,0
+                -70.120563192196,-22.0483691587651,0
+                -70.1179265438296,-22.0458072543222,0
+                -70.1132249260746,-22.0461911001594,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="O.gra.4">
+        <ExtendedData>
+          <SchemaData schemaUrl="#O.gra.schema">
+            <SimpleData name="Nombre">Pampa del Indio Muerto</SimpleData>
+            <SimpleData name="Latitud">-26.18434</SimpleData>
+            <SimpleData name="Longitud">-69.90009</SimpleData>
+            <SimpleData name="Fuente">Barros et al. 2018,  Medrano et al. 2019,  Barros et al. 2020</SimpleData>
+            <SimpleData name="URL">https://www.redobservadores.cl/wp-content/uploads/2018/09/Atlas_intro.pdf   -   https://aveschile.cl/wp-content/uploads/2019/06/Medrano-et-al-21-30.pdf   -   https://www.redobservadores.cl/wp-content/uploads/2018/02/Breeding-Sites-Distribution-and-Conservation-Status-of-the-White-Vented-Storm-Petrel-Oceanites-gracilis-in-the-Atacama-Desert-2020.pdf</SimpleData>
+            <SimpleData name="Año">2020</SimpleData>
+            <SimpleData name="Area">14326</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -69.915232953426,-26.2376094398246,0
+                -69.9187601213359,-26.2409415473823,0
+                -69.9293803513702,-26.251068619607,0
+                -69.9427108711685,-26.2578224956291,0
+                -69.9503110938116,-26.2594825889912,0
+                -69.965045645563,-26.2593185546876,0
+                -69.9659035833937,-26.2572079525593,0
+                -69.9668273554237,-26.2542418129778,0
+                -69.9648323665159,-26.2511637497075,0
+                -69.9622718545955,-26.2502600590211,0
+                -69.9564339406,-26.249970166767,0
+                -69.9515410535773,-26.2492791217947,0
+                -69.9483001977823,-26.2454197464569,0
+                -69.9438270986092,-26.2424892620543,0
+                -69.9375108203355,-26.2370711603039,0
+                -69.9373565150007,-26.2360197413304,0
+                -69.9376429656659,-26.2353601064922,0
+                -69.9414359263581,-26.235401084586,0
+                -69.9446613846137,-26.2374189896986,0
+                -69.9487728382524,-26.2407465007676,0
+                -69.9565318878623,-26.2441154253014,0
+                -69.9578442048965,-26.2440409058002,0
+                -69.9603143105537,-26.2428404435446,0
+                -69.9604174745508,-26.2376434263591,0
+                -69.9545522605836,-26.2339332530468,0
+                -69.9436068745321,-26.2332819962602,0
+                -69.939867875775,-26.2308727631586,0
+                -69.9397769703943,-26.2286369520789,0
+                -69.946912105127,-26.2271430373787,0
+                -69.9480001301665,-26.2264123232599,0
+                -69.9501181789296,-26.2267929976586,0
+                -69.9561330518685,-26.2310285819122,0
+                -69.9657110972486,-26.2339244761631,0
+                -69.970238754269,-26.2346175179104,0
+                -69.9744593840116,-26.2334707649039,0
+                -69.9744242950838,-26.2292613253139,0
+                -69.9695680323457,-26.2240978388413,0
+                -69.9509205503294,-26.2178420781244,0
+                -69.9461408345157,-26.2129403608498,0
+                -69.9363928181768,-26.2067553719435,0
+                -69.9360177288336,-26.2054422759699,0
+                -69.9362312055953,-26.204783117504,0
+                -69.938936349849,-26.2056863585126,0
+                -69.9423775537314,-26.207439824805,0
+                -69.9444840935507,-26.2064393537367,0
+                -69.9536609632605,-26.2051290361247,0
+                -69.9581193750171,-26.2064149361707,0
+                -69.9722704595175,-26.2070435038283,0
+                -69.9767104649301,-26.2060925480179,0
+                -69.9777213466023,-26.2049017039156,0
+                -69.9767235506744,-26.198922827192,0
+                -69.9719588707801,-26.1958636039561,0
+                -69.967430539362,-26.1949074792486,0
+                -69.9653048901307,-26.1935404486034,0
+                -69.9634654943228,-26.1915137016063,0
+                -69.9649812929592,-26.1896617955713,0
+                -69.9687482752688,-26.1867423083443,0
+                -69.9712768838463,-26.1839626425061,0
+                -69.9880474110344,-26.1843089056843,0
+                -69.9922604797508,-26.1825039526195,0
+                -69.9917245876565,-26.1794819300553,0
+                -69.9830682854627,-26.1730294366351,0
+                -69.9818419668286,-26.1658681494562,0
+                -69.9789028639261,-26.1630597630982,0
+                -69.9745078650227,-26.1604585036923,0
+                -69.9696871843304,-26.159241287314,0
+                -69.9644859583249,-26.1560531467614,0
+                -69.9579233960324,-26.1557022869165,0
+                -69.949095687126,-26.1546425240028,0
+                -69.9358475990667,-26.1567683205352,0
+                -69.9143687171377,-26.1596689595355,0
+                -69.9041856271349,-26.16243014517,0
+                -69.8982878469284,-26.1632563929608,0
+                -69.8936090197858,-26.1614437303268,0
+                -69.8982510663188,-26.1584548490837,0
+                -69.8982012006016,-26.1519431610992,0
+                -69.920514872902,-26.1533809375263,0
+                -69.9299997817854,-26.1546355502502,0
+                -69.9345121313139,-26.1538170120087,0
+                -69.9360934619499,-26.1510440930419,0
+                -69.9339527444099,-26.1476375647527,0
+                -69.9281095815755,-26.1460308949635,0
+                -69.9145612782685,-26.1469726595179,0
+                -69.9004914669193,-26.1464693029033,0
+                -69.8944311519101,-26.1449941689559,0
+                -69.879198542399,-26.1448906088939,0
+                -69.8769256145205,-26.1430626763587,0
+                -69.877635183708,-26.1404930089444,0
+                -69.8915570044936,-26.1408021970561,0
+                -69.8968043945482,-26.1408354066492,0
+                -69.9116736004079,-26.1411367479977,0
+                -69.9197553099839,-26.1401644924728,0
+                -69.9213378538383,-26.1375232746467,0
+                -69.9212469167153,-26.1352216374321,0
+                -69.9131317967077,-26.1318528478052,0
+                -69.9035714591999,-26.1300055510417,0
+                -69.8747993242277,-26.1315644216436,0
+                -69.8683305961128,-26.1338400069887,0
+                -69.8582870731312,-26.1356104171204,0
+                -69.8443511929947,-26.1332589475116,0
+                -69.8349290010889,-26.130222251741,0
+                -69.8253814269186,-26.1300141351895,0
+                -69.8188407244324,-26.1325510425962,0
+                -69.8160812731902,-26.1339480516901,0
+                -69.8128790604071,-26.1345581610986,0
+                -69.8100547862041,-26.1371394417228,0
+                -69.8068021838901,-26.1410386447232,0
+                -69.8055980709745,-26.1461103538431,0
+                -69.80935116605,-26.1513516169768,0
+                -69.8100107337279,-26.1518741390066,0
+                -69.8136262014406,-26.158234290717,0
+                -69.8176124801059,-26.1654473548056,0
+                -69.8275139359992,-26.1740735335271,0
+                -69.8301586706826,-26.1769525506118,0
+                -69.8362527863179,-26.1830346458396,0
+                -69.8397036400074,-26.1864350142856,0
+                -69.8380339326419,-26.1874314201695,0
+                -69.8381985686696,-26.1900615856468,0
+                -69.8408708567181,-26.1966895752385,0
+                -69.8434454243626,-26.1998318458063,0
+                -69.8464160914098,-26.2073130759578,0
+                -69.8581684624516,-26.2189518551383,0
+                -69.8697822128525,-26.2312482240014,0
+                -69.8795924619323,-26.2361875915444,0
+                -69.881478800927,-26.2348604883123,0
+                -69.8794129447573,-26.2317158358299,0
+                -69.8754343181313,-26.2263463824756,0
+                -69.8771776587899,-26.2254148711315,0
+                -69.8765567776238,-26.2204195762187,0
+                -69.8753525941683,-26.2154278265719,0
+                -69.8766592434362,-26.2146305360556,0
+                -69.8804916639122,-26.2200008661373,0
+                -69.8972028430055,-26.2309481081643,0
+                -69.915232953426,-26.2376094398246,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="O.gra.5">
+        <ExtendedData>
+          <SchemaData schemaUrl="#O.gra.schema">
+            <SimpleData name="Nombre">Isla Chungungo</SimpleData>
+            <SimpleData name="Latitud">-29.412624</SimpleData>
+            <SimpleData name="Longitud">-71.35849</SimpleData>
+            <SimpleData name="Fuente">Schlatter y Marin 1983,  Hertel y Torres-Mura 2003,  Barros et al. 2020</SimpleData>
+            <SimpleData name="URL"><![CDATA[https://www.researchgate.net/publication/350610870_Breeding_of_Elliots_Storm_Petrel_Oceanites_Gracilis_in_Chile   -   https://www.researchgate.net/profile/Juan-Torres-Mura/publication/275343022_DISCOVERY_OF_A_BREEDING_COLONY_OF_ELLIOT'S_STORM-_PETRELS_OCEANITES_GRACILIS_HYDROBATIDAE_IN_CHILE/links/5539092e0cf2239f4e7b90b8/DISCOVERY-OF-A-BREEDING-COLONY-OF-ELLIOTS-STORM-PETRELS-OCEANITES-GRACILIS-HYDROBATIDAE-IN-CHILE.pdf   -   https://www.redobservadores.cl/wp-content/uploads/2018/02/Breeding-Sites-Distribution-and-Conservation-Status-of-the-White-Vented-Storm-Petrel-Oceanites-gracilis-in-the-Atacama-Desert-2020.pdf]]></SimpleData>
+            <SimpleData name="Año">2020</SimpleData>
+            <SimpleData name="Area">32</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -71.3605924148007,-29.4108851595929,0
+                -71.3591365002134,-29.410471383249,0
+                -71.3577046236933,-29.4105804679958,0
+                -71.3571145617132,-29.4103920573956,0
+                -71.3567388483685,-29.410168453024,0
+                -71.3561497559655,-29.4100218850847,0
+                -71.3555071983856,-29.4101483778997,0
+                -71.3553428168693,-29.4102768779587,0
+                -71.3550167069572,-29.4106489573765,0
+                -71.3548289096473,-29.4107988030475,0
+                -71.3546036923862,-29.4113993511563,0
+                -71.3546118957186,-29.4117550525519,0
+                -71.3546949277515,-29.4122454898182,0
+                -71.35558154102,-29.4133706118092,0
+                -71.3559956482875,-29.4142215035583,0
+                -71.3561976960833,-29.4146889016309,0
+                -71.3570859100054,-29.4153639430457,0
+                -71.3578355549103,-29.4152146133712,0
+                -71.358103614463,-29.414916817407,0
+                -71.3598435620168,-29.4146871407126,0
+                -71.3604507780677,-29.4145821846475,0
+                -71.361286230815,-29.4145255092921,0
+                -71.3621273372233,-29.4141966114368,0
+                -71.3624878240024,-29.4137611092182,0
+                -71.3626832049732,-29.4134227297836,0
+                -71.3626954447026,-29.4124020739181,0
+                -71.3616503651521,-29.4114054046294,0
+                -71.3605924148007,-29.4108851595929,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="O.gra.6">
+        <ExtendedData>
+          <SchemaData schemaUrl="#O.gra.schema">
+            <SimpleData name="Nombre">Taltal 2</SimpleData>
+            <SimpleData name="Latitud">-24.93451</SimpleData>
+            <SimpleData name="Longitud">-69.76037</SimpleData>
+            <SimpleData name="Fuente">Proyectos SEA 2024</SimpleData>
+            <SimpleData name="URL">https://infofirma.sea.gob.cl/DocumentosSEA/MostrarDocumento?docId=4b/72/103aee7953b17c853c94cbb467d84b2bba3e</SimpleData>
+            <SimpleData name="Area">2016</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -69.7870149463111,-24.928274182016,0
+                -69.7844812895865,-24.9251698303252,0
+                -69.7411209164501,-24.9050347351934,0
+                -69.7370966204486,-24.9045961837693,0
+                -69.7346918278194,-24.9059835200143,0
+                -69.7332010651627,-24.9089251972809,0
+                -69.7376138298497,-24.9239419168089,0
+                -69.7617107758608,-24.96701020216,0
+                -69.7656973777894,-24.9691446349655,0
+                -69.7684604890892,-24.9686260661419,0
+                -69.7705557517039,-24.9658643284604,0
+                -69.7861366869891,-24.9324968869699,0
+                -69.7870149463111,-24.928274182016,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="O.gra.7">
+        <ExtendedData>
+          <SchemaData schemaUrl="#O.gra.schema">
+            <SimpleData name="Nombre">Taltal 1</SimpleData>
+            <SimpleData name="Latitud">-24.95144</SimpleData>
+            <SimpleData name="Longitud">-70.03553</SimpleData>
+            <SimpleData name="Fuente">Proyectos SEA 2024</SimpleData>
+            <SimpleData name="URL">https://infofirma.sea.gob.cl/DocumentosSEA/MostrarDocumento?docId=2023/09/11/2f56-fa7e-4624-8a5f-3fba9a568e42</SimpleData>
+            <SimpleData name="Area">2205</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -70.0736463722391,-24.9698830082484,0
+                -70.0743464422661,-24.9657572798165,0
+                -70.0493165992132,-24.9337189159727,0
+                -70.0472900198556,-24.9318993142162,0
+                -70.0417465176312,-24.9303793833947,0
+                -70.0365185982268,-24.9305075234735,0
+                -70.0240569610387,-24.9314189014229,0
+                -70.0216504918237,-24.9322606558191,0
+                -69.9965404638859,-24.9484770536867,0
+                -69.9942436031192,-24.9505096597242,0
+                -69.9939728110922,-24.9543625968585,0
+                -69.9969123029312,-24.9571854497288,0
+                -70.0136406968043,-24.9611070358753,0
+                -70.0699861749969,-24.9721134437966,0
+                -70.0736463722391,-24.9698830082484,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark id="O.gra.8">
+        <ExtendedData>
+          <SchemaData schemaUrl="#O.gra.schema">
+            <SimpleData name="Nombre">Sierra Miranda</SimpleData>
+            <SimpleData name="Latitud">-22.92119</SimpleData>
+            <SimpleData name="Longitud">-70.07634</SimpleData>
+            <SimpleData name="Fuente">Barros R., Medrano F., Silva R., Schmitt F., Malinarich V., Terán D., Peredo R., Pinto C., Vallverdú A., Fuchs J. and Norambuena H. (2020) Breeding Sites, Distribution and Conservation Status of the White-Vented Storm-Petrel Oceanites gracilis in the Atacama Desert. Ardea (108)</SimpleData>
+            <SimpleData name="URL">https://www.redobservadores.cl/wp-content/uploads/2018/02/Breeding-Sites-Distribution-and-Conservation-Status-of-the-White-Vented-Storm-Petrel-Oceanites-gracilis-in-the-Atacama-Desert-2020.pdf</SimpleData>
+            <SimpleData name="Año">2020</SimpleData>
+            <SimpleData name="Area">1239</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates>
+                -70.0859641871157,-22.9034927594785,0
+                -70.0793484180248,-22.8948637541854,0
+                -70.0715040850293,-22.891668864843,0
+                -70.0642989515289,-22.8959964298563,0
+                -70.0632807735917,-22.8997640505505,0
+                -70.0676479199557,-22.9139894077788,0
+                -70.0687653338862,-22.9297729843476,0
+                -70.0683373217789,-22.9526647145659,0
+                -70.0762437034048,-22.9533617216652,0
+                -70.0842510770375,-22.9412999789923,0
+                -70.0910365869942,-22.9155288902679,0
+                -70.089557792542,-22.9107470849957,0
+                -70.0859641871157,-22.9034927594785,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Document>
+  </Document>
+</kml>

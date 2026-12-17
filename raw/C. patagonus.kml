@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="C.patagonus___Loreras" id="C.patagonus___Loreras">
+	<SimpleField name="Description" type="string"></SimpleField>
+	<SimpleField name="Latitud" type="float"></SimpleField>
+	<SimpleField name="Longitud" type="float"></SimpleField>
+	<SimpleField name="Fuente" type="string"></SimpleField>
+	<SimpleField name="URL" type="string"></SimpleField>
+	<SimpleField name="Año" type="float"></SimpleField>
+</Schema>
+<Folder><name>C.patagonus___Loreras</name>
+  <Placemark id="C.patagonus___Loreras.1">
+	<name>Puente Grande</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-35.70889</SimpleData>
+		<SimpleData name="Longitud">-71.07569</SimpleData>
+		<SimpleData name="Fuente">Steffens, Peggy. (2025). eBird Checklist: https://ebird.org/ebird/view/checklist/S281013825. eBird: An online database of bird distribution and abundance [web application]. eBird, Ithaca, New York. Available: http://www.ebird.org. (Revisado 9 enero 2026)</SimpleData>
+		<SimpleData name="URL">https://ebird.org/checklist/S281013825</SimpleData>
+		<SimpleData name="Año">2026</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-71.0756952913786,-35.708896778177,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="C.patagonus___Loreras.2">
+	<name>Sierra Nevada Grande</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-34.29669</SimpleData>
+		<SimpleData name="Longitud">-70.44279</SimpleData>
+		<SimpleData name="Fuente">Ricci, M., Aguilar, A., Carrasco, J., Donoso, M., Durán, H., Núñez, C., Salvo, J., Vergara,
+J. y Torres-Mura, J. C. (2018). La colonia de Tricahues (Cyanoliseus patagonus
+bloxami, aves: Psittaciformes) del Alto Cachapoal, Chile: variaciones
+poblaciona</SimpleData>
+		<SimpleData name="URL">https://journals.sfu.ca/ornneo/index.php/ornneo/article/view/150/ON%2029%20%282018%29%20159-165.pdf</SimpleData>
+		<SimpleData name="Año">2016</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-70.4427935514112,-34.2966962503328,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="C.patagonus___Loreras.3">
+	<name>Sierra Nevada Chica</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-34.29669</SimpleData>
+		<SimpleData name="Longitud">-70.44279</SimpleData>
+		<SimpleData name="Fuente">Ricci, M., Aguilar, A., Carrasco, J., Donoso, M., Durán, H., Núñez, C., Salvo, J., Vergara,
+J. y Torres-Mura, J. C. (2018). La colonia de Tricahues (Cyanoliseus patagonus
+bloxami, aves: Psittaciformes) del Alto Cachapoal, Chile: variaciones
+poblaciona</SimpleData>
+		<SimpleData name="URL">https://journals.sfu.ca/ornneo/index.php/ornneo/article/view/150/ON%2029%20%282018%29%20159-165.pdf</SimpleData>
+		<SimpleData name="Año">2016</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-70.4427935514112,-34.2966962503328,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="C.patagonus___Loreras.4">
+	<name>Ranchillo</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-34.29728</SimpleData>
+		<SimpleData name="Longitud">-70.44605</SimpleData>
+		<SimpleData name="Fuente">Ricci, M., Aguilar, A., Carrasco, J., Donoso, M., Durán, H., Núñez, C., Salvo, J., Vergara,
+J. y Torres-Mura, J. C. (2018). La colonia de Tricahues (Cyanoliseus patagonus
+bloxami, aves: Psittaciformes) del Alto Cachapoal, Chile: variaciones
+poblaciona</SimpleData>
+		<SimpleData name="URL">https://journals.sfu.ca/ornneo/index.php/ornneo/article/view/150/ON%2029%20%282018%29%20159-165.pdf</SimpleData>
+		<SimpleData name="Año">2025</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-70.4460524300261,-34.297289041815,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="C.patagonus___Loreras.5">
+	<name>Quebrada Ranchillo</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-34.29728</SimpleData>
+		<SimpleData name="Longitud">-70.44605</SimpleData>
+		<SimpleData name="Fuente">Ricci, M., Aguilar, A., Carrasco, J., Donoso, M., Durán, H., Núñez, C., Salvo, J., Vergara,
+J. y Torres-Mura, J. C. (2018). La colonia de Tricahues (Cyanoliseus patagonus
+bloxami, aves: Psittaciformes) del Alto Cachapoal, Chile: variaciones
+poblaciona</SimpleData>
+		<SimpleData name="URL">https://journals.sfu.ca/ornneo/index.php/ornneo/article/view/150/ON%2029%20%282018%29%20159-165.pdf</SimpleData>
+		<SimpleData name="Año">2025</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-70.4460524300261,-34.297289041815,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="C.patagonus___Loreras.6">
+	<name>Los Pangues</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-34.28573</SimpleData>
+		<SimpleData name="Longitud">-70.44242</SimpleData>
+		<SimpleData name="Fuente">Ricci, M., Aguilar, A., Carrasco, J., Donoso, M., Durán, H., Núñez, C., Salvo, J., Vergara,
+J. y Torres-Mura, J. C. (2018). La colonia de Tricahues (Cyanoliseus patagonus
+bloxami, aves: Psittaciformes) del Alto Cachapoal, Chile: variaciones
+poblaciona</SimpleData>
+		<SimpleData name="URL">https://journals.sfu.ca/ornneo/index.php/ornneo/article/view/150/ON%2029%20%282018%29%20159-165.pdf</SimpleData>
+		<SimpleData name="Año">2025</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-70.4424214804436,-34.2857354257547,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="C.patagonus___Loreras.7">
+	<name>Las Arpas</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-34.29237</SimpleData>
+		<SimpleData name="Longitud">-70.4409</SimpleData>
+		<SimpleData name="Fuente">Ricci, M., Aguilar, A., Carrasco, J., Donoso, M., Durán, H., Núñez, C., Salvo, J., Vergara,
+J. y Torres-Mura, J. C. (2018). La colonia de Tricahues (Cyanoliseus patagonus
+bloxami, aves: Psittaciformes) del Alto Cachapoal, Chile: variaciones
+poblaciona</SimpleData>
+		<SimpleData name="URL">https://journals.sfu.ca/ornneo/index.php/ornneo/article/view/150/ON%2029%20%282018%29%20159-165.pdf</SimpleData>
+		<SimpleData name="Año">2016</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-70.4409052041775,-34.2923720731348,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="C.patagonus___Loreras.8">
+	<name>La Isla (Norte y Sur)</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-34.33402</SimpleData>
+		<SimpleData name="Longitud">-70.39974</SimpleData>
+		<SimpleData name="Fuente">Ricci, M., Aguilar, A., Carrasco, J., Donoso, M., Durán, H., Núñez, C., Salvo, J., Vergara,
+J. y Torres-Mura, J. C. (2018). La colonia de Tricahues (Cyanoliseus patagonus
+bloxami, aves: Psittaciformes) del Alto Cachapoal, Chile: variaciones
+poblaciona</SimpleData>
+		<SimpleData name="URL">https://journals.sfu.ca/ornneo/index.php/ornneo/article/view/150/ON%2029%20%282018%29%20159-165.pdf</SimpleData>
+		<SimpleData name="Año">2016</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-70.3997453821336,-34.3340230667783,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="C.patagonus___Loreras.9">
+	<name>Entre ríos</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-34.34463</SimpleData>
+		<SimpleData name="Longitud">-70.38497</SimpleData>
+		<SimpleData name="Fuente">Ricci, M., Aguilar, A., Carrasco, J., Donoso, M., Durán, H., Núñez, C., Salvo, J., Vergara,
+J. y Torres-Mura, J. C. (2018). La colonia de Tricahues (Cyanoliseus patagonus
+bloxami, aves: Psittaciformes) del Alto Cachapoal, Chile: variaciones
+poblaciona</SimpleData>
+		<SimpleData name="URL">https://journals.sfu.ca/ornneo/index.php/ornneo/article/view/150/ON%2029%20%282018%29%20159-165.pdf</SimpleData>
+		<SimpleData name="Año">2024</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-70.3849733137005,-34.3446332740536,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="C.patagonus___Loreras.10">
+	<name>Retamal</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-34.3496</SimpleData>
+		<SimpleData name="Longitud">-70.35327</SimpleData>
+		<SimpleData name="Fuente">Ricci, M., Aguilar, A., Carrasco, J., Donoso, M., Durán, H., Núñez, C., Salvo, J., Vergara,
+J. y Torres-Mura, J. C. (2018). La colonia de Tricahues (Cyanoliseus patagonus
+bloxami, aves: Psittaciformes) del Alto Cachapoal, Chile: variaciones
+poblaciona</SimpleData>
+		<SimpleData name="URL">https://journals.sfu.ca/ornneo/index.php/ornneo/article/view/150/ON%2029%20%282018%29%20159-165.pdf</SimpleData>
+		<SimpleData name="Año">2016</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-70.3532755349362,-34.3496047426548,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="C.patagonus___Loreras.11">
+	<name>Carrizal</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-34.34967</SimpleData>
+		<SimpleData name="Longitud">-70.35334</SimpleData>
+		<SimpleData name="Fuente">Ricci, M., Aguilar, A., Carrasco, J., Donoso, M., Durán, H., Núñez, C., Salvo, J., Vergara,
+J. y Torres-Mura, J. C. (2018). La colonia de Tricahues (Cyanoliseus patagonus
+bloxami, aves: Psittaciformes) del Alto Cachapoal, Chile: variaciones
+poblaciona</SimpleData>
+		<SimpleData name="URL">https://journals.sfu.ca/ornneo/index.php/ornneo/article/view/150/ON%2029%20%282018%29%20159-165.pdf</SimpleData>
+		<SimpleData name="Año">2016</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-70.3533419161292,-34.3496761486374,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="C.patagonus___Loreras.12">
+	<name>La Leonera</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-34.34313</SimpleData>
+		<SimpleData name="Longitud">-70.40838</SimpleData>
+		<SimpleData name="Fuente">Ricci, M., Aguilar, A., Carrasco, J., Donoso, M., Durán, H., Núñez, C., Salvo, J., Vergara,
+J. y Torres-Mura, J. C. (2018). La colonia de Tricahues (Cyanoliseus patagonus
+bloxami, aves: Psittaciformes) del Alto Cachapoal, Chile: variaciones
+poblaciona</SimpleData>
+		<SimpleData name="URL">https://journals.sfu.ca/ornneo/index.php/ornneo/article/view/150/ON%2029%20%282018%29%20159-165.pdf</SimpleData>
+		<SimpleData name="Año">2020</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-70.4083872421551,-34.3431307500356,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="C.patagonus___Loreras.13">
+	<name>Incahuasi</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-29.20964</SimpleData>
+		<SimpleData name="Longitud">-70.01592</SimpleData>
+		<SimpleData name="Fuente">Barría, J. (2017). Distribución y abundancia del loro tricahue, Cyanoliseus patagonus
+bloxami (Olson, 1995) en las comunas de Vallenar, La Higuera y La Serena, Chile.
+Revista Chilena de Ornitología, 23, 10-18</SimpleData>
+		<SimpleData name="URL">https://aveschile.cl/wp-content/uploads/2019/03/BARRIA-ET-AL.-FINAL.pdf</SimpleData>
+		<SimpleData name="Año">2025</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-71.015927328808,-29.2096471068611,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="C.patagonus___Loreras.14">
+	<name>Choros altos</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-29.39122</SimpleData>
+		<SimpleData name="Longitud">-71.18021</SimpleData>
+		<SimpleData name="Fuente">Barría, J. (2017). Distribución y abundancia del loro tricahue, Cyanoliseus patagonus
+bloxami (Olson, 1995) en las comunas de Vallenar, La Higuera y La Serena, Chile.
+Revista Chilena de Ornitología, 23, 10-18</SimpleData>
+		<SimpleData name="URL">https://aveschile.cl/wp-content/uploads/2019/03/BARRIA-ET-AL.-FINAL.pdf</SimpleData>
+		<SimpleData name="Año">2016</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-71.180216011648,-29.3912211831176,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="C.patagonus___Loreras.15">
+	<name>Los morros</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-29.38484</SimpleData>
+		<SimpleData name="Longitud">-70.74501</SimpleData>
+		<SimpleData name="Fuente">Barría, J. (2017). Distribución y abundancia del loro tricahue, Cyanoliseus patagonus
+bloxami (Olson, 1995) en las comunas de Vallenar, La Higuera y La Serena, Chile.
+Revista Chilena de Ornitología, 23, 10-18</SimpleData>
+		<SimpleData name="URL">https://aveschile.cl/wp-content/uploads/2019/03/BARRIA-ET-AL.-FINAL.pdf</SimpleData>
+		<SimpleData name="Año">2016</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-70.7450142279442,-29.3848434552483,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="C.patagonus___Loreras.16">
+	<name>Bramadero</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-29.43222</SimpleData>
+		<SimpleData name="Longitud">-70.82838</SimpleData>
+		<SimpleData name="Fuente">Barría, J. (2017). Distribución y abundancia del loro tricahue, Cyanoliseus patagonus
+bloxami (Olson, 1995) en las comunas de Vallenar, La Higuera y La Serena, Chile.
+Revista Chilena de Ornitología, 23, 10-18</SimpleData>
+		<SimpleData name="URL">https://aveschile.cl/wp-content/uploads/2019/03/BARRIA-ET-AL.-FINAL.pdf</SimpleData>
+		<SimpleData name="Año">2025</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-70.8283814915232,-29.4322265168569,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="C.patagonus___Loreras.17">
+	<name>Los pajaritos</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-29.49332</SimpleData>
+		<SimpleData name="Longitud">-70.7534</SimpleData>
+		<SimpleData name="Fuente">Barría, J. (2017). Distribución y abundancia del loro tricahue, Cyanoliseus patagonus
+bloxami (Olson, 1995) en las comunas de Vallenar, La Higuera y La Serena, Chile.
+Revista Chilena de Ornitología, 23, 10-18</SimpleData>
+		<SimpleData name="URL">https://aveschile.cl/wp-content/uploads/2019/03/BARRIA-ET-AL.-FINAL.pdf</SimpleData>
+		<SimpleData name="Año">2016</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-70.753404125701,-29.4933201016658,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="C.patagonus___Loreras.18">
+	<name>Corrales</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-29.46886</SimpleData>
+		<SimpleData name="Longitud">-70.61797</SimpleData>
+		<SimpleData name="Fuente">Barría, J. (2017). Distribución y abundancia del loro tricahue, Cyanoliseus patagonus
+bloxami (Olson, 1995) en las comunas de Vallenar, La Higuera y La Serena, Chile.
+Revista Chilena de Ornitología, 23, 10-18</SimpleData>
+		<SimpleData name="URL">https://aveschile.cl/wp-content/uploads/2019/03/BARRIA-ET-AL.-FINAL.pdf</SimpleData>
+		<SimpleData name="Año">2016</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-70.6179743395689,-29.4688597600296,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="C.patagonus___Loreras.19">
+	<name>San Antonio</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-29.67402</SimpleData>
+		<SimpleData name="Longitud">-70.84544</SimpleData>
+		<SimpleData name="Fuente">Barría, J. (2017). Distribución y abundancia del loro tricahue, Cyanoliseus patagonus
+bloxami (Olson, 1995) en las comunas de Vallenar, La Higuera y La Serena, Chile.
+Revista Chilena de Ornitología, 23, 10-18</SimpleData>
+		<SimpleData name="URL">https://aveschile.cl/wp-content/uploads/2019/03/BARRIA-ET-AL.-FINAL.pdf</SimpleData>
+		<SimpleData name="Año">2016</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-70.8454493722813,-29.6740276710989,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="C.patagonus___Loreras.20">
+	<name>Santa Gracia</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-29.80122</SimpleData>
+		<SimpleData name="Longitud">-71.0776</SimpleData>
+		<SimpleData name="Fuente">Barría, J. (2017). Distribución y abundancia del loro tricahue, Cyanoliseus patagonus
+bloxami (Olson, 1995) en las comunas de Vallenar, La Higuera y La Serena, Chile.
+Revista Chilena de Ornitología, 23, 10-18</SimpleData>
+		<SimpleData name="URL">https://aveschile.cl/wp-content/uploads/2019/03/BARRIA-ET-AL.-FINAL.pdf</SimpleData>
+		<SimpleData name="Año">2016</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-71.0776075581217,-29.8012279439133,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="C.patagonus___Loreras.21">
+	<name>La Rufina</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-34.79773</SimpleData>
+		<SimpleData name="Longitud">-70.60692</SimpleData>
+		<SimpleData name="Fuente">Tejeda, Ivo. (2026). eBird Checklist: https://ebird.org/ebird/view/checklist/S292350082. eBird: An online database of bird distribution and abundance [web application]. eBird, Ithaca, New York. Available: http://www.ebird.org. (Revisado 9 enero 2026).</SimpleData>
+		<SimpleData name="URL">https://ebird.org/checklist/S292350082</SimpleData>
+		<SimpleData name="Año">2026</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-70.60692,-34.79774,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+  <Placemark id="C.patagonus___Loreras.22">
+	<name>Piedra Virgen</name>
+	<ExtendedData><SchemaData schemaUrl="#C.patagonus___Loreras">
+		<SimpleData name="Latitud">-34.82392</SimpleData>
+		<SimpleData name="Longitud">-70.56596</SimpleData>
+		<SimpleData name="Fuente">Tejeda, Ivo. (2026). eBird Checklist: https://ebird.org/ebird/view/checklist/S292430321. eBird: An online database of bird distribution and abundance [web application]. eBird, Ithaca, New York. Available: http://www.ebird.org. (Revisado 9 enero 2026).</SimpleData>
+		<SimpleData name="URL">https://ebird.org/checklist/S292430321</SimpleData>
+		<SimpleData name="Año">2026</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Point><coordinates>-70.5659684802865,-34.82392539858,0</coordinates></Point></MultiGeometry>
+  </Placemark>
+</Folder>
+</Document></kml>

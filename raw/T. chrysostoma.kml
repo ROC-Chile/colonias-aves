@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="thalassarche_chrysostoma" id="thalassarche_chrysostoma">
+	<SimpleField name="Description" type="string"></SimpleField>
+	<SimpleField name="Latitud" type="float"></SimpleField>
+	<SimpleField name="Longitud" type="float"></SimpleField>
+	<SimpleField name="Fuente" type="string"></SimpleField>
+	<SimpleField name="URL" type="string"></SimpleField>
+	<SimpleField name="Año" type="int"></SimpleField>
+</Schema>
+<Folder><name>thalassarche_chrysostoma</name>
+  <Placemark id="thalassarche_chrysostoma.1">
+	<name>Archipiélago Diego Ramírez</name>
+	<ExtendedData><SchemaData schemaUrl="#thalassarche_chrysostoma">
+		<SimpleData name="Latitud">-56.524899</SimpleData>
+		<SimpleData name="Longitud">-68.721519</SimpleData>
+		<SimpleData name="Fuente">Robertson, G., Moreno, C. A., Lawton, K., Arata, J., Valencia, J., &amp; Kirkwood, R. (2007). An estimate of the population sizes of Black-browed (Thalassarche melanophrys) and Grey-headed (T. chrysostoma) Albatrosses breeding in the Diego Ramírez Archipelago, Chile. Emu-Austral Ornithology, 107(3), 239-244.</SimpleData>
+		<SimpleData name="URL">https://www.academia.edu/download/31811837/Robertson_et_al_EMU_2007.pdf</SimpleData>
+		<SimpleData name="Año">2002</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-68.7215191012589,-56.5248993378855,0</coordinates></Point>
+  </Placemark>
+  <Placemark id="thalassarche_chrysostoma.2">
+	<name>Ildefonso</name>
+	<ExtendedData><SchemaData schemaUrl="#thalassarche_chrysostoma">
+		<SimpleData name="Latitud">-55.736939</SimpleData>
+		<SimpleData name="Longitud">-69.438664</SimpleData>
+		<SimpleData name="Fuente">Haass, N. K. (2014). The Grey-headed Albatross conundrum at the Australian east coast.</SimpleData>
+		<SimpleData name="URL">https://www.researchgate.net/profile/Nikolas-Haass/publication/281593885_The_Grey-headed_Albatross_conundrum_at_the_Australian_east_coast/links/55ef657a08ae199d47c0107e/The-Grey-headed-Albatross-conundrum-at-the-Australian-east-coast.pdf</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-69.438664337609,-55.7369390342673,0</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

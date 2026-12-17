@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Colonias de aves marinas de Chile · ROC (piloto)</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.draw/1.0.4/leaflet.draw.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#14202b;--mut:#5b6b78;--line:#dde3e8;--acc:#0b5d8c;--soft:#eef4f8;--side:380px}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{font:14px/1.45 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);display:grid;grid-template-columns:var(--side) 1fr;overflow:hidden}
+aside{height:100vh;overflow-y:auto;border-right:1px solid var(--line);display:flex;flex-direction:column}
+#map{height:100vh}
+header{background:var(--acc);color:#fff;padding:14px 16px}
+header h1{font-size:17px;margin:0;line-height:1.2}
+header p{margin:4px 0 0;font-size:12px;opacity:.85}
+.pilot{display:inline-block;background:#ffd166;color:#3a2c00;font-size:11px;font-weight:700;border-radius:3px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+section{padding:12px 16px;border-bottom:1px solid var(--line)}
+h2{font-size:12px;font-weight:700;color:var(--mut);margin:0 0 8px;text-transform:none}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+button,select,.btn{font:inherit;font-size:13px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:6px;padding:6px 10px;cursor:pointer;min-height:34px}
+button:hover,.btn:hover{border-color:var(--acc)}
+button.pri{background:var(--acc);color:#fff;border-color:var(--acc)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.seg label{border:1px solid var(--line);border-radius:6px;padding:5px 9px;cursor:pointer;font-size:13px}
+.seg input{display:none}.seg input:checked+span{font-weight:700;color:var(--acc)}
+.chip{border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600;min-height:28px}
+.chip[aria-pressed=false]{opacity:.4;text-decoration:line-through}
+.sp{display:grid;grid-template-columns:20px 14px 1fr auto auto;gap:8px;align-items:center;padding:5px 0;border-bottom:1px dashed #eef1f3}
+.sp:last-child{border:0}
+.sp.hidden{display:none}
+.sw{width:14px;height:14px;border-radius:3px;border:1px solid rgba(0,0,0,.25)}
+.sw.pt{border-radius:50%}
+.nm b{display:block;font-weight:600;font-size:13px}.nm i{font-size:12px;color:var(--mut)}
+.n{font-size:11px;color:var(--mut)}
+.rce{font-size:11px;font-weight:700;border-radius:3px;padding:1px 5px;color:#fff;white-space:nowrap}
+.zm{border:0;background:none;padding:2px 4px;min-height:0;color:var(--mut)}
+.r-CR{background:#b71c1c}.r-EN{background:#e65100}.r-VU{background:#c79100}.r-NT{background:#689f38}.r-LC{background:#2e7d32}.r-DD{background:#78909c}.r-NC{background:#eceff1;color:#455a64;border:1px solid #b0bec5}.r-NA{background:#fff;color:#78909c;border:1px solid #b0bec5}
+.drop{border:2px dashed var(--line);border-radius:8px;padding:12px;text-align:center;color:var(--mut);font-size:13px}
+.drop.on{border-color:var(--acc);background:var(--soft)}
+#res table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+#res th,#res td{text-align:left;padding:4px 4px;border-bottom:1px solid #eef1f3;vertical-align:top}
+#res th{color:var(--mut);font-weight:600}
+.alert{background:#fdecea;border-left:4px solid #b71c1c;padding:8px 10px;border-radius:4px;font-size:13px;margin-top:8px}
+.ok{background:#e8f5e9;border-left:4px solid #2e7d32;padding:8px 10px;border-radius:4px;font-size:13px;margin-top:8px}
+.note{font-size:11px;color:var(--mut)}
+footer{padding:12px 16px;font-size:11px;color:var(--mut);margin-top:auto}
+.leaflet-popup-content{font:13px/1.4 Inter,system-ui,sans-serif}
+.leaflet-popup-content table{border-collapse:collapse}.leaflet-popup-content td{padding:1px 6px 1px 0;vertical-align:top}
+#toggle{display:none}
+@media(max-width:800px){body{grid-template-columns:1fr;grid-template-rows:auto 1fr}aside{height:auto;max-height:55vh;border-right:0;border-bottom:1px solid var(--line)}#map{height:45vh}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<aside>
+ <header>
+  <h1>Colonias de aves marinas de Chile <span class="pilot">PILOTO</span></h1>
+  <p>Red de Observadores de Aves y Vida Silvestre de Chile (ROC) · Herramienta de pre-evaluación territorial</p>
+ </header>
+
+ <section>
+  <h2>Mapa base</h2>
+  <div class="row seg" id="bases"></div>
+ </section>
+
+ <section>
+  <h2>Categoría de conservación (RCE)</h2>
+  <div class="row" id="chips"></div>
+ </section>
+
+ <section>
+  <div class="row" style="justify-content:space-between;margin-bottom:6px">
+   <h2 style="margin:0">Especies</h2>
+   <div class="row"><button id="all" class="chip">Todas</button><button id="none" class="chip">Ninguna</button></div>
+  </div>
+  <div id="list"><p class="note">Cargando capas…</p></div>
+ </section>
+
+ <section>
+  <h2>Evaluar mi proyecto</h2>
+  <div class="drop" id="drop">
+   Arrastra un archivo aquí o
+   <label class="btn" style="display:inline-block;margin-top:6px">elige archivo<input type="file" id="file" accept=".geojson,.json,.kml,.kmz,.zip" hidden></label>
+   <div class="note" style="margin-top:6px">GeoJSON, KML, KMZ o Shapefile comprimido (.zip con .shp, .dbf, .prj). Se procesa en tu navegador; no se sube a ningún servidor.</div>
+  </div>
+  <div class="row" style="margin-top:8px">
+   <button id="draw">Dibujar polígono</button>
+   <label for="buf" class="note">Buffer</label>
+   <select id="buf"><option value="0">0 km</option><option value="1">1 km</option><option value="2">2 km</option><option value="5" selected>5 km</option><option value="10">10 km</option><option value="20">20 km</option></select>
+   <button id="clear">Quitar</button>
+  </div>
+  <div id="res"></div>
+ </section>
+
+ <footer>
+  Datos: Programa de Aves Marinas, ROC. Versión piloto para revisión interna; no reemplaza la línea de base del SEIA. La ausencia de colonias en el mapa no implica ausencia de la especie.
+ </footer>
+</aside>
+<div id="map"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.draw/1.0.4/leaflet.draw.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@turf/turf@7.2.0/turf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tmcw/togeojson@5.8.1/dist/togeojson.umd.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/shpjs@4.0.4/dist/shp.min.js"></script>
+<script>
+{
+const RCE = {CR:'En Peligro Crítico',EN:'En Peligro',VU:'Vulnerable',NT:'Casi Amenazada',LC:'Preocupación Menor',DD:'Datos Insuficientes',NC:'No clasificada',NA:'Por verificar'};
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = id => document.getElementById(id);
+
+// ---------- map & basemaps ----------
+const map = L.map('map', {preferCanvas: true, zoomControl: true}).setView([-30, -71], 5);
+const esriAttr = 'Tiles © Esri';
+const BASES = {
+ 'Calles': L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, attribution: '© OpenStreetMap'}),
+ 'Satélite': L.layerGroup([
+   L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {maxZoom: 19, attribution: esriAttr + ' — Maxar, Earthstar Geographics'}),
+   L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}', {maxZoom: 19})]),
+ 'Topográfico': L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}', {maxZoom: 19, attribution: esriAttr}),
+};
+let base = BASES['Calles'].addTo(map);
+$('bases').innerHTML = Object.keys(BASES).map((k, i) => `<label><input type="radio" name="base" value="${k}" ${i ? '' : 'checked'}><span>${k}</span></label>`).join('');
+$('bases').addEventListener('change', e => { map.removeLayer(base); base = BASES[e.target.value].addTo(map); base.bringToBack?.(); });
+L.control.scale({imperial: false}).addTo(map);
+
+// ---------- species layers ----------
+const SP = [];               // {meta, layer, fc, on}
+const rceOn = new Set(Object.keys(RCE));
+const code = m => m.rce || 'NA';
+const codes = m => m.rce_all?.length ? m.rce_all : [code(m)];          // categorías presentes en la especie
+const fcode = (m, f) => f.properties._rce || code(m);                  // categoría de una colonia (regional si aplica)
+const badge = c => c === 'NA' ? '?' : c;
+
+function popupHtml(m, p) {
+  const c = p._rce || code(m);
+  const rows = Object.entries(p).filter(([k]) => k !== 'nombre' && !k.startsWith('_')).map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join('');
+  return `<b>${esc(p.nombre || 'Colonia')}</b><br><i>${esc(m.comun)} (${esc(m.cientifico)})</i><br>
+    <span class="rce r-${c}">${c === 'NA' ? 'RCE por verificar' : c === 'NC' ? 'No clasificada en RCE' : 'RCE ' + c}</span>${p._rce ? ' <span class="n">(categoría regional)</span>' : ''}${rows ? `<table>${rows}</table>` : ''}`;
+}
+
+// filter: solo colonias cuya categoría está activa (importa en especies con categoría regional)
+function makeLayer(s) {
+  const m = s.meta;
+  return L.geoJSON(s.fc, {
+    filter: f => rceOn.has(fcode(m, f)),
+    style: () => ({color: m.color, weight: 2, fillColor: m.color, fillOpacity: .35}),
+    pointToLayer: (f, ll) => L.circleMarker(ll, {radius: 6, color: '#fff', weight: 1.5, fillColor: m.color, fillOpacity: .95}),
+    onEachFeature: (f, l) => { l.bindPopup(popupHtml(m, f.properties)); l.bindTooltip(esc(f.properties.nombre || m.comun)); }
+  });
+}
+
+async function load() {
+  const cfg = await (await fetch('data/species.json')).json();
+  await Promise.all(cfg.especies.map(async m => {
+    const fc = await (await fetch(m.file)).json();
+    const s = {meta: m, fc, on: true, mixed: codes(m).length > 1};
+    s.layer = makeLayer(s); SP.push(s);
+  }));
+  SP.sort((a, b) => (a.meta.orden ?? 1e9) - (b.meta.orden ?? 1e9));   // orden taxonómico AviList
+  renderChips(); renderList(); sync();
+}
+
+function renderChips() {
+  const present = new Set(SP.flatMap(s => codes(s.meta)));
+  $('chips').innerHTML = Object.keys(RCE).filter(c => present.has(c)).map(c =>
+    `<button class="chip rce r-${c}" data-c="${c}" aria-pressed="true" title="${RCE[c]}">${c === 'NA' ? 'Por verificar' : c + ' · ' + RCE[c]}</button>`).join('');
+}
+$('chips').addEventListener('click', e => {
+  const b = e.target.closest('[data-c]'); if (!b) return;
+  const c = b.dataset.c, on = b.getAttribute('aria-pressed') !== 'true';
+  b.setAttribute('aria-pressed', on); on ? rceOn.add(c) : rceOn.delete(c); sync();
+});
+
+function renderList() {
+  $('list').innerHTML = SP.map((s, i) => { const m = s.meta, c = code(m); return `
+   <div class="sp" data-i="${i}">
+    <input type="checkbox" id="sp${i}" checked aria-label="${esc(m.comun)}">
+    <span class="sw ${m.geom === 'punto' ? 'pt' : ''}" style="background:${m.color}"></span>
+    <label class="nm" for="sp${i}"><b>${esc(m.comun)}</b><i>${esc(m.cientifico)}</i> <span class="n">· ${m.n} ${m.geom === 'punto' ? 'sitios' : 'colonias'}</span></label>
+    <span class="rce r-${c}" title="${esc(c === 'NA' ? 'Categoría RCE por verificar' : codes(m).map(x => RCE[x]).join(' / ') + (m.rce_src ? ' — ' + m.rce_src : ''))}">${codes(m).map(badge).join('/')}</span>
+    <button class="zm" data-z="${i}" title="Acercar a la especie" aria-label="Acercar a ${esc(m.comun)}">⤢</button>
+   </div>`; }).join('');
+}
+$('list').addEventListener('change', e => { const i = e.target.closest('.sp')?.dataset.i; if (i == null) return; SP[i].on = e.target.checked; sync(); });
+$('list').addEventListener('click', e => { const z = e.target.closest('[data-z]'); if (z) map.fitBounds(SP[z.dataset.z].layer.getBounds(), {maxZoom: 12, padding: [30, 30]}); });
+$('all').onclick = () => { SP.forEach(s => s.on = true); document.querySelectorAll('#list input').forEach(i => i.checked = true); sync(); };
+$('none').onclick = () => { SP.forEach(s => s.on = false); document.querySelectorAll('#list input').forEach(i => i.checked = false); sync(); };
+
+function sync() {
+  SP.forEach((s, i) => {
+    const pass = codes(s.meta).some(c => rceOn.has(c));
+    document.querySelector(`.sp[data-i="${i}"]`)?.classList.toggle('hidden', !pass);
+    if (s.mixed) { if (map.hasLayer(s.layer)) map.removeLayer(s.layer); s.layer = makeLayer(s); }
+    const show = pass && s.on;
+    if (show && !map.hasLayer(s.layer)) s.layer.addTo(map);
+    if (!show && map.hasLayer(s.layer)) map.removeLayer(s.layer);
+  });
+  if (project) analyse();
+}
+
+// ---------- user project polygon ----------
+let project = null, projLayer = null, bufLayer = null, lastRows = [];
+const projStyle = {color: '#d00000', weight: 3, fillOpacity: .08, dashArray: null};
+
+function setProject(fc, name) {
+  const polys = turf.featureCollection(fc.features.filter(f => f.geometry && /Polygon/.test(f.geometry.type)));
+  if (!polys.features.length) { $('res').innerHTML = '<div class="alert">El archivo no contiene polígonos. Si es un punto o línea, dibuja el área del proyecto o aplica un buffer en tu SIG.</div>'; return; }
+  clearProject(true);
+  project = {fc: polys, name};
+  projLayer = L.geoJSON(polys, {style: projStyle}).addTo(map);
+  map.fitBounds(projLayer.getBounds(), {padding: [40, 40], maxZoom: 13});
+  analyse();
+}
+function clearProject(keepMsg) {
+  [projLayer, bufLayer].forEach(l => l && map.removeLayer(l));
+  project = projLayer = bufLayer = null; lastRows = [];
+  if (!keepMsg) $('res').innerHTML = '';
+}
+
+// distance in km between a feature and the project (0 if they overlap)
+function distKm(f, proj) {
+  const parts = turf.flatten(f).features;
+  let best = Infinity;
+  for (const g of parts) for (const p of proj.features) {
+    if (turf.booleanIntersects(g, p)) return 0;
+    const pv = turf.explode(p).features;
+    if (g.geometry.type === 'Point') { best = Math.min(best, Math.abs(turf.pointToPolygonDistance(g, p, {units: 'kilometers'}))); continue; }
+    for (const v of turf.explode(g).features) best = Math.min(best, Math.abs(turf.pointToPolygonDistance(v, p, {units: 'kilometers'})));
+    for (const v of pv) best = Math.min(best, Math.abs(turf.pointToPolygonDistance(v, g, {units: 'kilometers'})));
+  }
+  return best;
+}
+
+function analyse() {
+  const km = +$('buf').value;
+  if (bufLayer) map.removeLayer(bufLayer);
+  bufLayer = km ? L.geoJSON(turf.buffer(project.fc, km, {units: 'kilometers'}), {style: {color: '#d00000', weight: 1, dashArray: '6 4', fillOpacity: .03}, interactive: false}).addTo(map) : null;
+  projLayer.bringToFront();
+  const area = turf.area(project.fc) / 1e4;
+  const vis = SP.filter(s => codes(s.meta).some(c => rceOn.has(c)) && s.on);
+  const rows = [], nearest = [];
+  for (const s of vis) {
+    let min = Infinity, minName = '';
+    for (const f of s.fc.features) {
+      if (!rceOn.has(fcode(s.meta, f))) continue;
+      const d = distKm(f, project.fc);
+      if (d < min) { min = d; minName = f.properties.nombre; }
+      if (d <= km) rows.push({sp: s.meta, colonia: f.properties.nombre || '', rce: fcode(s.meta, f), d});
+    }
+    nearest.push({sp: s.meta, d: min, colonia: minName});
+  }
+  rows.sort((a, b) => a.d - b.d); nearest.sort((a, b) => a.d - b.d); lastRows = rows;
+  const nSp = new Set(rows.map(r => r.sp.id)).size;
+  const fmt = d => d === 0 ? 'Dentro' : d.toFixed(2) + ' km';
+  $('res').innerHTML = `
+   <p class="note" style="margin:8px 0 0">${esc(project.name)} · ${area.toLocaleString('es-CL', {maximumFractionDigits: 1})} ha · ${vis.length} especies evaluadas (las visibles)</p>
+   ${rows.length ? `<div class="alert"><b>${rows.length} colonia(s) de ${nSp} especie(s)</b> dentro del área${km ? ` o a menos de ${km} km` : ''}.</div>`
+                 : `<div class="ok">Ninguna colonia conocida dentro del área${km ? ` ni a menos de ${km} km` : ''}.</div>`}
+   ${rows.length ? `<table><thead><tr><th>Especie</th><th>Colonia</th><th>RCE</th><th>Distancia</th></tr></thead><tbody>${rows.map(r =>
+     `<tr><td>${esc(r.sp.comun)}</td><td>${esc(r.colonia)}</td><td><span class="rce r-${r.rce}">${badge(r.rce)}</span></td><td>${fmt(r.d)}</td></tr>`).join('')}</tbody></table>` : ''}
+   <details style="margin-top:8px"><summary class="note">Colonia más cercana por especie</summary><table><tbody>${nearest.map(r =>
+     `<tr><td>${esc(r.sp.comun)}</td><td>${esc(r.colonia)}</td><td>${isFinite(r.d) ? fmt(r.d) : '—'}</td></tr>`).join('')}</tbody></table></details>
+   <div class="row" style="margin-top:8px"><button id="csv">Descargar CSV</button><button id="copy">Copiar tabla</button></div>`;
+  $('csv').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + toCsv()], {type: 'text/csv'})); a.download = 'colonias_proyecto.csv'; a.click(); };
+  $('copy').onclick = () => navigator.clipboard?.writeText(toCsv().replace(/,/g, '\t')).catch(() => {});
+}
+function toCsv() {
+  const q = v => `"${String(v).replace(/"/g, '""')}"`;
+  return ['especie,nombre_cientifico,colonia,rce,distancia_km', ...lastRows.map(r => [r.sp.comun, r.sp.cientifico, r.colonia, ({NA: 'por verificar', NC: 'no clasificada'})[r.rce] || r.rce, r.d.toFixed(3)].map(q).join(','))].join('\n');
+}
+$('buf').onchange = () => project && analyse();
+$('clear').onclick = () => clearProject();
+
+// file reading: geojson / kml / kmz / zipped shapefile
+async function readFile(file) {
+  const ext = file.name.split('.').pop().toLowerCase();
+  const kml = txt => toGeoJSON.kml(new DOMParser().parseFromString(txt, 'text/xml'));
+  try {
+    let fc;
+    if (ext === 'geojson' || ext === 'json') fc = JSON.parse(await file.text());
+    else if (ext === 'kml') fc = kml(await file.text());
+    else if (ext === 'kmz') { const z = await JSZip.loadAsync(file); const k = Object.keys(z.files).find(n => n.toLowerCase().endsWith('.kml')); fc = kml(await z.file(k).async('string')); }
+    else if (ext === 'zip') { const r = await shp(await file.arrayBuffer()); fc = Array.isArray(r) ? turf.featureCollection(r.flatMap(x => x.features)) : r; }
+    else throw new Error('Formato no soportado');
+    if (fc.type === 'Feature') fc = turf.featureCollection([fc]);
+    if (!fc.features) fc = turf.featureCollection([turf.feature(fc)]);
+    setProject(fc, file.name);
+  } catch (err) { $('res').innerHTML = `<div class="alert">No se pudo leer <b>${esc(file.name)}</b>: ${esc(err.message)}. Revisa que esté en WGS84 (EPSG:4326) o que el .zip incluya el .prj.</div>`; }
+}
+$('file').onchange = e => e.target.files[0] && readFile(e.target.files[0]);
+const drop = $('drop');
+['dragenter', 'dragover'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.add('on'); }));
+['dragleave', 'drop'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.remove('on'); }));
+drop.addEventListener('drop', e => e.dataTransfer.files[0] && readFile(e.dataTransfer.files[0]));
+
+// drawing
+const drawer = new L.Draw.Polygon(map, {shapeOptions: projStyle, showArea: true});
+$('draw').onclick = () => drawer.enable();
+map.on(L.Draw.Event.CREATED, e => setProject(turf.featureCollection([e.layer.toGeoJSON()]), 'Polígono dibujado'));
+
+load().catch(err => { $('list').innerHTML = `<div class="alert">No se pudieron cargar las capas (${esc(err.message)}). Si abriste el archivo directamente, sírvelo con un servidor local: <code>python3 -m http.server</code>.</div>`; });
+}
+</script>
+</body>
+</html>
