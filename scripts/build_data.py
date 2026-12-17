@@ -38,6 +38,21 @@ def attrs(desc):
     if not desc: return {}
     rows = re.findall(r'<tr[^>]*>\s*<td>([^<]*)</td>\s*<td>([^<]*)</td>\s*</tr>', desc)
     return {html.unescape(k).strip(): html.unescape(v).strip() for k, v in rows if v.strip() not in ('', '-')}
+# Atributos de ExtendedData/SchemaData de los KML -> nombre de propiedad en el GeoJSON.
+# Latitud/Longitud se omiten (se derivan de la geometría). Area viene en hectáreas.
+SIMPLE = {'Año': 'anio', 'Fuente': 'fuente', 'URL': 'url', 'Area': 'area_ha'}
+def simple(pm):
+    out = {}
+    for sd in pm.iter(NS+'SimpleData'):
+        k, v = sd.get('name'), ' '.join((sd.text or '').split())
+        if not v or v == '-': continue
+        if k == 'Nombre': out['_nombre'] = v
+        elif k in SIMPLE: out[SIMPLE[k]] = v
+    if 'anio' in out and re.fullmatch(r'\d{4}', out['anio']): out['anio'] = int(out['anio'])
+    if 'area_ha' in out:
+        try: out['area_ha'] = round(float(out['area_ha'].replace(',', '.')), 1)
+        except ValueError: pass
+    return out
 def geom(pm):
     g = [{'type': 'Point', 'coordinates': coords(p.find(NS+'coordinates').text)[0]} for p in pm.iter(NS+'Point')]
     for poly in pm.iter(NS+'Polygon'):
@@ -58,14 +73,20 @@ def read_kml(path):
         n, d = pm.find(NS+'name'), pm.find(NS+'description')
         props = {'nombre': (n.text or '').strip() if n is not None else ''}
         props.update(attrs(d.text if d is not None else ''))
+        props.update(simple(pm))
+        if not props['nombre']: props['nombre'] = props.get('_nombre', '')
+        props.pop('_nombre', None)
         g = geom(pm)
         if g.get('coordinates') or g.get('geometries'): feats.append({'type': 'Feature', 'properties': props, 'geometry': g})
     # Algunos KML traen copias sin nombre de la misma geometría: se conserva una, preferentemente con nombre.
     feats.sort(key=lambda f: not f['properties']['nombre'])
-    seen, out = set(), []
+    # Si la copia descartada trae atributos que faltan en la conservada, se completan.
+    seen, out = {}, []
     for f in feats:
         k = json.dumps(f['geometry'], sort_keys=True)
-        if k not in seen: seen.add(k); out.append(f)
+        if k not in seen: seen[k] = f; out.append(f)
+        else:
+            for a, v in f['properties'].items(): seen[k]['properties'].setdefault(a, v)
     return out
 def centroid_lat(g):
     def pts(g):

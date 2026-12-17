@@ -139,7 +139,12 @@ const badge = c => c === 'NA' ? '?' : c;
 
 function popupHtml(m, p) {
   const c = p._rce || code(m);
-  const rows = Object.entries(p).filter(([k]) => k !== 'nombre' && !k.startsWith('_')).map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join('');
+  const known = {anio: 'Año', area_ha: 'Superficie', fuente: 'Fuente', url: 'Enlace'};
+  const links = String(p.url || '').match(/https?:\/\/\S+/g) || [];
+  const val = {anio: p.anio, area_ha: p.area_ha != null ? `${Number(p.area_ha).toLocaleString('es-CL')} ha` : null, fuente: p.fuente,
+    url: links.map((u, j) => `<a href="${esc(u)}" target="_blank" rel="noopener">${links.length > 1 ? 'fuente ' + (j + 1) : 'abrir fuente'}</a>`).join(' · ') || null};
+  const rows = [...Object.keys(known).filter(k => val[k] != null && val[k] !== '').map(k => `<tr><td>${known[k]}</td><td>${k === 'url' ? val[k] : esc(val[k])}</td></tr>`),
+    ...Object.entries(p).filter(([k]) => k !== 'nombre' && !(k in known) && !k.startsWith('_')).map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`)].join('');
   return `<b>${esc(p.nombre || 'Colonia')}</b><br><i>${esc(m.comun)} (${esc(m.cientifico)})</i><br>
     <span class="rce r-${c}">${c === 'NA' ? 'RCE por verificar' : c === 'NC' ? 'No clasificada en RCE' : 'RCE ' + c}</span>${p._rce ? ' <span class="n">(categoría regional)</span>' : ''}${rows ? `<table>${rows}</table>` : ''}`;
 }
@@ -251,7 +256,7 @@ function analyse() {
       if (!rceOn.has(fcode(s.meta, f))) continue;
       const d = distKm(f, project.fc);
       if (d < min) { min = d; minName = f.properties.nombre; }
-      if (d <= km) rows.push({sp: s.meta, colonia: f.properties.nombre || '', rce: fcode(s.meta, f), d});
+      if (d <= km) rows.push({sp: s.meta, colonia: f.properties.nombre || '', rce: fcode(s.meta, f), d, p: f.properties});
     }
     nearest.push({sp: s.meta, d: min, colonia: minName});
   }
@@ -262,17 +267,20 @@ function analyse() {
    <p class="note" style="margin:8px 0 0">${esc(project.name)} · ${area.toLocaleString('es-CL', {maximumFractionDigits: 1})} ha · ${vis.length} especies evaluadas (las visibles)</p>
    ${rows.length ? `<div class="alert"><b>${rows.length} colonia(s) de ${nSp} especie(s)</b> dentro del área${km ? ` o a menos de ${km} km` : ''}.</div>`
                  : `<div class="ok">Ninguna colonia conocida dentro del área${km ? ` ni a menos de ${km} km` : ''}.</div>`}
-   ${rows.length ? `<table><thead><tr><th>Especie</th><th>Colonia</th><th>RCE</th><th>Distancia</th></tr></thead><tbody>${rows.map(r =>
-     `<tr><td>${esc(r.sp.comun)}</td><td>${esc(r.colonia)}</td><td><span class="rce r-${r.rce}">${badge(r.rce)}</span></td><td>${fmt(r.d)}</td></tr>`).join('')}</tbody></table>` : ''}
+   ${rows.length ? `<table><thead><tr><th>Especie</th><th>Colonia</th><th>Año</th><th>RCE</th><th>Distancia</th></tr></thead><tbody>${rows.map(r =>
+     `<tr><td>${esc(r.sp.comun)}</td><td>${esc(r.colonia)}</td><td title="${esc(r.p.fuente || '')}">${esc(r.p.anio ?? '—')}</td><td><span class="rce r-${r.rce}">${badge(r.rce)}</span></td><td>${fmt(r.d)}</td></tr>`).join('')}</tbody></table>
+     <p class="note" style="margin:4px 0 0">Año: año del registro según la fuente (cita y enlace en el CSV y en la ficha de cada colonia). Aún no se incluye el n° de parejas.</p>` : ''}
    <details style="margin-top:8px"><summary class="note">Colonia más cercana por especie</summary><table><tbody>${nearest.map(r =>
      `<tr><td>${esc(r.sp.comun)}</td><td>${esc(r.colonia)}</td><td>${isFinite(r.d) ? fmt(r.d) : '—'}</td></tr>`).join('')}</tbody></table></details>
    <div class="row" style="margin-top:8px"><button id="csv">Descargar CSV</button><button id="copy">Copiar tabla</button></div>`;
   $('csv').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + toCsv()], {type: 'text/csv'})); a.download = 'colonias_proyecto.csv'; a.click(); };
-  $('copy').onclick = () => navigator.clipboard?.writeText(toCsv().replace(/,/g, '\t')).catch(() => {});
+  $('copy').onclick = () => navigator.clipboard?.writeText(toCsv('\t')).catch(() => {});
 }
-function toCsv() {
-  const q = v => `"${String(v).replace(/"/g, '""')}"`;
-  return ['especie,nombre_cientifico,colonia,rce,distancia_km', ...lastRows.map(r => [r.sp.comun, r.sp.cientifico, r.colonia, ({NA: 'por verificar', NC: 'no clasificada'})[r.rce] || r.rce, r.d.toFixed(3)].map(q).join(','))].join('\n');
+function toCsv(sep = ',') {
+  const q = sep === ',' ? v => `"${String(v ?? '').replace(/"/g, '""')}"` : v => String(v ?? '').replace(/[\t\n]/g, ' ');
+  const head = ['especie', 'nombre_cientifico', 'colonia', 'rce', 'distancia_km', 'anio', 'superficie_ha', 'fuente', 'url'];
+  return [head.join(sep), ...lastRows.map(r => [r.sp.comun, r.sp.cientifico, r.colonia, ({NA: 'por verificar', NC: 'no clasificada'})[r.rce] || r.rce, r.d.toFixed(3),
+    r.p.anio, r.p.area_ha, r.p.fuente, r.p.url].map(q).join(sep))].join('\n');
 }
 $('buf').onchange = () => project && analyse();
 $('clear').onclick = () => clearProject();

@@ -7,7 +7,7 @@ Proyecto: visor web piloto "Colonias de Aves de Chile" de la ROC (aves marinas y
 - Repo git propio en esta carpeta (el ~ también es repo: no usar el de ~).
 - `index.html` funcional y probado (Playwright/Chromium): 13 capas cargan, filtro RCE, subir KML/KMZ/GeoJSON/SHP.zip o dibujar polígono, buffer, tabla de distancias, CSV.
 - Librerías por CDN, versiones fijas: Leaflet 1.9.4, leaflet.draw 1.0.4, @turf/turf 7.2.0 (necesario por `pointToPolygonDistance`; 7.1.0 no lo tiene), @tmcw/togeojson 5.8.1, JSZip 3.10.1, shpjs 4.0.4.
-- Datos: `raw/*.kml` (13 especies, solo atributo `name`) -> `scripts/build_data.py` -> `data/`. Los KML de golondrinas y gaviotín chico traen copias duplicadas sin nombre ("refactored.*"); el script deduplica por geometría.
+- Datos: `raw/*.kml` (13 especies) -> `scripts/build_data.py` -> `data/`. Atributos en ExtendedData/SchemaData: Año→`anio`, Fuente→`fuente`, URL→`url` (a veces varias), Area→`area_ha` (hectáreas; solo golondrinas y gaviotín chico), Nombre (nombre en las copias sin `name`). Latitud/Longitud se omiten. Ningún KML trae n° de parejas. La app muestra año/fuente/enlace/superficie en la ficha, Año en la tabla y todo en el CSV. Los KML de golondrinas y gaviotín chico traen copias duplicadas sin nombre ("refactored.*"); el script deduplica por geometría.
 - Lista de especies ordenada según AviList v2025b (campo `orden` = "Sequence" de AviList, en `build_data.py`). Copia local: `~/Documents/R-Claude/state_of_chiles_birds/data_raw/AviList-v2025b-10Jun2026-extended.xlsx`.
 - Distancia proyecto–colonia: 0 si se intersectan; si no, mínimo de distancias vértice→polígono en ambos sentidos (exacto para polígonos disjuntos).
 
@@ -21,7 +21,7 @@ Proyecto: visor web piloto "Colonias de Aves de Chile" de la ROC (aves marinas y
 - S. humboldti: el 20º proceso propone EN (ficha PAC 2025); actualizar cuando se oficialice el decreto. Antes CLAUDE.md citaba "DS 11/2025" para S. lorata: es el plan RECOGE, no la clasificación.
 
 ## Pendientes / ideas
-- Agregar atributos por colonia (fuente, año, estado, n° parejas) si el equipo los tiene.
+- Falta n° de parejas por colonia (no está en los KML): obtener de las fuentes o del equipo. Faltan años en H. tethys 3/4 colonias, H. hornbyi 4/12, O. gracilis 2/8, E. chrysocome 4/17, T. chrysostoma 1/2.
 - Hay datos adicionales en el shared drive del Programa de Aves Marinas (Google Drive): ~3.800 nidos puntuales de golondrinas de mar (2025, con hallazgo/año/fuente), gaviota garuma, yunco, fardela blanca, fardela de Juan Fernández. Aún no integrados; decidir con el equipo.
 - Posibles: exportar informe PDF de la evaluación, versión inglés, enlace por hash a una especie.
 - Probar: `python3 -m http.server` + abrir en navegador (o el preview `mapa-colonias` en `KBA/.claude/launch.json`).
