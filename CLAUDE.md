@@ -3,7 +3,7 @@
 Proyecto: visor web piloto "Colonias de Aves de Chile" de la ROC (aves marinas y otras, p. ej. loro tricahue) (Red de Observadores de Aves y Vida Silvestre de Chile) para GitHub Pages. Dueño: Erik Sandvig (investigador principal ROC). Usuarios objetivo: empresas/consultoras que evalúan sitios antes del SEIA. UI en español; conversación con Erik en inglés, respuestas concisas y técnicas.
 
 ## Estado (17 dic 2026)
-- Publicado en GitHub Pages: repo `ROC-Chile/colonias-aves-marinas` (público), sitio https://roc-chile.github.io/colonias-aves-marinas/ . Erik decidió publicar las ubicaciones exactas (datos ya públicos, sin generalizar).
+- Publicado en GitHub Pages: repo `ROC-Chile/colonias-aves` (público), sitio https://roc-chile.github.io/colonias-aves/ (renombrado desde colonias-aves-marinas el 17 dic 2026; el enlace antiguo ya no funciona). Erik decidió publicar las ubicaciones exactas (datos ya públicos, sin generalizar).
 - Repo git propio en esta carpeta (el ~ también es repo: no usar el de ~).
 - `index.html` funcional y probado (Playwright/Chromium): 13 capas cargan, filtro RCE, subir KML/KMZ/GeoJSON/SHP.zip o dibujar polígono, buffer, tabla de distancias, CSV.
 - Librerías por CDN, versiones fijas: Leaflet 1.9.4, leaflet.draw 1.0.4, @turf/turf 7.2.0 (necesario por `pointToPolygonDistance`; 7.1.0 no lo tiene), @tmcw/togeojson 5.8.1, JSZip 3.10.1, shpjs 4.0.4.

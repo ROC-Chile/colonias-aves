@@ -2,7 +2,7 @@
 
 Visor web estático (Leaflet) de colonias reproductivas conocidas, pensado para que titulares y consultoras revisen si un proyecto se superpone con colonias **antes** de entrar al SEIA.
 
-**Estado:** piloto en revisión por el equipo ROC. Sitio: https://roc-chile.github.io/colonias-aves-marinas/
+**Estado:** piloto en revisión por el equipo ROC. Sitio: https://roc-chile.github.io/colonias-aves/
 
 ## Funciones
 - Mapa base: calles (OSM), satélite (Esri World Imagery + etiquetas), topográfico (Esri).
@@ -31,7 +31,7 @@ python3 -m http.server 8000   # luego abrir http://localhost:8000
 (No funciona abriendo index.html con doble clic: el navegador bloquea fetch() de archivos locales.)
 
 ## Publicar en GitHub Pages
-1. Crear un repo (p. ej. `roc-chile/colonias-aves-marinas`), subir esta carpeta.
+1. Crear un repo (p. ej. `roc-chile/colonias-aves`), subir esta carpeta.
 2. Settings → Pages → Deploy from branch → `main` / root.
 3. Queda en `https://<org>.github.io/<repo>/`. Para mantenerlo privado durante el piloto se necesita GitHub Pro/Team/Enterprise (Pages con repo privado y visibilidad restringida); si no, el sitio es público aunque el repo no lo sea.
 
